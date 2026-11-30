@@ -6,4 +6,4 @@ A pirate galleon at anchor in a sunny turquoise cove. Its skull flag waves and t
 
 It is a light theme and keeps the app light. The panels are frosted over the scene so text stays readable. Animations stop if your system asks for reduced motion.
 
-Install: `/plugin install {ID} --marketplace PerspicaciousGuy/ClaudeCodeThemes` (see the [repository README](../../README.md#install) for the desktop app and shell steps).
+Install: `/plugin install pirate-cove --marketplace PerspicaciousGuy/ClaudeCodeThemes` (see the [repository README](../../README.md#install) for the desktop app and shell steps).

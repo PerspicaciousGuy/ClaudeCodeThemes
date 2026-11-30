@@ -6,4 +6,4 @@ A haunted graveyard on a moonlit night. A dead tree on the left holds a swinging
 
 It is a dark theme. The panels are frosted over the scene so text stays readable. Animations stop if your system asks for reduced motion.
 
-Install: `/plugin install {ID} --marketplace PerspicaciousGuy/ClaudeCodeThemes` (see the [repository README](../../README.md#install) for the desktop app and shell steps).
+Install: `/plugin install spooky-hollow --marketplace PerspicaciousGuy/ClaudeCodeThemes` (see the [repository README](../../README.md#install) for the desktop app and shell steps).

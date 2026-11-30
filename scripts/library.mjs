@@ -164,19 +164,30 @@ code{font:12px ui-monospace,monospace;color:#9fb4ff;overflow-wrap:anywhere}a{col
 
 // ---------- pack ----------
 
-// What a theme's register.tsx says: its makeColors definition and its glass.
-function themeConfig(id) {
-  const reg = readFileSync(join(THEMES, id, 'hooks', 'register.tsx'), 'utf8')
+// A theme's register.tsx with Unix line endings. Git can check it out with Windows ones,
+// and the definition below is found by the line that closes it.
+const registerSource = id => readFileSync(join(THEMES, id, 'hooks', 'register.tsx'), 'utf8').replace(/\r\n/g, '\n')
+
+// The text of the object a register.tsx passes to makeColors, or null if it can't be found.
+function colorsSource(reg) {
   const from = reg.indexOf('makeColors(') + 11
   const to = reg.indexOf('\n})\n', from) + 2
+
+  return from > 10 && to > from ? reg.slice(from, to) : null
+}
+
+// What a theme's register.tsx says: its makeColors definition and its glass.
+function themeConfig(id) {
+  const reg = registerSource(id)
+  const source = colorsSource(reg)
   const glass = /glass:\s*(\{[^}]*\})/.exec(reg)
 
-  if (from < 11 || to < from) {
+  if (source === null) {
     throw new Error(`${id}: could not read makeColors(...) from register.tsx`)
   }
 
   // A theme with no scene has no glass either.
-  return { colors: new Function('return ' + reg.slice(from, to))(), glass: glass ? new Function('return ' + glass[1])() : null }
+  return { colors: new Function('return ' + source)(), glass: glass ? new Function('return ' + glass[1])() : null }
 }
 
 // theme-library/ is every theme in one plugin with a switcher. Its scenes and
@@ -353,14 +364,14 @@ async function check() {
     }
 
     // Colors: the desktop app ignores a whole theme if one of these lines appears.
-    const reg = readFileSync(join(dir, 'hooks', 'register.tsx'), 'utf8')
-    const from = reg.indexOf('makeColors(') + 11
-    const to = reg.indexOf('\n})\n', from) + 2
+    const source = colorsSource(registerSource(id))
 
-    if (from > 10 && to > from) {
+    if (source === null) {
+      problems.push(`${id}: could not read makeColors(...) from register.tsx, so its colors were not checked`)
+    } else {
       try {
         const { makeColors } = await import(pathToFileURL(join(dir, 'hooks', 'make-colors.js')).href)
-        const { problems: notes } = makeColors(new Function('return ' + reg.slice(from, to))())
+        const { problems: notes } = makeColors(new Function('return ' + source)())
 
         for (const n of notes.filter(n => n.startsWith("Desktop won't paint"))) {
           problems.push(`${id}: ${n}`)
