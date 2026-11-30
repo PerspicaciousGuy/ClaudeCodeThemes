@@ -4,12 +4,15 @@ What changed in the library, by release. Releases follow the `theme-library` plu
 
 Update this file when you add themes or change the tools, and bump `theme-library`'s version in `theme-library/.claude-plugin/plugin.json` when its behavior changes.
 
-## Unreleased (97 themes)
+## 0.6.4: 2026-11-30 (97 themes)
 
 **New themes (3) in `theme-library`**: new art styles
 - `lowpoly-lake` (dark): a twilight built from flat-shaded triangles, with faceted mountains, an octagonal moon and a lake whose facets shimmer.
 - `stitch-cottage` (light): a cross-stitch sampler on cream linen: a cottage, a tree, hills, a sun and a flower border, all X stitches, with stepping smoke.
 - `mosaic-shore` (light): a Roman-style mosaic of a golden sun over scalloped waves and two fish, in small tiles with dark grout and a few glinting tiles.
+
+**theme-library**
+- Now holds 92 themes, up from 89. The 5 live themes are still left out of it.
 
 ## 0.6.3: 2026-11-22 (94 themes)
 
