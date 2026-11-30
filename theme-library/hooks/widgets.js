@@ -6,13 +6,17 @@ import { MASCOT_CSS, sprite } from './mascot.js'
 const MONO = "ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace"
 const SANS = "'Segoe UI', system-ui, -apple-system, sans-serif"
 const SERIF = "Cambria, 'Palatino Linotype', Palatino, 'Times New Roman', serif"
+const HAND = "'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive"
 
 /**
  * How the widgets look. Each skin is one family of themes:
  * paper (warm cream and ink), neon (glowing lines on dark glass), pixel (square tiles),
  * blueprint (thin drafted lines), deco (gold on navy), frost (frosted glass), wood (brass on dark wood),
  * ink (brush on rice paper), riso (two-colour print), terminal (green phosphor), amber (console glass),
- * pastel (soft candy tiles) and spooky (pumpkin orange on purple).
+ * pastel (soft candy tiles), reef (teal glass pebbles), dune (baked adobe), ice (cut crystals),
+ * festive (starbursts), porthole (bolted brass), leaf (green leaves), woodcut (printing blocks),
+ * chalk (slate), facet (cut gems), stitch (cross-stitch), mosaic (tiles), forge (riveted iron)
+ * and spooky (pumpkin orange on purple).
  */
 const SKINS = {
   paper: { frame: 'note', tilt: true, fill: '#fbf6ea', fillOpacity: 0.93, stroke: '#3a2e24', strokeWidth: 3.2, light: true, ink: '#3a2e24', accent: '#d8a44a', hot: '#c8402f', shadow: 0.14, font: MONO, weight: 800 },
@@ -33,7 +37,6 @@ const SKINS = {
   amber: { frame: 'panel', fill: '#1a1105', fillOpacity: 0.88, stroke: '#ffb000', strokeWidth: 2.4, glow: '#ffb000', ink: '#ffc94a', accent: '#ff9a00', hot: '#ff5a2a', shadow: 0, font: MONO, weight: 700 },
   // Soft rounded candy tiles with a pink edge.
   pastel: { frame: 'scallop', tilt: true, fill: '#fff8fb', fillOpacity: 0.95, stroke: '#f7b6cf', strokeWidth: 4.5, light: true, ink: '#6a4a5e', accent: '#f48fb1', hot: '#6fbf9e', shadow: 0.2, shadowColor: '#a06a88', font: SANS, weight: 700 },
-  // Dusk purple with pumpkin orange.
   // Teal glass pebbles with coral rims and rising bubbles, for reefs and tide pools.
   reef: { frame: 'pebble', fill: '#06323f', fillOpacity: 0.88, stroke: '#ff8f6b', strokeWidth: 3, inner: '#5fe0d0', ink: '#d6fff6', accent: '#4fe0c8', hot: '#ff8f6b', shadow: 0.2, font: SANS, weight: 700 },
   // Baked adobe with a stepped roofline and a zigzag band, for deserts.
@@ -46,6 +49,19 @@ const SKINS = {
   porthole: { frame: 'porthole', fill: '#0f2a3c', fillOpacity: 0.9, stroke: '#c9a45a', strokeWidth: 6, inner: '#c9a45a', ink: '#e8f2f6', accent: '#6fc4d8', hot: '#ffb25a', shadow: 0.3, font: SERIF, weight: 700 },
   // A green leaf with a stem, for greenhouses and autumn woods.
   leaf: { frame: 'leaf', fill: '#12301e', fillOpacity: 0.9, stroke: '#8fcf6a', strokeWidth: 3, ink: '#e6f7d4', accent: '#b5e36a', hot: '#ff9a3a', shadow: 0.25, font: SERIF, weight: 700 },
+  // A hand-cut printing block: black on cream with a hard shadow and hatched corners.
+  woodcut: { frame: 'block', fill: '#efe4cc', fillOpacity: 0.97, stroke: '#1a1512', strokeWidth: 4, light: true, ink: '#1a1512', accent: '#e8955a', hot: '#b8381f', shadow: 1, shadowColor: '#1a1512', shadowDx: 5, shadowDy: 5, font: SERIF, weight: 800 },
+  // Chalk on slate: wobbly doubled lines and hand lettering.
+  chalk: { frame: 'slate', fill: '#25302c', fillOpacity: 0.92, stroke: '#e8ede6', strokeOpacity: 0.85, strokeWidth: 2.2, ink: '#eef3ea', accent: '#8cc8e0', hot: '#f2d06a', shadow: 0.2, font: HAND, weight: 600 },
+  // A cut gem of flat triangles, for low-poly scenes.
+  facet: { frame: 'gem', fill: '#2c2456', fillOpacity: 0.92, stroke: '#c9a8e8', strokeWidth: 2.4, ink: '#f4ecff', accent: '#b07ac8', hot: '#ffc9a8', shadow: 0.25, font: SANS, weight: 700 },
+  // A linen sampler with a cross-stitched border.
+  stitch: { frame: 'sampler', fill: '#f4ecd8', fillOpacity: 0.97, stroke: '#cbb98f', strokeWidth: 1.6, light: true, ink: '#4a2a26', accent: '#a8c47a', hot: '#b4362e', shadow: 0.2, font: MONO, weight: 800, inset: 11 },
+  // A panel of little tiles set in dark grout.
+  mosaic: { frame: 'tessera', fill: '#f4e7c6', fillOpacity: 0.97, stroke: '#2a2018', strokeWidth: 2.4, light: true, ink: '#172a4a', accent: '#7cbcd4', hot: '#c4562a', shadow: 0.25, font: SERIF, weight: 800, inset: 11 },
+  // Riveted iron, still warm from the fire.
+  forge: { frame: 'iron', fill: '#2a2220', fillOpacity: 0.94, stroke: '#7a665a', strokeWidth: 3.6, glow: '#ff6a1f', ink: '#ffdcb4', accent: '#ff8a2a', hot: '#ffd24a', shadow: 0.35, font: SERIF, weight: 700 },
+  // Dusk purple with pumpkin orange.
   spooky: { frame: 'tomb', fill: '#1a0f24', fillOpacity: 0.9, stroke: '#ff8a1f', strokeWidth: 3, glow: '#ff8a1f', ink: '#ffd9a0', accent: '#ff8a1f', hot: '#b27cff', shadow: 0.3, font: SERIF, weight: 700 },
 }
 
@@ -142,6 +158,27 @@ function pathOf(frame, cx, cy, g) {
 
       return `M${x0} ${y0} H${x1 - c} A${c} ${c} 0 0 1 ${x1} ${y0 + c} V${y1} H${x0 + c} A${c} ${c} 0 0 1 ${x0} ${y1 - c} Z`
     }
+    case 'block': {
+      const pts = [[x0, y0 + 3], [x0 + 22, y0], [x0 + 48, y0 + 3], [x1 - 34, y0], [x1 - 3, y0 + 2], [x1, y0 + 30], [x1 - 3, y0 + 60], [x1, y1 - 4], [x1 - 28, y1], [x1 - 58, y1 - 3], [x0 + 24, y1], [x0 + 2, y1 - 2], [x0, y1 - 34], [x0 + 3, y1 - 66]]
+
+      return `M${pts.map(([x, y]) => `${x} ${y}`).join(' L')} Z`
+    }
+    case 'slate':
+      return `M${x0 + 8} ${y0 + 2} Q${cx} ${y0 - 3} ${x1 - 9} ${y0 + 1} Q${x1 + 1} ${y0 + 2} ${x1 - 1} ${y0 + 10} Q${x1 + 3} ${cy} ${x1 - 2} ${y1 - 8} Q${x1 - 1} ${y1 + 1} ${x1 - 10} ${y1 - 1} Q${cx} ${y1 + 3} ${x0 + 9} ${y1 - 2} Q${x0 - 1} ${y1} ${x0 + 1} ${y1 - 10} Q${x0 - 3} ${cy} ${x0 + 2} ${y0 + 9} Q${x0} ${y0} ${x0 + 8} ${y0 + 2} Z`
+    case 'gem': {
+      const c = 20
+      const pts = [[x0 + c, y0], [x1 - c, y0], [x1, y0 + c], [x1, y1 - c], [x1 - c, y1], [x0 + c, y1], [x0, y1 - c], [x0, y0 + c]]
+
+      return `M${pts.map(([x, y]) => `${x} ${y}`).join(' L')} Z`
+    }
+    case 'sampler':
+    case 'tessera':
+      return round(3)
+    case 'iron': {
+      const c = 14
+
+      return `M${x0 + c} ${y0} H${x1 - c} A${c} ${c} 0 0 0 ${x1} ${y0 + c} V${y1 - c} A${c} ${c} 0 0 0 ${x1 - c} ${y1} H${x0 + c} A${c} ${c} 0 0 0 ${x0} ${y1 - c} V${y0 + c} A${c} ${c} 0 0 0 ${x0 + c} ${y0} Z`
+    }
     case 'scallop': {
       const n = 14
       const r0 = 47 - g
@@ -218,6 +255,63 @@ function decor(skin, cx, cy) {
       }).join('')
     case 'leaf':
       return `<path d="M${x1 - 2} ${y1 - 2} l11 11" stroke="${skin.stroke}" stroke-width="3.4" stroke-linecap="round"/><path d="M${x0 + 10} ${y1 - 22} Q${cx - 10} ${cy + 10} ${x1 - 22} ${y0 + 10}" fill="none" stroke="${skin.stroke}" stroke-opacity=".18" stroke-width="1.4"/>`
+    case 'block': {
+      const cut = d => `<path d="${d}" stroke="${skin.stroke}" stroke-width="1.4" stroke-opacity=".75" fill="none"/>`
+      const corner = (x, y, sx, sy) => [8, 13, 18].map(k => `M${x + sx * k} ${y + sy * 4} L${x + sx * 4} ${y + sy * k}`).join('')
+
+      return cut(corner(x0, y0, 1, 1) + corner(x1, y1, -1, -1))
+    }
+    case 'slate':
+      return `<path d="${pathOf('slate', cx + 1.5, cy + 1, 4)}" fill="none" stroke="${skin.stroke}" stroke-opacity=".4" stroke-width="1.1" stroke-dasharray="17 3 6 2"/><path d="M${x1 - 15} ${y0 + 9} v10 M${x1 - 20} ${y0 + 14} h10" stroke="#f2d06a" stroke-opacity=".8" stroke-width="1.3" stroke-linecap="round"/><g fill="#fff" fill-opacity=".35"><circle cx="${x0 + 13}" cy="${y1 - 14}" r="1.2"/><circle cx="${x0 + 20}" cy="${y1 - 9}" r=".9"/><circle cx="${x0 + 11}" cy="${y0 + 15}" r=".9"/></g>`
+    case 'gem': {
+      const tri = (pts, color, o) => `<path d="M${pts.map(([x, y]) => `${x} ${y}`).join(' L')} Z" fill="${color}" fill-opacity="${o}"/>`
+
+      return (
+        tri([[x0 + 20, y0], [x1 - 20, y0], [cx - 8, cy - 30]], '#fff', 0.14) +
+        tri([[x1 - 20, y0], [x1, y0 + 20], [cx + 26, cy - 14]], '#fff', 0.24) +
+        tri([[x0, y0 + 20], [x0 + 20, y0], [cx - 30, cy - 12]], '#fff', 0.08) +
+        tri([[x0, y1 - 20], [x0 + 20, y1], [cx - 22, cy + 26]], '#000', 0.2) +
+        tri([[x1, y1 - 20], [x1 - 20, y1], [cx + 14, cy + 34]], '#000', 0.3) +
+        tri([[x1, y0 + 20], [x1, y1 - 20], [cx + 34, cy + 6]], '#000', 0.14)
+      )
+    }
+    case 'sampler': {
+      const cross = (x, y) => `M${x - 2.8} ${y - 2.8} l5.6 5.6 M${x + 2.8} ${y - 2.8} l-5.6 5.6`
+      let red = ''
+      let blue = ''
+
+      for (let i = 0; i < 9; i++) {
+        const p = -48 + 12 * i
+
+        if (i === 0 || i === 8) {
+          blue += cross(cx + p, y0 + 6) + cross(cx + p, y1 - 6)
+        } else {
+          red += cross(cx + p, y0 + 6) + cross(cx + p, y1 - 6) + cross(x0 + 6, cy + p) + cross(x1 - 6, cy + p)
+        }
+      }
+
+      return `<path d="${red}" stroke="${skin.hot}" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="${blue}" stroke="#2f4a78" stroke-width="1.8" stroke-linecap="round" fill="none"/>`
+    }
+    case 'tessera': {
+      const colors = ['#1f4f7a', '#2f6f96', '#17365a']
+      const tile = (x, y, c) => `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="7.8" height="7.8" rx="1" fill="${c}"/>`
+      let out = ''
+
+      for (let i = 0; i < 12; i++) {
+        const at = 1.5 + i * 9.2
+        const corner = i === 0 || i === 11
+
+        out += tile(x0 + at, y0 + 1.5, corner ? '#e0a030' : colors[i % 3]) + tile(x0 + at, y1 - 9.3, corner ? '#e0a030' : colors[(i + 1) % 3])
+        if (!corner) out += tile(x0 + 1.5, y0 + at, colors[(i + 2) % 3]) + tile(x1 - 9.3, y0 + at, colors[i % 3])
+      }
+
+      return out
+    }
+    case 'iron': {
+      const rivets = [[x0 + 17, y0 + 8], [x1 - 17, y0 + 8], [x0 + 17, y1 - 8], [x1 - 17, y1 - 8]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#8a766a"/><circle cx="${x - 0.9}" cy="${y - 0.9}" r="1.1" fill="#fff" fill-opacity=".45"/>`).join('')
+
+      return `<path d="M${cx - 20} ${y0 + 7} H${cx + 20}" stroke="${skin.accent}" stroke-width="3" stroke-linecap="round"/>${rivets}`
+    }
     case 'glass':
       return `<path d="M${x0 + 10} ${y0 + 32} Q${x0 + 14} ${y0 + 12} ${x0 + 36} ${y0 + 8} Q${x0 + 22} ${y0 + 20} ${x0 + 10} ${y0 + 32} Z" fill="#fff" fill-opacity=".28"/>`
     default:
@@ -247,13 +341,14 @@ function label(skin, cx, y, text, size = 11, halo = false) {
 function context(skin, cx, cy, percent) {
   const known = typeof percent === 'number'
   const p = known ? Math.max(0, Math.min(100, percent)) : 0
-  const top = cy + R - 4 - ((2 * R - 8) * p) / 100
+  const edge = skin.inset ?? 4
+  const top = cy + R - edge - (2 * (R - edge) * p) / 100
   const color = p >= 90 ? '#e0483a' : p >= 70 ? '#e8862b' : skin.accent
   const id = 'wg-clip-ctx'
   const crest = skin.crisp
     ? `<rect x="${cx - R}" y="${top}" width="${2 * R}" height="${R + cy - top}" fill="${color}" fill-opacity="${skin.light === true ? 1 : 0.62}"/>`
     : `<path class="wg-wave" d="M${cx - R - 30} ${top} q15 -6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 L${cx + R + 30} ${cy + R} L${cx - R - 30} ${cy + R} Z" fill="${color}" fill-opacity="${skin.light === true ? 1 : 0.62}"/>`
-  const o = outline(skin, cx, cy, -3)
+  const o = outline(skin, cx, cy, -(skin.inset ?? 3))
   const defs = `<clipPath id="${id}"><${o.tag} ${o.attrs}/></clipPath>`
   // On a dark or glassy plate the cup is bright, so the text gets a dark halo to stay readable.
   const halo = skin.light !== true

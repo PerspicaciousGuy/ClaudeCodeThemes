@@ -4,6 +4,20 @@ What changed in the library, by release. Releases follow the `theme-library` plu
 
 Update this file when you add themes or change the tools, and bump `theme-library`'s version in `theme-library/.claude-plugin/plugin.json` when its behavior changes.
 
+## 0.6.5: 2026-11-30 (102 themes)
+
+**New themes (5) in `theme-library`**: a light batch, with a night twin for the village
+- `village-morning` (light) and `village-night` (dark): a Japanese village below a snow-capped mountain, with tiled roofs, a red bridge over a koi stream and a persimmon tree; swallows by day, lit paper windows and fireflies by night. The two are day and night twins.
+- `watercolor-hills` (light): washes of colour across a paper sky, layered painted hills, hot-air balloons, a cottage, wildflowers and drifting seeds.
+- `bakery-window` (light): a shopfront with steaming bread, striped awnings, a swinging pretzel sign, a sleeping cat and sparrows.
+- `waterfall-gorge` (light): two falls down layered cliffs into a turquoise pool, with spray, a rainbow, ferns, birds and butterflies.
+
+**theme-library**
+- Six new widget looks (25 in all): `woodcut` (printing blocks), `chalk` (slate), `facet` (cut gems), `stitch` (cross-stitch), `mosaic` (tiles) and `forge` (riveted iron). `/ccthemes widgets look <name>` takes them like the rest.
+- Every scene theme has a named widget look again, including the 13 added in 0.6.3 and 0.6.4. The new themes have one too, and some have a hat for the critter.
+- In the villages and the gorge, the critter keeps to dry ground.
+- Now holds 97 themes, up from 92. The 5 live themes are still left out of it.
+
 ## 0.6.4: 2026-11-30 (97 themes)
 
 **New themes (3) in `theme-library`**: new art styles

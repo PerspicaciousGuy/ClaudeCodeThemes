@@ -171,22 +171,28 @@ const LOOKS: Record<string, readonly string[]> = {
   deco: ['art-deco', 'stained-glass', 'lantern-festival', 'night-market', 'harvest-moon'],
   spooky: ['halloween-night', 'haunted-manor', 'spooky-hollow'],
   wood: ['hearth', 'reading-room', 'snow-cabin', 'snow-cabin-day', 'pixel-cafe', 'rainy-window', 'isometric-room', 'forest-trail', 'forest-floor', 'pirate-cove', 'pirate-cove-night', 'bakery-window'],
-  ink: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'midnight-ink', 'village-morning', 'village-night'],
+  ink: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'midnight-ink', 'village-morning', 'village-night', 'rice-terraces'],
   riso: ['risograph', 'halftone-harbor', 'halftone-harbor-night', 'papercut-peaks', 'papercut-peaks-night', 'origami-bay'],
   reef: ['abyss-lantern', 'coral-reef', 'coral-reef-calm', 'tide-pool'],
   dune: ['desert-night', 'desert-noon'],
   ice: ['aurora-field', 'fog-valley', 'fog-valley-night', 'winter-lights', 'snow-station'],
   festive: ['new-year-fireworks', 'new-year-fireworks-calm'],
-  porthole: ['beacon-cove', 'moonlit-shore', 'night-train'],
-  leaf: ['greenhouse-rain', 'autumn-forest', 'waterfall-gorge'],
-  pastel: ['sakura-drift', 'spring-rain', 'rooftop-garden', 'rooftop-garden-night', 'meadow-hours', 'sunny-shore', 'summer-fireflies', 'cloud-sea', 'watercolor-hills'],
+  porthole: ['beacon-cove', 'moonlit-shore', 'night-train', 'station-window'],
+  leaf: ['greenhouse-rain', 'autumn-forest', 'waterfall-gorge', 'glow-grove'],
+  woodcut: ['woodcut-cabin', 'woodcut-cabin-night', 'woodcut-harbor', 'woodcut-rain-city'],
+  chalk: ['chalk-observatory'],
+  facet: ['lowpoly-lake'],
+  stitch: ['stitch-cottage'],
+  mosaic: ['mosaic-shore'],
+  forge: ['forge-glow'],
+  pastel: ['sakura-drift', 'spring-rain', 'rooftop-garden', 'rooftop-garden-night', 'meadow-hours', 'sunny-shore', 'summer-fireflies', 'cloud-sea', 'watercolor-hills', 'windfarm-dusk'],
 }
 
 // A hat for the critter on some themes; the rest follow the widget look.
 const HATS: Record<string, readonly string[]> = {
-  pirate: ['pirate-cove', 'pirate-cove-night', 'beacon-cove', 'moonlit-shore'],
-  beanie: ['snow-cabin', 'snow-cabin-day', 'snow-station', 'winter-lights', 'fog-valley', 'fog-valley-night'],
-  straw: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'lantern-festival', 'village-morning', 'village-night'],
+  pirate: ['pirate-cove', 'pirate-cove-night', 'beacon-cove', 'moonlit-shore', 'woodcut-harbor'],
+  beanie: ['snow-cabin', 'snow-cabin-day', 'snow-station', 'winter-lights', 'fog-valley', 'fog-valley-night', 'woodcut-cabin', 'woodcut-cabin-night'],
+  straw: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'lantern-festival', 'village-morning', 'village-night', 'rice-terraces'],
   tophat: ['art-deco', 'stained-glass', 'night-market'],
 }
 const LOOK_HATS: Partial<Record<WidgetSkin, string>> = { spooky: 'witch', neon: 'shades', terminal: 'shades', amber: 'shades', blueprint: 'hardhat' }
