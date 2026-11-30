@@ -133,7 +133,7 @@ export function buildScene() {
 @keyframes bob{from{transform:translateY(-14px) rotate(-1.4deg)}to{transform:translateY(14px) rotate(1.6deg)}}
 @keyframes bird{from{transform:translate(-120px,20px)}to{transform:translate(1760px,-40px)}}
 @keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(.35)}}
-@keyframes seed{0%{transform:translate(0,0)}50%{transform:translate(210px,-130px)}100%{transform:translate(440px,-90px)}}
+@keyframes seed{0%{transform:translate(0,0);opacity:0}12%{opacity:1}50%{transform:translate(210px,-130px)}85%{opacity:1}100%{transform:translate(440px,-90px);opacity:0}}
 @keyframes nod{from{transform:rotate(-7deg)}to{transform:rotate(8deg)}}
 @media (prefers-reduced-motion:reduce){.breathe,.voyage,.bob,.bird,.flap,.seed,.nod{animation:none}}
 `

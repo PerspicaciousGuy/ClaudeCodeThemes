@@ -153,7 +153,7 @@ export function buildScene() {
 @keyframes lamp{from{opacity:.7}to{opacity:1}}
 @keyframes shaft{from{opacity:.5}to{opacity:1}}
 @keyframes mote{from{transform:translate(0,0)}to{transform:translate(46px,-58px)}}
-@keyframes petal{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(-340px,720px) rotate(560deg)}}
+@keyframes petal{0%{transform:translate(0,0) rotate(0);opacity:1}78%{opacity:1}100%{transform:translate(-340px,720px) rotate(560deg);opacity:0}}
 @media (prefers-reduced-motion:reduce){.steam,.hem,.swing,.leafsway,.breath,.head,.tail,.peck,.lamp,.shaft,.mote,.petal{animation:none}}
 `
 

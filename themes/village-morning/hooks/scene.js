@@ -205,7 +205,7 @@ export function buildScene() {
 @keyframes koi{from{transform:translate(0,0)}to{transform:translate(var(--x,90px),var(--y,-26px))}}
 @keyframes fly{from{transform:translate(-120px,0)}50%{transform:translate(820px,50px)}to{transform:translate(1760px,-30px)}}
 @keyframes wing{from{transform:scaleY(1)}to{transform:scaleY(-.5)}}
-@keyframes leafy{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(-260px,620px) rotate(520deg)}}
+@keyframes leafy{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}80%{opacity:1}100%{transform:translate(-260px,620px) rotate(520deg);opacity:0}}
 @keyframes lamp{from{opacity:.75}to{opacity:1}}
 @keyframes tw{from{opacity:.2}to{opacity:1}}
 @keyframes ff{0%{transform:translate(0,0)}33%{transform:translate(34px,-30px)}66%{transform:translate(-22px,-12px)}100%{transform:translate(18px,28px)}}
@@ -316,7 +316,7 @@ export function buildScene() {
   let falling = ''
 
   for (let i = 0; i < 9; i++) {
-    const x = r1(1200 + r() * 420)
+    const x = r1(1360 + r() * 240)
     const y = r1(220 + r() * 160)
 
     falling += `<g class="leafy" style="--d:${r1(14 + r() * 14)}s;--l:${r1(-r() * 26)}s"><ellipse cx="${x}" cy="${y}" rx="9" ry="4.5" fill="${i % 3 === 0 ? P.fruit : P.leaf[1]}"/></g>`

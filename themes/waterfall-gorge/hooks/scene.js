@@ -88,7 +88,7 @@ function fall(r, id, x, top, bottom, w, speed) {
   const paint = (which, color, width, opacity) => {
     let d = ''
 
-    for (let k = -1; k < Math.ceil((bottom - top) / PERIOD) + 1; k++) {
+    for (let k = -2; k < Math.ceil((bottom - top) / PERIOD) + 1; k++) {
       for (const s of one.filter((_, i) => i % 3 === which)) {
         d += `M${s.x} ${Math.round(top + k * PERIOD + s.y)}v${Math.round(s.h)}`
       }
