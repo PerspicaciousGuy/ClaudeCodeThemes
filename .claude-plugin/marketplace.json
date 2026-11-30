@@ -243,6 +243,11 @@
       "description": "A pixel-art view of space: a ringed gas giant, a small moon, a nebula, parallax stars, a passing ship and shooting stars. Dark."
     },
     {
+      "name": "lowpoly-lake",
+      "source": "./themes/lowpoly-lake",
+      "description": "A twilight in faceted low-poly style: a violet sky, two ridges of mountains, a faceted moon and a lake of shimmering triangles. Dark."
+    },
+    {
       "name": "meadow-hours",
       "source": "./themes/meadow-hours",
       "description": "A rolling meadow that follows your clock: dawn, day, dusk and night, with a moving sun and moon, butterflies by day and fireflies after dark. Dark."
@@ -256,6 +261,11 @@
       "name": "moonlit-shore",
       "source": "./themes/moonlit-shore",
       "description": "A pixel-art beach at night: a moon and its glitter on the sea, stars, a campfire with sparks, a lantern boat and a crab. Dark."
+    },
+    {
+      "name": "mosaic-shore",
+      "source": "./themes/mosaic-shore",
+      "description": "A Roman-style tile mosaic: a golden sun with rays over scalloped blue waves, two fish and a navy border, made of small tesserae with dark grout, a few tiles glinting. Light."
     },
     {
       "name": "neon-rain",
@@ -411,6 +421,11 @@
       "name": "station-window",
       "source": "./themes/station-window",
       "description": "A view from a space station: a thick bolted window frame, the curve of a sunlit Earth with drifting cloud bands, a sunrise on the limb, a passing satellite and a console strip of blinking lights. Dark."
+    },
+    {
+      "name": "stitch-cottage",
+      "source": "./themes/stitch-cottage",
+      "description": "A cross-stitch sampler on cream linen: a cottage with a red roof, a round tree, green hills, a sun with rays and a flower border, all made of X stitches, with smoke curling up. Light."
     },
     {
       "name": "summer-fireflies",

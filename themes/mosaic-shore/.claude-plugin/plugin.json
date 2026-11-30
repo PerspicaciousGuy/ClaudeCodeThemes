@@ -1,0 +1,19 @@
+{
+  "name": "mosaic-shore",
+  "version": "0.1.0",
+  "description": "A Roman-style tile mosaic: a golden sun with rays over scalloped blue waves, two fish and a navy border, made of small tesserae with dark grout, a few tiles glinting. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "mosaic",
+    "tiles",
+    "roman",
+    "sea",
+    "light"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "stitch-cottage",
+  "version": "0.1.0",
+  "description": "A cross-stitch sampler on cream linen: a cottage with a red roof, a round tree, green hills, a sun with rays and a flower border, all made of X stitches, with smoke curling up. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "cross-stitch",
+    "embroidery",
+    "cottage",
+    "sampler",
+    "light"
+  ]
+}

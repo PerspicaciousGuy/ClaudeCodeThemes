@@ -38,48 +38,51 @@ import * as s41 from './scenes/isometric-room.js'
 import * as s42 from './scenes/koi-pond.js'
 import * as s43 from './scenes/lantern-festival.js'
 import * as s44 from './scenes/low-orbit.js'
-import * as s45 from './scenes/meadow-hours.js'
-import * as s47 from './scenes/moonlit-shore.js'
-import * as s48 from './scenes/neon-rain.js'
-import * as s49 from './scenes/neon-rain-calm.js'
-import * as s50 from './scenes/new-year-fireworks.js'
-import * as s51 from './scenes/new-year-fireworks-calm.js'
-import * as s52 from './scenes/night-market.js'
-import * as s53 from './scenes/night-train.js'
-import * as s54 from './scenes/origami-bay.js'
-import * as s55 from './scenes/oscilloscope.js'
-import * as s56 from './scenes/oscilloscope-calm.js'
-import * as s58 from './scenes/papercut-peaks.js'
-import * as s59 from './scenes/papercut-peaks-night.js'
-import * as s60 from './scenes/pirate-cove.js'
-import * as s61 from './scenes/pirate-cove-night.js'
-import * as s62 from './scenes/pixel-cafe.js'
-import * as s63 from './scenes/rainy-window.js'
-import * as s64 from './scenes/reading-room.js'
-import * as s65 from './scenes/retro-grid.js'
-import * as s66 from './scenes/rice-terraces.js'
-import * as s67 from './scenes/risograph.js'
-import * as s68 from './scenes/rooftop-garden.js'
-import * as s69 from './scenes/rooftop-garden-night.js'
-import * as s70 from './scenes/sakura-drift.js'
-import * as s71 from './scenes/snow-cabin.js'
-import * as s72 from './scenes/snow-cabin-day.js'
-import * as s73 from './scenes/snow-station.js'
-import * as s74 from './scenes/spooky-hollow.js'
-import * as s75 from './scenes/spring-rain.js'
-import * as s76 from './scenes/stained-glass.js'
-import * as s77 from './scenes/station-window.js'
-import * as s78 from './scenes/summer-fireflies.js'
-import * as s79 from './scenes/sunny-shore.js'
-import * as s80 from './scenes/tide-pool.js'
-import * as s81 from './scenes/torch-dungeon.js'
-import * as s82 from './scenes/ukiyo-e-wave.js'
-import * as s83 from './scenes/windfarm-dusk.js'
-import * as s84 from './scenes/winter-lights.js'
-import * as s85 from './scenes/woodcut-cabin.js'
-import * as s86 from './scenes/woodcut-cabin-night.js'
-import * as s87 from './scenes/woodcut-harbor.js'
-import * as s88 from './scenes/woodcut-rain-city.js'
+import * as s45 from './scenes/lowpoly-lake.js'
+import * as s46 from './scenes/meadow-hours.js'
+import * as s48 from './scenes/moonlit-shore.js'
+import * as s49 from './scenes/mosaic-shore.js'
+import * as s50 from './scenes/neon-rain.js'
+import * as s51 from './scenes/neon-rain-calm.js'
+import * as s52 from './scenes/new-year-fireworks.js'
+import * as s53 from './scenes/new-year-fireworks-calm.js'
+import * as s54 from './scenes/night-market.js'
+import * as s55 from './scenes/night-train.js'
+import * as s56 from './scenes/origami-bay.js'
+import * as s57 from './scenes/oscilloscope.js'
+import * as s58 from './scenes/oscilloscope-calm.js'
+import * as s60 from './scenes/papercut-peaks.js'
+import * as s61 from './scenes/papercut-peaks-night.js'
+import * as s62 from './scenes/pirate-cove.js'
+import * as s63 from './scenes/pirate-cove-night.js'
+import * as s64 from './scenes/pixel-cafe.js'
+import * as s65 from './scenes/rainy-window.js'
+import * as s66 from './scenes/reading-room.js'
+import * as s67 from './scenes/retro-grid.js'
+import * as s68 from './scenes/rice-terraces.js'
+import * as s69 from './scenes/risograph.js'
+import * as s70 from './scenes/rooftop-garden.js'
+import * as s71 from './scenes/rooftop-garden-night.js'
+import * as s72 from './scenes/sakura-drift.js'
+import * as s73 from './scenes/snow-cabin.js'
+import * as s74 from './scenes/snow-cabin-day.js'
+import * as s75 from './scenes/snow-station.js'
+import * as s76 from './scenes/spooky-hollow.js'
+import * as s77 from './scenes/spring-rain.js'
+import * as s78 from './scenes/stained-glass.js'
+import * as s79 from './scenes/station-window.js'
+import * as s80 from './scenes/stitch-cottage.js'
+import * as s81 from './scenes/summer-fireflies.js'
+import * as s82 from './scenes/sunny-shore.js'
+import * as s83 from './scenes/tide-pool.js'
+import * as s84 from './scenes/torch-dungeon.js'
+import * as s85 from './scenes/ukiyo-e-wave.js'
+import * as s86 from './scenes/windfarm-dusk.js'
+import * as s87 from './scenes/winter-lights.js'
+import * as s88 from './scenes/woodcut-cabin.js'
+import * as s89 from './scenes/woodcut-cabin-night.js'
+import * as s90 from './scenes/woodcut-harbor.js'
+import * as s91 from './scenes/woodcut-rain-city.js'
 
 const data = [
   {
@@ -2107,6 +2110,49 @@ const data = [
     }
   },
   {
+    "id": "lowpoly-lake",
+    "title": "Lowpoly Lake",
+    "blurb": "A twilight in faceted low-poly style: a violet sky, two ridges of mountains, a faceted moon and a lake of shimmering triangles. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "lowpoly",
+      "facets",
+      "twilight",
+      "lake",
+      "dark"
+    ],
+    "glass": {
+      "blur": 6,
+      "opacity": 0.6,
+      "tint": "#171430"
+    },
+    "colors": {
+      "label": "Lowpoly Lake",
+      "only": "dark",
+      "roles": {
+        "accent": "#f08aa0",
+        "danger": "#ff8a7a",
+        "success": "#8fcf8a",
+        "warning": "#f0c45a",
+        "pro": "#b9a4f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#14122a",
+            "surface-1": "#1b1938",
+            "surface-2": "#252248",
+            "surface-3": "#2f2b58",
+            "text-primary": "#f0ecfa",
+            "text-secondary": "#cbc6e0",
+            "text-muted": "#a09abf"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "meadow-hours",
     "title": "Meadow Hours",
     "blurb": "A rolling meadow that follows your clock: dawn, day, dusk and night, with a moving sun and moon, butterflies by day and fireflies after dark. Dark.",
@@ -2227,6 +2273,48 @@ const data = [
       }
     },
     "twin": "sunny-shore"
+  },
+  {
+    "id": "mosaic-shore",
+    "title": "Mosaic Shore",
+    "blurb": "A Roman-style tile mosaic: a golden sun with rays over scalloped blue waves, two fish and a navy border, made of small tesserae with dark grout, a few tiles glinting. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "mosaic",
+      "tiles",
+      "roman",
+      "sea",
+      "light"
+    ],
+    "glass": {
+      "blur": 6,
+      "opacity": 0.64,
+      "tint": "#f4e9cf"
+    },
+    "colors": {
+      "label": "Mosaic Shore",
+      "only": "light",
+      "roles": {
+        "accent": "#a8442a",
+        "danger": "#a8281f",
+        "success": "#2f6f48",
+        "warning": "#865400",
+        "pro": "#5e4a9f"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#ead9b8",
+            "surface-1": "#f1e4c8",
+            "surface-2": "#f8f0dc",
+            "text-primary": "#2a2218",
+            "text-secondary": "#4d4030",
+            "text-muted": "#645642"
+          }
+        }
+      }
+    }
   },
   {
     "id": "neon-rain",
@@ -3572,6 +3660,48 @@ const data = [
     }
   },
   {
+    "id": "stitch-cottage",
+    "title": "Stitch Cottage",
+    "blurb": "A cross-stitch sampler on cream linen: a cottage with a red roof, a round tree, green hills, a sun with rays and a flower border, all made of X stitches, with smoke curling up. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "cross-stitch",
+      "embroidery",
+      "cottage",
+      "sampler",
+      "light"
+    ],
+    "glass": {
+      "blur": 6,
+      "opacity": 0.62,
+      "tint": "#f3ead5"
+    },
+    "colors": {
+      "label": "Stitch Cottage",
+      "only": "light",
+      "roles": {
+        "accent": "#a8322a",
+        "danger": "#a8281f",
+        "success": "#2f6f48",
+        "warning": "#865400",
+        "pro": "#5e4a9f"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#e6dac0",
+            "surface-1": "#eee4ce",
+            "surface-2": "#f7f0e0",
+            "text-primary": "#2b2118",
+            "text-secondary": "#4f4234",
+            "text-muted": "#665646"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "summer-fireflies",
     "title": "Summer Fireflies",
     "blurb": "A meadow at dusk: fireflies blinking and drifting over swaying grass, a thin moon, first stars and the last orange glow on the horizon. Dark.",
@@ -4048,6 +4178,6 @@ const data = [
     }
   }
 ]
-const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, null, null, s17, s18, s19, s20, s21, s22, s23, s24, s25, null, s27, s28, s29, null, s31, s32, s33, s34, s35, s36, s37, null, null, s40, s41, s42, s43, s44, s45, null, s47, s48, s49, s50, s51, s52, s53, s54, s55, s56, null, s58, s59, s60, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88]
+const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, null, null, s17, s18, s19, s20, s21, s22, s23, s24, s25, null, s27, s28, s29, null, s31, s32, s33, s34, s35, s36, s37, null, null, s40, s41, s42, s43, s44, s45, s46, null, s48, s49, s50, s51, s52, s53, s54, s55, s56, s57, s58, null, s60, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91]
 
 export const THEMES = data.map((d, i) => ({ ...d, build: scenes[i] === null ? null : scenes[i].buildScene }))

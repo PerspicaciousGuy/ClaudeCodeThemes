@@ -1,0 +1,19 @@
+{
+  "name": "lowpoly-lake",
+  "version": "0.1.0",
+  "description": "A twilight in faceted low-poly style: a violet sky, two ridges of mountains, a faceted moon and a lake of shimmering triangles. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "lowpoly",
+    "facets",
+    "twilight",
+    "lake",
+    "dark"
+  ]
+}
