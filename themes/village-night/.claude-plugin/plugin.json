@@ -1,0 +1,21 @@
+{
+  "name": "village-night",
+  "version": "0.1.1",
+  "description": "A Japanese village at night: lit paper windows, a glowing stone lantern, a red bridge over a koi stream, fireflies and a full moon above a snow-capped mountain. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "village",
+    "japan",
+    "bridge",
+    "fireflies",
+    "moon",
+    "night",
+    "dark"
+  ]
+}

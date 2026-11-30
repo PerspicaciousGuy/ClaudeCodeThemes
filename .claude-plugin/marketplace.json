@@ -38,6 +38,11 @@
       "description": "A forest in autumn at golden dusk: trees in red, orange and gold, leaves spiraling down, slanting light and a carpet of fallen leaves. Dark."
     },
     {
+      "name": "bakery-window",
+      "source": "./themes/bakery-window",
+      "description": "A bakery shopfront in the morning: shelves of warm bread with rising steam, striped awnings, a swinging pretzel sign, a cat asleep on the sill and sparrows on the pavement. Light."
+    },
+    {
       "name": "bamboo-grove",
       "source": "./themes/bamboo-grove",
       "description": "A bamboo grove in morning mist: tall green stalks in layers fading into haze, leaves swaying, slow light shafts and a few leaves falling. Light."
@@ -456,6 +461,26 @@
       "name": "ukiyo-e-wave",
       "source": "./themes/ukiyo-e-wave",
       "description": "A Japanese woodblock print: a great wave curling over scale-pattern swells, boats riding the water, a red sun and a snow-capped mountain on cream paper. Light."
+    },
+    {
+      "name": "village-morning",
+      "source": "./themes/village-morning",
+      "description": "A Japanese village in the morning: tiled roofs under a snow-capped mountain, a red bridge over a koi stream, a persimmon tree, chimney smoke and swallows. Light."
+    },
+    {
+      "name": "village-night",
+      "source": "./themes/village-night",
+      "description": "A Japanese village at night: lit paper windows, a glowing stone lantern, a red bridge over a koi stream, fireflies and a full moon above a snow-capped mountain. Dark."
+    },
+    {
+      "name": "watercolor-hills",
+      "source": "./themes/watercolor-hills",
+      "description": "A painted countryside: washes of colour bleeding across the sky, layered hills with dried-paint edges, hot-air balloons, a cottage, wildflowers and drifting seeds. Light."
+    },
+    {
+      "name": "waterfall-gorge",
+      "source": "./themes/waterfall-gorge",
+      "description": "Daylight falls in a green gorge: water pouring down layered cliffs, rising spray, a rainbow, a turquoise pool, ferns, birds and butterflies. Light."
     },
     {
       "name": "weather-mood",

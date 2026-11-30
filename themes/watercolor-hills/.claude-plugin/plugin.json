@@ -1,0 +1,21 @@
+{
+  "name": "watercolor-hills",
+  "version": "0.1.1",
+  "description": "A painted countryside: washes of colour bleeding across the sky, layered hills with dried-paint edges, hot-air balloons, a cottage, wildflowers and drifting seeds. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "watercolor",
+    "balloon",
+    "painting",
+    "meadow",
+    "cottage",
+    "day",
+    "light"
+  ]
+}

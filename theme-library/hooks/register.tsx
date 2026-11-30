@@ -170,23 +170,23 @@ const LOOKS: Record<string, readonly string[]> = {
   blueprint: ['blueprint', 'contour-map', 'contour-map-night', 'constellations'],
   deco: ['art-deco', 'stained-glass', 'lantern-festival', 'night-market', 'harvest-moon'],
   spooky: ['halloween-night', 'haunted-manor', 'spooky-hollow'],
-  wood: ['hearth', 'reading-room', 'snow-cabin', 'snow-cabin-day', 'pixel-cafe', 'rainy-window', 'isometric-room', 'forest-trail', 'forest-floor', 'pirate-cove', 'pirate-cove-night'],
-  ink: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'midnight-ink'],
+  wood: ['hearth', 'reading-room', 'snow-cabin', 'snow-cabin-day', 'pixel-cafe', 'rainy-window', 'isometric-room', 'forest-trail', 'forest-floor', 'pirate-cove', 'pirate-cove-night', 'bakery-window'],
+  ink: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'midnight-ink', 'village-morning', 'village-night'],
   riso: ['risograph', 'halftone-harbor', 'halftone-harbor-night', 'papercut-peaks', 'papercut-peaks-night', 'origami-bay'],
   reef: ['abyss-lantern', 'coral-reef', 'coral-reef-calm', 'tide-pool'],
   dune: ['desert-night', 'desert-noon'],
   ice: ['aurora-field', 'fog-valley', 'fog-valley-night', 'winter-lights', 'snow-station'],
   festive: ['new-year-fireworks', 'new-year-fireworks-calm'],
   porthole: ['beacon-cove', 'moonlit-shore', 'night-train'],
-  leaf: ['greenhouse-rain', 'autumn-forest'],
-  pastel: ['sakura-drift', 'spring-rain', 'rooftop-garden', 'rooftop-garden-night', 'meadow-hours', 'sunny-shore', 'summer-fireflies', 'cloud-sea'],
+  leaf: ['greenhouse-rain', 'autumn-forest', 'waterfall-gorge'],
+  pastel: ['sakura-drift', 'spring-rain', 'rooftop-garden', 'rooftop-garden-night', 'meadow-hours', 'sunny-shore', 'summer-fireflies', 'cloud-sea', 'watercolor-hills'],
 }
 
 // A hat for the critter on some themes; the rest follow the widget look.
 const HATS: Record<string, readonly string[]> = {
   pirate: ['pirate-cove', 'pirate-cove-night', 'beacon-cove', 'moonlit-shore'],
   beanie: ['snow-cabin', 'snow-cabin-day', 'snow-station', 'winter-lights', 'fog-valley', 'fog-valley-night'],
-  straw: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'lantern-festival'],
+  straw: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'lantern-festival', 'village-morning', 'village-night'],
   tophat: ['art-deco', 'stained-glass', 'night-market'],
 }
 const LOOK_HATS: Partial<Record<WidgetSkin, string>> = { spooky: 'witch', neon: 'shades', terminal: 'shades', amber: 'shades', blueprint: 'hardhat' }
@@ -204,6 +204,10 @@ const STAGES: Record<string, { x0: number; x1: number; y: number; lantern?: bool
   'spooky-hollow': { x0: 120, x1: 1150, y: 872, lantern: true },
   'halloween-night': { x0: 120, x1: 1100, y: 872, lantern: true },
   'haunted-manor': { x0: 120, x1: 1100, y: 872, lantern: true },
+  // Keep the critter on dry ground, short of the water.
+  'village-morning': { x0: 90, x1: 690, y: 872 },
+  'village-night': { x0: 90, x1: 690, y: 872 },
+  'waterfall-gorge': { x0: 40, x1: 400, y: 880 },
 }
 
 function skinFor(theme: Theme): WidgetSkin {

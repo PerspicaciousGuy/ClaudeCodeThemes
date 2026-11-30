@@ -1,0 +1,21 @@
+{
+  "name": "village-morning",
+  "version": "0.1.1",
+  "description": "A Japanese village in the morning: tiled roofs under a snow-capped mountain, a red bridge over a koi stream, a persimmon tree, chimney smoke and swallows. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "village",
+    "japan",
+    "bridge",
+    "koi",
+    "mountain",
+    "day",
+    "light"
+  ]
+}

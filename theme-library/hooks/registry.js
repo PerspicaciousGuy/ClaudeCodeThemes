@@ -4,85 +4,90 @@ import * as s1 from './scenes/arcade-hall.js'
 import * as s2 from './scenes/art-deco.js'
 import * as s3 from './scenes/aurora-field.js'
 import * as s4 from './scenes/autumn-forest.js'
-import * as s5 from './scenes/bamboo-grove.js'
-import * as s6 from './scenes/beacon-cove.js'
-import * as s7 from './scenes/blueprint.js'
-import * as s8 from './scenes/cassette-futurism.js'
-import * as s9 from './scenes/chalk-observatory.js'
-import * as s10 from './scenes/circuit-board.js'
-import * as s11 from './scenes/circuit-board-calm.js'
-import * as s12 from './scenes/cloud-sea.js'
-import * as s13 from './scenes/code-rain.js'
-import * as s14 from './scenes/code-rain-calm.js'
-import * as s17 from './scenes/constellations.js'
-import * as s18 from './scenes/contour-map.js'
-import * as s19 from './scenes/contour-map-night.js'
-import * as s20 from './scenes/coral-reef.js'
-import * as s21 from './scenes/coral-reef-calm.js'
-import * as s22 from './scenes/desert-night.js'
-import * as s23 from './scenes/desert-noon.js'
-import * as s24 from './scenes/fog-valley.js'
-import * as s25 from './scenes/fog-valley-night.js'
-import * as s27 from './scenes/forest-trail.js'
-import * as s28 from './scenes/forge-glow.js'
-import * as s29 from './scenes/glow-grove.js'
-import * as s31 from './scenes/greenhouse-rain.js'
-import * as s32 from './scenes/halftone-harbor.js'
-import * as s33 from './scenes/halftone-harbor-night.js'
-import * as s34 from './scenes/halloween-night.js'
-import * as s35 from './scenes/harvest-moon.js'
-import * as s36 from './scenes/haunted-manor.js'
-import * as s37 from './scenes/hearth.js'
-import * as s40 from './scenes/ink-wash.js'
-import * as s41 from './scenes/isometric-room.js'
-import * as s42 from './scenes/koi-pond.js'
-import * as s43 from './scenes/lantern-festival.js'
-import * as s44 from './scenes/low-orbit.js'
-import * as s45 from './scenes/lowpoly-lake.js'
-import * as s46 from './scenes/meadow-hours.js'
-import * as s48 from './scenes/moonlit-shore.js'
-import * as s49 from './scenes/mosaic-shore.js'
-import * as s50 from './scenes/neon-rain.js'
-import * as s51 from './scenes/neon-rain-calm.js'
-import * as s52 from './scenes/new-year-fireworks.js'
-import * as s53 from './scenes/new-year-fireworks-calm.js'
-import * as s54 from './scenes/night-market.js'
-import * as s55 from './scenes/night-train.js'
-import * as s56 from './scenes/origami-bay.js'
-import * as s57 from './scenes/oscilloscope.js'
-import * as s58 from './scenes/oscilloscope-calm.js'
-import * as s60 from './scenes/papercut-peaks.js'
-import * as s61 from './scenes/papercut-peaks-night.js'
-import * as s62 from './scenes/pirate-cove.js'
-import * as s63 from './scenes/pirate-cove-night.js'
-import * as s64 from './scenes/pixel-cafe.js'
-import * as s65 from './scenes/rainy-window.js'
-import * as s66 from './scenes/reading-room.js'
-import * as s67 from './scenes/retro-grid.js'
-import * as s68 from './scenes/rice-terraces.js'
-import * as s69 from './scenes/risograph.js'
-import * as s70 from './scenes/rooftop-garden.js'
-import * as s71 from './scenes/rooftop-garden-night.js'
-import * as s72 from './scenes/sakura-drift.js'
-import * as s73 from './scenes/snow-cabin.js'
-import * as s74 from './scenes/snow-cabin-day.js'
-import * as s75 from './scenes/snow-station.js'
-import * as s76 from './scenes/spooky-hollow.js'
-import * as s77 from './scenes/spring-rain.js'
-import * as s78 from './scenes/stained-glass.js'
-import * as s79 from './scenes/station-window.js'
-import * as s80 from './scenes/stitch-cottage.js'
-import * as s81 from './scenes/summer-fireflies.js'
-import * as s82 from './scenes/sunny-shore.js'
-import * as s83 from './scenes/tide-pool.js'
-import * as s84 from './scenes/torch-dungeon.js'
-import * as s85 from './scenes/ukiyo-e-wave.js'
-import * as s86 from './scenes/windfarm-dusk.js'
-import * as s87 from './scenes/winter-lights.js'
-import * as s88 from './scenes/woodcut-cabin.js'
-import * as s89 from './scenes/woodcut-cabin-night.js'
-import * as s90 from './scenes/woodcut-harbor.js'
-import * as s91 from './scenes/woodcut-rain-city.js'
+import * as s5 from './scenes/bakery-window.js'
+import * as s6 from './scenes/bamboo-grove.js'
+import * as s7 from './scenes/beacon-cove.js'
+import * as s8 from './scenes/blueprint.js'
+import * as s9 from './scenes/cassette-futurism.js'
+import * as s10 from './scenes/chalk-observatory.js'
+import * as s11 from './scenes/circuit-board.js'
+import * as s12 from './scenes/circuit-board-calm.js'
+import * as s13 from './scenes/cloud-sea.js'
+import * as s14 from './scenes/code-rain.js'
+import * as s15 from './scenes/code-rain-calm.js'
+import * as s18 from './scenes/constellations.js'
+import * as s19 from './scenes/contour-map.js'
+import * as s20 from './scenes/contour-map-night.js'
+import * as s21 from './scenes/coral-reef.js'
+import * as s22 from './scenes/coral-reef-calm.js'
+import * as s23 from './scenes/desert-night.js'
+import * as s24 from './scenes/desert-noon.js'
+import * as s25 from './scenes/fog-valley.js'
+import * as s26 from './scenes/fog-valley-night.js'
+import * as s28 from './scenes/forest-trail.js'
+import * as s29 from './scenes/forge-glow.js'
+import * as s30 from './scenes/glow-grove.js'
+import * as s32 from './scenes/greenhouse-rain.js'
+import * as s33 from './scenes/halftone-harbor.js'
+import * as s34 from './scenes/halftone-harbor-night.js'
+import * as s35 from './scenes/halloween-night.js'
+import * as s36 from './scenes/harvest-moon.js'
+import * as s37 from './scenes/haunted-manor.js'
+import * as s38 from './scenes/hearth.js'
+import * as s41 from './scenes/ink-wash.js'
+import * as s42 from './scenes/isometric-room.js'
+import * as s43 from './scenes/koi-pond.js'
+import * as s44 from './scenes/lantern-festival.js'
+import * as s45 from './scenes/low-orbit.js'
+import * as s46 from './scenes/lowpoly-lake.js'
+import * as s47 from './scenes/meadow-hours.js'
+import * as s49 from './scenes/moonlit-shore.js'
+import * as s50 from './scenes/mosaic-shore.js'
+import * as s51 from './scenes/neon-rain.js'
+import * as s52 from './scenes/neon-rain-calm.js'
+import * as s53 from './scenes/new-year-fireworks.js'
+import * as s54 from './scenes/new-year-fireworks-calm.js'
+import * as s55 from './scenes/night-market.js'
+import * as s56 from './scenes/night-train.js'
+import * as s57 from './scenes/origami-bay.js'
+import * as s58 from './scenes/oscilloscope.js'
+import * as s59 from './scenes/oscilloscope-calm.js'
+import * as s61 from './scenes/papercut-peaks.js'
+import * as s62 from './scenes/papercut-peaks-night.js'
+import * as s63 from './scenes/pirate-cove.js'
+import * as s64 from './scenes/pirate-cove-night.js'
+import * as s65 from './scenes/pixel-cafe.js'
+import * as s66 from './scenes/rainy-window.js'
+import * as s67 from './scenes/reading-room.js'
+import * as s68 from './scenes/retro-grid.js'
+import * as s69 from './scenes/rice-terraces.js'
+import * as s70 from './scenes/risograph.js'
+import * as s71 from './scenes/rooftop-garden.js'
+import * as s72 from './scenes/rooftop-garden-night.js'
+import * as s73 from './scenes/sakura-drift.js'
+import * as s74 from './scenes/snow-cabin.js'
+import * as s75 from './scenes/snow-cabin-day.js'
+import * as s76 from './scenes/snow-station.js'
+import * as s77 from './scenes/spooky-hollow.js'
+import * as s78 from './scenes/spring-rain.js'
+import * as s79 from './scenes/stained-glass.js'
+import * as s80 from './scenes/station-window.js'
+import * as s81 from './scenes/stitch-cottage.js'
+import * as s82 from './scenes/summer-fireflies.js'
+import * as s83 from './scenes/sunny-shore.js'
+import * as s84 from './scenes/tide-pool.js'
+import * as s85 from './scenes/torch-dungeon.js'
+import * as s86 from './scenes/ukiyo-e-wave.js'
+import * as s87 from './scenes/village-morning.js'
+import * as s88 from './scenes/village-night.js'
+import * as s89 from './scenes/watercolor-hills.js'
+import * as s90 from './scenes/waterfall-gorge.js'
+import * as s91 from './scenes/windfarm-dusk.js'
+import * as s92 from './scenes/winter-lights.js'
+import * as s93 from './scenes/woodcut-cabin.js'
+import * as s94 from './scenes/woodcut-cabin-night.js'
+import * as s95 from './scenes/woodcut-harbor.js'
+import * as s96 from './scenes/woodcut-rain-city.js'
 
 const data = [
   {
@@ -292,6 +297,59 @@ const data = [
             "text-secondary": "#d8c4b2",
             "text-muted": "#ad9484"
           }
+        }
+      }
+    }
+  },
+  {
+    "id": "bakery-window",
+    "title": "Bakery Window",
+    "blurb": "A bakery shopfront in the morning: shelves of warm bread with rising steam, striped awnings, a swinging pretzel sign, a cat asleep on the sill and sparrows on the pavement. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "bakery",
+      "cat",
+      "cozy",
+      "bread",
+      "morning",
+      "warm",
+      "light"
+    ],
+    "glass": {
+      "blur": 10,
+      "opacity": 0.62,
+      "tint": "#f4e8d3"
+    },
+    "colors": {
+      "label": "Bakery Window",
+      "only": "light",
+      "roles": {
+        "accent": "#9c421c",
+        "danger": "#a42c2c",
+        "success": "#326834",
+        "warning": "#7a5406",
+        "pro": "#6a468e"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#ecdcc0",
+            "surface-1": "#f4e8d3",
+            "surface-2": "#fbf4e6",
+            "text-primary": "#2c1c10",
+            "text-secondary": "#483322",
+            "text-muted": "#614833"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
         }
       }
     }
@@ -3921,6 +3979,212 @@ const data = [
     }
   },
   {
+    "id": "village-morning",
+    "title": "Village Morning",
+    "blurb": "A Japanese village in the morning: tiled roofs under a snow-capped mountain, a red bridge over a koi stream, a persimmon tree, chimney smoke and swallows. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "village",
+      "japan",
+      "bridge",
+      "koi",
+      "mountain",
+      "day",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#f1eadc"
+    },
+    "colors": {
+      "label": "Village Morning",
+      "only": "light",
+      "roles": {
+        "accent": "#b3402a",
+        "danger": "#a32f2c",
+        "success": "#276a3c",
+        "warning": "#7d590a",
+        "pro": "#5e4c96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#e8dfce",
+            "surface-1": "#f1eadc",
+            "surface-2": "#f9f4ea",
+            "text-primary": "#20242e",
+            "text-secondary": "#3a404e",
+            "text-muted": "#535a68"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
+        }
+      }
+    },
+    "twin": "village-night"
+  },
+  {
+    "id": "village-night",
+    "title": "Village Night",
+    "blurb": "A Japanese village at night: lit paper windows, a glowing stone lantern, a red bridge over a koi stream, fireflies and a full moon above a snow-capped mountain. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "village",
+      "japan",
+      "bridge",
+      "fireflies",
+      "moon",
+      "night",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0d1630"
+    },
+    "colors": {
+      "label": "Village Night",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffc468",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#060c1e",
+            "surface-1": "#0d1630",
+            "surface-2": "#141f3f",
+            "surface-3": "#182348",
+            "text-primary": "#eef0fa",
+            "text-secondary": "#c6cce6",
+            "text-muted": "#9ca5c9"
+          }
+        }
+      }
+    },
+    "twin": "village-morning"
+  },
+  {
+    "id": "watercolor-hills",
+    "title": "Watercolor Hills",
+    "blurb": "A painted countryside: washes of colour bleeding across the sky, layered hills with dried-paint edges, hot-air balloons, a cottage, wildflowers and drifting seeds. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "watercolor",
+      "balloon",
+      "painting",
+      "meadow",
+      "cottage",
+      "day",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#f5eee1"
+    },
+    "colors": {
+      "label": "Watercolor Hills",
+      "only": "light",
+      "roles": {
+        "accent": "#a84458",
+        "danger": "#a63030",
+        "success": "#2e6a46",
+        "warning": "#7e5a0a",
+        "pro": "#664a96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#ede4d3",
+            "surface-1": "#f5eee1",
+            "surface-2": "#fbf7ef",
+            "text-primary": "#272b38",
+            "text-secondary": "#414757",
+            "text-muted": "#575d6f"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
+        }
+      }
+    }
+  },
+  {
+    "id": "waterfall-gorge",
+    "title": "Waterfall Gorge",
+    "blurb": "Daylight falls in a green gorge: water pouring down layered cliffs, rising spray, a rainbow, a turquoise pool, ferns, birds and butterflies. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "waterfall",
+      "nature",
+      "rainbow",
+      "gorge",
+      "forest",
+      "day",
+      "light"
+    ],
+    "glass": {
+      "blur": 9,
+      "opacity": 0.6,
+      "tint": "#e9f2ed"
+    },
+    "colors": {
+      "label": "Waterfall Gorge",
+      "only": "light",
+      "roles": {
+        "accent": "#0f6674",
+        "danger": "#a4322c",
+        "success": "#256834",
+        "warning": "#7a5806",
+        "pro": "#564a96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#dce9e3",
+            "surface-1": "#e9f2ed",
+            "surface-2": "#f5faf7",
+            "text-primary": "#102628",
+            "text-secondary": "#2a4244",
+            "text-muted": "#425759"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
+        }
+      }
+    }
+  },
+  {
     "id": "windfarm-dusk",
     "title": "Windfarm Dusk",
     "blurb": "A peach and lilac evening over plum hills, with a low sun, drifting clouds, birds and a field of wind turbines turning at different speeds. Light.",
@@ -4178,6 +4442,6 @@ const data = [
     }
   }
 ]
-const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, null, null, s17, s18, s19, s20, s21, s22, s23, s24, s25, null, s27, s28, s29, null, s31, s32, s33, s34, s35, s36, s37, null, null, s40, s41, s42, s43, s44, s45, s46, null, s48, s49, s50, s51, s52, s53, s54, s55, s56, s57, s58, null, s60, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91]
+const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, null, null, s18, s19, s20, s21, s22, s23, s24, s25, s26, null, s28, s29, s30, null, s32, s33, s34, s35, s36, s37, s38, null, null, s41, s42, s43, s44, s45, s46, s47, null, s49, s50, s51, s52, s53, s54, s55, s56, s57, s58, s59, null, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96]
 
 export const THEMES = data.map((d, i) => ({ ...d, build: scenes[i] === null ? null : scenes[i].buildScene }))

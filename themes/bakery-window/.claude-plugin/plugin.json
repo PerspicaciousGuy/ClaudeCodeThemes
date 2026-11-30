@@ -1,0 +1,21 @@
+{
+  "name": "bakery-window",
+  "version": "0.1.1",
+  "description": "A bakery shopfront in the morning: shelves of warm bread with rising steam, striped awnings, a swinging pretzel sign, a cat asleep on the sill and sparrows on the pavement. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "bakery",
+    "cat",
+    "cozy",
+    "bread",
+    "morning",
+    "warm",
+    "light"
+  ]
+}
