@@ -4,6 +4,16 @@ What changed in the library, by release. Releases follow the `theme-library` plu
 
 Update this file when you add themes or change the tools, and bump `theme-library`'s version in `theme-library/.claude-plugin/plugin.json` when its behavior changes.
 
+## Unreleased (105 themes)
+
+**New themes (3) in `theme-library`**: new scenes
+- `peak-monastery` (dark): snow peaks under stars and a crescent moon, a red monastery with golden roofs and flickering windows on a cliff, waving prayer flags and drifting mist.
+- `umbrella-crossing` (dark): a rainy crosswalk seen from straight above, people crossing both ways under round umbrellas, rain rings on wet asphalt and neon on the pavement.
+- `savanna-noon` (light): a bright savanna day with acacias, two giraffes and a distant elephant on the move, heat shimmer, dust and birds.
+
+**theme-library**
+- The three new themes have widget looks (`ice`, `neon`, `dune`).
+
 ## 0.6.6: 2026-11-30 (102 themes)
 
 **Fixed in `theme-library`**: five scenes no longer pop when an animation loop restarts. Each of these single-theme plugins is now 0.1.2.

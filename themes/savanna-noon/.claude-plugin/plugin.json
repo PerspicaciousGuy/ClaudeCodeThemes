@@ -1,0 +1,19 @@
+{
+  "name": "savanna-noon",
+  "version": "0.1.0",
+  "description": "A bright day on the savanna: a high sun, hazy hills, golden grass in bands, flat-topped acacias, two giraffes and a distant elephant on the move, heat shimmer, dust and birds. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "savanna",
+    "giraffe",
+    "acacia",
+    "safari",
+    "light"
+  ]
+}

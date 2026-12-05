@@ -54,40 +54,43 @@ import * as s58 from './scenes/oscilloscope.js'
 import * as s59 from './scenes/oscilloscope-calm.js'
 import * as s61 from './scenes/papercut-peaks.js'
 import * as s62 from './scenes/papercut-peaks-night.js'
-import * as s63 from './scenes/pirate-cove.js'
-import * as s64 from './scenes/pirate-cove-night.js'
-import * as s65 from './scenes/pixel-cafe.js'
-import * as s66 from './scenes/rainy-window.js'
-import * as s67 from './scenes/reading-room.js'
-import * as s68 from './scenes/retro-grid.js'
-import * as s69 from './scenes/rice-terraces.js'
-import * as s70 from './scenes/risograph.js'
-import * as s71 from './scenes/rooftop-garden.js'
-import * as s72 from './scenes/rooftop-garden-night.js'
-import * as s73 from './scenes/sakura-drift.js'
-import * as s74 from './scenes/snow-cabin.js'
-import * as s75 from './scenes/snow-cabin-day.js'
-import * as s76 from './scenes/snow-station.js'
-import * as s77 from './scenes/spooky-hollow.js'
-import * as s78 from './scenes/spring-rain.js'
-import * as s79 from './scenes/stained-glass.js'
-import * as s80 from './scenes/station-window.js'
-import * as s81 from './scenes/stitch-cottage.js'
-import * as s82 from './scenes/summer-fireflies.js'
-import * as s83 from './scenes/sunny-shore.js'
-import * as s84 from './scenes/tide-pool.js'
-import * as s85 from './scenes/torch-dungeon.js'
-import * as s86 from './scenes/ukiyo-e-wave.js'
-import * as s87 from './scenes/village-morning.js'
-import * as s88 from './scenes/village-night.js'
-import * as s89 from './scenes/watercolor-hills.js'
-import * as s90 from './scenes/waterfall-gorge.js'
-import * as s91 from './scenes/windfarm-dusk.js'
-import * as s92 from './scenes/winter-lights.js'
-import * as s93 from './scenes/woodcut-cabin.js'
-import * as s94 from './scenes/woodcut-cabin-night.js'
-import * as s95 from './scenes/woodcut-harbor.js'
-import * as s96 from './scenes/woodcut-rain-city.js'
+import * as s63 from './scenes/peak-monastery.js'
+import * as s64 from './scenes/pirate-cove.js'
+import * as s65 from './scenes/pirate-cove-night.js'
+import * as s66 from './scenes/pixel-cafe.js'
+import * as s67 from './scenes/rainy-window.js'
+import * as s68 from './scenes/reading-room.js'
+import * as s69 from './scenes/retro-grid.js'
+import * as s70 from './scenes/rice-terraces.js'
+import * as s71 from './scenes/risograph.js'
+import * as s72 from './scenes/rooftop-garden.js'
+import * as s73 from './scenes/rooftop-garden-night.js'
+import * as s74 from './scenes/sakura-drift.js'
+import * as s75 from './scenes/savanna-noon.js'
+import * as s76 from './scenes/snow-cabin.js'
+import * as s77 from './scenes/snow-cabin-day.js'
+import * as s78 from './scenes/snow-station.js'
+import * as s79 from './scenes/spooky-hollow.js'
+import * as s80 from './scenes/spring-rain.js'
+import * as s81 from './scenes/stained-glass.js'
+import * as s82 from './scenes/station-window.js'
+import * as s83 from './scenes/stitch-cottage.js'
+import * as s84 from './scenes/summer-fireflies.js'
+import * as s85 from './scenes/sunny-shore.js'
+import * as s86 from './scenes/tide-pool.js'
+import * as s87 from './scenes/torch-dungeon.js'
+import * as s88 from './scenes/ukiyo-e-wave.js'
+import * as s89 from './scenes/umbrella-crossing.js'
+import * as s90 from './scenes/village-morning.js'
+import * as s91 from './scenes/village-night.js'
+import * as s92 from './scenes/watercolor-hills.js'
+import * as s93 from './scenes/waterfall-gorge.js'
+import * as s94 from './scenes/windfarm-dusk.js'
+import * as s95 from './scenes/winter-lights.js'
+import * as s96 from './scenes/woodcut-cabin.js'
+import * as s97 from './scenes/woodcut-cabin-night.js'
+import * as s98 from './scenes/woodcut-harbor.js'
+import * as s99 from './scenes/woodcut-rain-city.js'
 
 const data = [
   {
@@ -2907,6 +2910,49 @@ const data = [
     "twin": "papercut-peaks"
   },
   {
+    "id": "peak-monastery",
+    "title": "Peak Monastery",
+    "blurb": "A night in the high mountains: layered snow peaks under stars and a crescent moon, a red-walled monastery with golden roofs and flickering windows on a cliff, prayer flags on a line and drifting mist. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "mountains",
+      "monastery",
+      "night",
+      "prayer-flags",
+      "dark"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.58,
+      "tint": "#10142c"
+    },
+    "colors": {
+      "label": "Peak Monastery",
+      "only": "dark",
+      "roles": {
+        "accent": "#f2b84a",
+        "danger": "#ff8a7a",
+        "success": "#8fcf8a",
+        "warning": "#f0c45a",
+        "pro": "#b9a4f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#0e1228",
+            "surface-1": "#151a35",
+            "surface-2": "#1e2445",
+            "surface-3": "#272f55",
+            "text-primary": "#eef0fb",
+            "text-secondary": "#c5cae3",
+            "text-muted": "#9aa1c4"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "pirate-cove",
     "title": "Pirate Cove",
     "blurb": "A pirate galleon in a sunny cove: a skull flag waving, gulls overhead, a far sail on the horizon and a treasure chest on a palm beach. Light.",
@@ -3400,6 +3446,48 @@ const data = [
             "text-primary": "#f6e8ef",
             "text-secondary": "#d6c2cd",
             "text-muted": "#ae98a8"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "savanna-noon",
+    "title": "Savanna Noon",
+    "blurb": "A bright day on the savanna: a high sun, hazy hills, golden grass in bands, flat-topped acacias, two giraffes and a distant elephant on the move, heat shimmer, dust and birds. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "savanna",
+      "giraffe",
+      "acacia",
+      "safari",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#f6ecca"
+    },
+    "colors": {
+      "label": "Savanna Noon",
+      "only": "light",
+      "roles": {
+        "accent": "#9a5a14",
+        "danger": "#a8281f",
+        "success": "#2f6f48",
+        "warning": "#865400",
+        "pro": "#5e4a9f"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#eadcb4",
+            "surface-1": "#f1e6c6",
+            "surface-2": "#f8f1dc",
+            "text-primary": "#2a2012",
+            "text-secondary": "#4d3f28",
+            "text-muted": "#645238"
           }
         }
       }
@@ -3979,6 +4067,49 @@ const data = [
     }
   },
   {
+    "id": "umbrella-crossing",
+    "title": "Umbrella Crossing",
+    "blurb": "A rainy crosswalk at night seen from straight above: people walking both ways under round umbrellas, rain rings spreading on wet asphalt and neon staining the pavement. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "rain",
+      "umbrellas",
+      "city",
+      "top-down",
+      "dark"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#12141b"
+    },
+    "colors": {
+      "label": "Umbrella Crossing",
+      "only": "dark",
+      "roles": {
+        "accent": "#ff6fa8",
+        "danger": "#ff8a7a",
+        "success": "#8fcf8a",
+        "warning": "#f0c45a",
+        "pro": "#b9a4f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#101218",
+            "surface-1": "#171a22",
+            "surface-2": "#20242e",
+            "surface-3": "#292e3a",
+            "text-primary": "#eef1f8",
+            "text-secondary": "#c3c9d8",
+            "text-muted": "#97a0b4"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "village-morning",
     "title": "Village Morning",
     "blurb": "A Japanese village in the morning: tiled roofs under a snow-capped mountain, a red bridge over a koi stream, a persimmon tree, chimney smoke and swallows. Light.",
@@ -4442,6 +4573,6 @@ const data = [
     }
   }
 ]
-const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, null, null, s18, s19, s20, s21, s22, s23, s24, s25, s26, null, s28, s29, s30, null, s32, s33, s34, s35, s36, s37, s38, null, null, s41, s42, s43, s44, s45, s46, s47, null, s49, s50, s51, s52, s53, s54, s55, s56, s57, s58, s59, null, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96]
+const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, null, null, s18, s19, s20, s21, s22, s23, s24, s25, s26, null, s28, s29, s30, null, s32, s33, s34, s35, s36, s37, s38, null, null, s41, s42, s43, s44, s45, s46, s47, null, s49, s50, s51, s52, s53, s54, s55, s56, s57, s58, s59, null, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96, s97, s98, s99]
 
 export const THEMES = data.map((d, i) => ({ ...d, build: scenes[i] === null ? null : scenes[i].buildScene }))

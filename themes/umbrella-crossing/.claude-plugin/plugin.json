@@ -1,0 +1,19 @@
+{
+  "name": "umbrella-crossing",
+  "version": "0.1.0",
+  "description": "A rainy crosswalk at night seen from straight above: people walking both ways under round umbrellas, rain rings spreading on wet asphalt and neon staining the pavement. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "rain",
+    "umbrellas",
+    "city",
+    "top-down",
+    "dark"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "peak-monastery",
+  "version": "0.1.0",
+  "description": "A night in the high mountains: layered snow peaks under stars and a crescent moon, a red-walled monastery with golden roofs and flickering windows on a cliff, prayer flags on a line and drifting mist. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "mountains",
+    "monastery",
+    "night",
+    "prayer-flags",
+    "dark"
+  ]
+}

@@ -333,6 +333,11 @@
       "description": "The paper-cut mountains in deep indigo under a paper moon and cut-out stars. Dark."
     },
     {
+      "name": "peak-monastery",
+      "source": "./themes/peak-monastery",
+      "description": "A night in the high mountains: layered snow peaks under stars and a crescent moon, a red-walled monastery with golden roofs and flickering windows on a cliff, prayer flags on a line and drifting mist. Dark."
+    },
+    {
       "name": "pirate-cove",
       "source": "./themes/pirate-cove",
       "description": "A pirate galleon in a sunny cove: a skull flag waving, gulls overhead, a far sail on the horizon and a treasure chest on a palm beach. Light."
@@ -391,6 +396,11 @@
       "name": "sakura-drift",
       "source": "./themes/sakura-drift",
       "description": "A spring dusk of pastel sky, misty hills and a blossoming tree, with petals drifting down. Light and dark."
+    },
+    {
+      "name": "savanna-noon",
+      "source": "./themes/savanna-noon",
+      "description": "A bright day on the savanna: a high sun, hazy hills, golden grass in bands, flat-topped acacias, two giraffes and a distant elephant on the move, heat shimmer, dust and birds. Light."
     },
     {
       "name": "snow-cabin",
@@ -461,6 +471,11 @@
       "name": "ukiyo-e-wave",
       "source": "./themes/ukiyo-e-wave",
       "description": "A Japanese woodblock print: a great wave curling over scale-pattern swells, boats riding the water, a red sun and a snow-capped mountain on cream paper. Light."
+    },
+    {
+      "name": "umbrella-crossing",
+      "source": "./themes/umbrella-crossing",
+      "description": "A rainy crosswalk at night seen from straight above: people walking both ways under round umbrellas, rain rings spreading on wet asphalt and neon staining the pavement. Dark."
     },
     {
       "name": "village-morning",
