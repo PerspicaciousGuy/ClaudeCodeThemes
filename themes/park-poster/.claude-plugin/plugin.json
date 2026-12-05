@@ -1,0 +1,23 @@
+{
+  "name": "park-poster",
+  "version": "0.1.1",
+  "description": "A 1930s national-park poster in flat colour: bold peaks, a lake, pines, paper grain and a printed border, with drifting clouds, a breathing sun, shimmering water and a bird crossing. No lettering. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "poster",
+    "retro",
+    "1930s",
+    "national-park",
+    "mountains",
+    "lake",
+    "flat",
+    "paper",
+    "light"
+  ]
+}

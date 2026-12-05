@@ -38,6 +38,11 @@
       "description": "A forest in autumn at golden dusk: trees in red, orange and gold, leaves spiraling down, slanting light and a carpet of fallen leaves. Dark."
     },
     {
+      "name": "azulejo-harbor",
+      "source": "./themes/azulejo-harbor",
+      "description": "A panel of blue-and-white ceramic tiles forming a sailing ship, a sun and rolling waves, with waves rolling across the tiles, a bobbing ship, passing gulls and a glint sweeping the glaze. Light."
+    },
+    {
       "name": "bakery-window",
       "source": "./themes/bakery-window",
       "description": "A bakery shopfront in the morning: shelves of warm bread with rising steam, striped awnings, a swinging pretzel sign, a cat asleep on the sill and sparrows on the pavement. Light."
@@ -81,6 +86,11 @@
       "name": "circuit-board-calm",
       "source": "./themes/circuit-board-calm",
       "description": "A calm version of circuit-board: the same scene slowed to about 40% speed and softened under a veil, with heavier frosted panels, for when motion is distracting. Dark"
+    },
+    {
+      "name": "clockwork-orrery",
+      "source": "./themes/clockwork-orrery",
+      "description": "A brass orrery in a night study: five planets ride their arms around a glowing sun beside a turning gear train, a swinging pendulum clock, a moonlit window and a lamp with drifting dust. Dark."
     },
     {
       "name": "cloud-sea",
@@ -303,6 +313,11 @@
       "description": "A night run seen from a carriage window: hills, town lights and telegraph poles sliding past under a thin moon. Dark."
     },
     {
+      "name": "onsen-snow",
+      "source": "./themes/onsen-snow",
+      "description": "A stone hot spring at night among snowy pines: steam curls up, snow falls, paper lanterns glow and a macaque soaks and blinks. Dark."
+    },
+    {
       "name": "origami-bay",
       "source": "./themes/origami-bay",
       "description": "A bay made of folded paper: layered paper waves that drift, an origami sailboat bobbing, folded cranes flying across a paper sun and clouds. Light."
@@ -331,6 +346,11 @@
       "name": "papercut-peaks-night",
       "source": "./themes/papercut-peaks-night",
       "description": "The paper-cut mountains in deep indigo under a paper moon and cut-out stars. Dark."
+    },
+    {
+      "name": "park-poster",
+      "source": "./themes/park-poster",
+      "description": "A 1930s national-park poster in flat colour: bold peaks, a lake, pines, paper grain and a printed border, with drifting clouds, a breathing sun, shimmering water and a bird crossing. No lettering. Light."
     },
     {
       "name": "pirate-cove",
@@ -456,6 +476,11 @@
       "name": "torch-dungeon",
       "source": "./themes/torch-dungeon",
       "description": "A pixel-art dungeon wall: two flickering torches, a dark doorway with watching eyes, bats, a hopping slime and a treasure chest. Dark."
+    },
+    {
+      "name": "tulip-windmill",
+      "source": "./themes/tulip-windmill",
+      "description": "Dutch tulip rows run to the horizon past a windmill with turning sails, a canal with a gliding boat, drifting clouds and passing birds. Light."
     },
     {
       "name": "ukiyo-e-wave",

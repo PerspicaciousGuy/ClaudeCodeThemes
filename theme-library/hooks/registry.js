@@ -4,90 +4,95 @@ import * as s1 from './scenes/arcade-hall.js'
 import * as s2 from './scenes/art-deco.js'
 import * as s3 from './scenes/aurora-field.js'
 import * as s4 from './scenes/autumn-forest.js'
-import * as s5 from './scenes/bakery-window.js'
-import * as s6 from './scenes/bamboo-grove.js'
-import * as s7 from './scenes/beacon-cove.js'
-import * as s8 from './scenes/blueprint.js'
-import * as s9 from './scenes/cassette-futurism.js'
-import * as s10 from './scenes/chalk-observatory.js'
-import * as s11 from './scenes/circuit-board.js'
-import * as s12 from './scenes/circuit-board-calm.js'
-import * as s13 from './scenes/cloud-sea.js'
-import * as s14 from './scenes/code-rain.js'
-import * as s15 from './scenes/code-rain-calm.js'
-import * as s18 from './scenes/constellations.js'
-import * as s19 from './scenes/contour-map.js'
-import * as s20 from './scenes/contour-map-night.js'
-import * as s21 from './scenes/coral-reef.js'
-import * as s22 from './scenes/coral-reef-calm.js'
-import * as s23 from './scenes/desert-night.js'
-import * as s24 from './scenes/desert-noon.js'
-import * as s25 from './scenes/fog-valley.js'
-import * as s26 from './scenes/fog-valley-night.js'
-import * as s28 from './scenes/forest-trail.js'
-import * as s29 from './scenes/forge-glow.js'
-import * as s30 from './scenes/glow-grove.js'
-import * as s32 from './scenes/greenhouse-rain.js'
-import * as s33 from './scenes/halftone-harbor.js'
-import * as s34 from './scenes/halftone-harbor-night.js'
-import * as s35 from './scenes/halloween-night.js'
-import * as s36 from './scenes/harvest-moon.js'
-import * as s37 from './scenes/haunted-manor.js'
-import * as s38 from './scenes/hearth.js'
-import * as s41 from './scenes/ink-wash.js'
-import * as s42 from './scenes/isometric-room.js'
-import * as s43 from './scenes/koi-pond.js'
-import * as s44 from './scenes/lantern-festival.js'
-import * as s45 from './scenes/low-orbit.js'
-import * as s46 from './scenes/lowpoly-lake.js'
-import * as s47 from './scenes/meadow-hours.js'
-import * as s49 from './scenes/moonlit-shore.js'
-import * as s50 from './scenes/mosaic-shore.js'
-import * as s51 from './scenes/neon-rain.js'
-import * as s52 from './scenes/neon-rain-calm.js'
-import * as s53 from './scenes/new-year-fireworks.js'
-import * as s54 from './scenes/new-year-fireworks-calm.js'
-import * as s55 from './scenes/night-market.js'
-import * as s56 from './scenes/night-train.js'
-import * as s57 from './scenes/origami-bay.js'
-import * as s58 from './scenes/oscilloscope.js'
-import * as s59 from './scenes/oscilloscope-calm.js'
-import * as s61 from './scenes/papercut-peaks.js'
-import * as s62 from './scenes/papercut-peaks-night.js'
-import * as s63 from './scenes/pirate-cove.js'
-import * as s64 from './scenes/pirate-cove-night.js'
-import * as s65 from './scenes/pixel-cafe.js'
-import * as s66 from './scenes/rainy-window.js'
-import * as s67 from './scenes/reading-room.js'
-import * as s68 from './scenes/retro-grid.js'
-import * as s69 from './scenes/rice-terraces.js'
-import * as s70 from './scenes/risograph.js'
-import * as s71 from './scenes/rooftop-garden.js'
-import * as s72 from './scenes/rooftop-garden-night.js'
-import * as s73 from './scenes/sakura-drift.js'
-import * as s74 from './scenes/snow-cabin.js'
-import * as s75 from './scenes/snow-cabin-day.js'
-import * as s76 from './scenes/snow-station.js'
-import * as s77 from './scenes/spooky-hollow.js'
-import * as s78 from './scenes/spring-rain.js'
-import * as s79 from './scenes/stained-glass.js'
-import * as s80 from './scenes/station-window.js'
-import * as s81 from './scenes/stitch-cottage.js'
-import * as s82 from './scenes/summer-fireflies.js'
-import * as s83 from './scenes/sunny-shore.js'
-import * as s84 from './scenes/tide-pool.js'
-import * as s85 from './scenes/torch-dungeon.js'
-import * as s86 from './scenes/ukiyo-e-wave.js'
-import * as s87 from './scenes/village-morning.js'
-import * as s88 from './scenes/village-night.js'
-import * as s89 from './scenes/watercolor-hills.js'
-import * as s90 from './scenes/waterfall-gorge.js'
-import * as s91 from './scenes/windfarm-dusk.js'
-import * as s92 from './scenes/winter-lights.js'
-import * as s93 from './scenes/woodcut-cabin.js'
-import * as s94 from './scenes/woodcut-cabin-night.js'
-import * as s95 from './scenes/woodcut-harbor.js'
-import * as s96 from './scenes/woodcut-rain-city.js'
+import * as s5 from './scenes/azulejo-harbor.js'
+import * as s6 from './scenes/bakery-window.js'
+import * as s7 from './scenes/bamboo-grove.js'
+import * as s8 from './scenes/beacon-cove.js'
+import * as s9 from './scenes/blueprint.js'
+import * as s10 from './scenes/cassette-futurism.js'
+import * as s11 from './scenes/chalk-observatory.js'
+import * as s12 from './scenes/circuit-board.js'
+import * as s13 from './scenes/circuit-board-calm.js'
+import * as s14 from './scenes/clockwork-orrery.js'
+import * as s15 from './scenes/cloud-sea.js'
+import * as s16 from './scenes/code-rain.js'
+import * as s17 from './scenes/code-rain-calm.js'
+import * as s20 from './scenes/constellations.js'
+import * as s21 from './scenes/contour-map.js'
+import * as s22 from './scenes/contour-map-night.js'
+import * as s23 from './scenes/coral-reef.js'
+import * as s24 from './scenes/coral-reef-calm.js'
+import * as s25 from './scenes/desert-night.js'
+import * as s26 from './scenes/desert-noon.js'
+import * as s27 from './scenes/fog-valley.js'
+import * as s28 from './scenes/fog-valley-night.js'
+import * as s30 from './scenes/forest-trail.js'
+import * as s31 from './scenes/forge-glow.js'
+import * as s32 from './scenes/glow-grove.js'
+import * as s34 from './scenes/greenhouse-rain.js'
+import * as s35 from './scenes/halftone-harbor.js'
+import * as s36 from './scenes/halftone-harbor-night.js'
+import * as s37 from './scenes/halloween-night.js'
+import * as s38 from './scenes/harvest-moon.js'
+import * as s39 from './scenes/haunted-manor.js'
+import * as s40 from './scenes/hearth.js'
+import * as s43 from './scenes/ink-wash.js'
+import * as s44 from './scenes/isometric-room.js'
+import * as s45 from './scenes/koi-pond.js'
+import * as s46 from './scenes/lantern-festival.js'
+import * as s47 from './scenes/low-orbit.js'
+import * as s48 from './scenes/lowpoly-lake.js'
+import * as s49 from './scenes/meadow-hours.js'
+import * as s51 from './scenes/moonlit-shore.js'
+import * as s52 from './scenes/mosaic-shore.js'
+import * as s53 from './scenes/neon-rain.js'
+import * as s54 from './scenes/neon-rain-calm.js'
+import * as s55 from './scenes/new-year-fireworks.js'
+import * as s56 from './scenes/new-year-fireworks-calm.js'
+import * as s57 from './scenes/night-market.js'
+import * as s58 from './scenes/night-train.js'
+import * as s59 from './scenes/onsen-snow.js'
+import * as s60 from './scenes/origami-bay.js'
+import * as s61 from './scenes/oscilloscope.js'
+import * as s62 from './scenes/oscilloscope-calm.js'
+import * as s64 from './scenes/papercut-peaks.js'
+import * as s65 from './scenes/papercut-peaks-night.js'
+import * as s66 from './scenes/park-poster.js'
+import * as s67 from './scenes/pirate-cove.js'
+import * as s68 from './scenes/pirate-cove-night.js'
+import * as s69 from './scenes/pixel-cafe.js'
+import * as s70 from './scenes/rainy-window.js'
+import * as s71 from './scenes/reading-room.js'
+import * as s72 from './scenes/retro-grid.js'
+import * as s73 from './scenes/rice-terraces.js'
+import * as s74 from './scenes/risograph.js'
+import * as s75 from './scenes/rooftop-garden.js'
+import * as s76 from './scenes/rooftop-garden-night.js'
+import * as s77 from './scenes/sakura-drift.js'
+import * as s78 from './scenes/snow-cabin.js'
+import * as s79 from './scenes/snow-cabin-day.js'
+import * as s80 from './scenes/snow-station.js'
+import * as s81 from './scenes/spooky-hollow.js'
+import * as s82 from './scenes/spring-rain.js'
+import * as s83 from './scenes/stained-glass.js'
+import * as s84 from './scenes/station-window.js'
+import * as s85 from './scenes/stitch-cottage.js'
+import * as s86 from './scenes/summer-fireflies.js'
+import * as s87 from './scenes/sunny-shore.js'
+import * as s88 from './scenes/tide-pool.js'
+import * as s89 from './scenes/torch-dungeon.js'
+import * as s90 from './scenes/tulip-windmill.js'
+import * as s91 from './scenes/ukiyo-e-wave.js'
+import * as s92 from './scenes/village-morning.js'
+import * as s93 from './scenes/village-night.js'
+import * as s94 from './scenes/watercolor-hills.js'
+import * as s95 from './scenes/waterfall-gorge.js'
+import * as s96 from './scenes/windfarm-dusk.js'
+import * as s97 from './scenes/winter-lights.js'
+import * as s98 from './scenes/woodcut-cabin.js'
+import * as s99 from './scenes/woodcut-cabin-night.js'
+import * as s100 from './scenes/woodcut-harbor.js'
+import * as s101 from './scenes/woodcut-rain-city.js'
 
 const data = [
   {
@@ -297,6 +302,60 @@ const data = [
             "text-secondary": "#d8c4b2",
             "text-muted": "#ad9484"
           }
+        }
+      }
+    }
+  },
+  {
+    "id": "azulejo-harbor",
+    "title": "Azulejo Harbor",
+    "blurb": "A panel of blue-and-white ceramic tiles forming a sailing ship, a sun and rolling waves, with waves rolling across the tiles, a bobbing ship, passing gulls and a glint sweeping the glaze. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "azulejo",
+      "tiles",
+      "portugal",
+      "ship",
+      "harbor",
+      "ceramic",
+      "blue",
+      "light"
+    ],
+    "glass": {
+      "blur": 10,
+      "opacity": 0.62,
+      "tint": "#eef3f8"
+    },
+    "colors": {
+      "label": "Azulejo Harbor",
+      "only": "light",
+      "roles": {
+        "accent": "#1f4fa3",
+        "danger": "#a32f2c",
+        "success": "#276a3c",
+        "warning": "#7d590a",
+        "pro": "#5e4c96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#e4ebf2",
+            "surface-1": "#eef3f8",
+            "surface-2": "#f7fafd",
+            "text-primary": "#16213a",
+            "text-secondary": "#2c3a58",
+            "text-muted": "#46567a"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
         }
       }
     }
@@ -660,6 +719,52 @@ const data = [
             "text-primary": "#e0f5ec",
             "text-secondary": "#b4d8c8",
             "text-muted": "#88b0a0"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "clockwork-orrery",
+    "title": "Clockwork Orrery",
+    "blurb": "A brass orrery in a night study: five planets ride their arms around a glowing sun beside a turning gear train, a swinging pendulum clock, a moonlit window and a lamp with drifting dust. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "orrery",
+      "clockwork",
+      "gears",
+      "brass",
+      "study",
+      "planets",
+      "night",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0d1630"
+    },
+    "colors": {
+      "label": "Clockwork Orrery",
+      "only": "dark",
+      "roles": {
+        "accent": "#f0b44c",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#060c1e",
+            "surface-1": "#0d1630",
+            "surface-2": "#141f3f",
+            "surface-3": "#182348",
+            "text-primary": "#f1ece0",
+            "text-secondary": "#d4cbb8",
+            "text-muted": "#a99f8b"
           }
         }
       }
@@ -2633,6 +2738,53 @@ const data = [
     }
   },
   {
+    "id": "onsen-snow",
+    "title": "Onsen Snow",
+    "blurb": "A stone hot spring at night among snowy pines: steam curls up, snow falls, paper lanterns glow and a macaque soaks and blinks. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "onsen",
+      "hot-spring",
+      "snow",
+      "japan",
+      "macaque",
+      "lanterns",
+      "winter",
+      "night",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0e1628"
+    },
+    "colors": {
+      "label": "Onsen Snow",
+      "only": "dark",
+      "roles": {
+        "accent": "#ff9a5c",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#070d1a",
+            "surface-1": "#0e1628",
+            "surface-2": "#162036",
+            "surface-3": "#1b2640",
+            "text-primary": "#eef0f6",
+            "text-secondary": "#cdd3e2",
+            "text-muted": "#a2abc2"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "origami-bay",
     "title": "Origami Bay",
     "blurb": "A bay made of folded paper: layered paper waves that drift, an origami sailboat bobbing, folded cranes flying across a paper sun and clouds. Light.",
@@ -2905,6 +3057,61 @@ const data = [
       }
     },
     "twin": "papercut-peaks"
+  },
+  {
+    "id": "park-poster",
+    "title": "Park Poster",
+    "blurb": "A 1930s national-park poster in flat colour: bold peaks, a lake, pines, paper grain and a printed border, with drifting clouds, a breathing sun, shimmering water and a bird crossing. No lettering. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "poster",
+      "retro",
+      "1930s",
+      "national-park",
+      "mountains",
+      "lake",
+      "flat",
+      "paper",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#f3e8cf"
+    },
+    "colors": {
+      "label": "Park Poster",
+      "only": "light",
+      "roles": {
+        "accent": "#b5472a",
+        "danger": "#a32f2c",
+        "success": "#276a3c",
+        "warning": "#7d590a",
+        "pro": "#5e4c96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#eadcbf",
+            "surface-1": "#f3e8cf",
+            "surface-2": "#faf2de",
+            "text-primary": "#26221c",
+            "text-secondary": "#41392d",
+            "text-muted": "#5a5142"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
+        }
+      }
+    }
   },
   {
     "id": "pirate-cove",
@@ -3927,6 +4134,59 @@ const data = [
     }
   },
   {
+    "id": "tulip-windmill",
+    "title": "Tulip Windmill",
+    "blurb": "Dutch tulip rows run to the horizon past a windmill with turning sails, a canal with a gliding boat, drifting clouds and passing birds. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "tulips",
+      "windmill",
+      "netherlands",
+      "canal",
+      "spring",
+      "flowers",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#f0f3e6"
+    },
+    "colors": {
+      "label": "Tulip Windmill",
+      "only": "light",
+      "roles": {
+        "accent": "#b3243a",
+        "danger": "#a32f2c",
+        "success": "#276a3c",
+        "warning": "#7d590a",
+        "pro": "#5e4c96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#e6eadb",
+            "surface-1": "#f0f3e6",
+            "surface-2": "#f8faef",
+            "text-primary": "#1f2a24",
+            "text-secondary": "#364239",
+            "text-muted": "#4f5b51"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
+        }
+      }
+    }
+  },
+  {
     "id": "ukiyo-e-wave",
     "title": "Ukiyo-e Wave",
     "blurb": "A Japanese woodblock print: a great wave curling over scale-pattern swells, boats riding the water, a red sun and a snow-capped mountain on cream paper. Light.",
@@ -4442,6 +4702,6 @@ const data = [
     }
   }
 ]
-const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, null, null, s18, s19, s20, s21, s22, s23, s24, s25, s26, null, s28, s29, s30, null, s32, s33, s34, s35, s36, s37, s38, null, null, s41, s42, s43, s44, s45, s46, s47, null, s49, s50, s51, s52, s53, s54, s55, s56, s57, s58, s59, null, s61, s62, s63, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96]
+const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, null, null, s20, s21, s22, s23, s24, s25, s26, s27, s28, null, s30, s31, s32, null, s34, s35, s36, s37, s38, s39, s40, null, null, s43, s44, s45, s46, s47, s48, s49, null, s51, s52, s53, s54, s55, s56, s57, s58, s59, s60, s61, s62, null, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96, s97, s98, s99, s100, s101]
 
 export const THEMES = data.map((d, i) => ({ ...d, build: scenes[i] === null ? null : scenes[i].buildScene }))

@@ -1,0 +1,23 @@
+{
+  "name": "onsen-snow",
+  "version": "0.1.1",
+  "description": "A stone hot spring at night among snowy pines: steam curls up, snow falls, paper lanterns glow and a macaque soaks and blinks. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "onsen",
+    "hot-spring",
+    "snow",
+    "japan",
+    "macaque",
+    "lanterns",
+    "winter",
+    "night",
+    "dark"
+  ]
+}

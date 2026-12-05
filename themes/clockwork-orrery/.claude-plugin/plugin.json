@@ -1,0 +1,22 @@
+{
+  "name": "clockwork-orrery",
+  "version": "0.1.1",
+  "description": "A brass orrery in a night study: five planets ride their arms around a glowing sun beside a turning gear train, a swinging pendulum clock, a moonlit window and a lamp with drifting dust. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "orrery",
+    "clockwork",
+    "gears",
+    "brass",
+    "study",
+    "planets",
+    "night",
+    "dark"
+  ]
+}

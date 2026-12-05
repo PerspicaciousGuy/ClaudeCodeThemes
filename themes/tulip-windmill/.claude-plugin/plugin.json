@@ -1,0 +1,21 @@
+{
+  "name": "tulip-windmill",
+  "version": "0.1.1",
+  "description": "Dutch tulip rows run to the horizon past a windmill with turning sails, a canal with a gliding boat, drifting clouds and passing birds. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "tulips",
+    "windmill",
+    "netherlands",
+    "canal",
+    "spring",
+    "flowers",
+    "light"
+  ]
+}

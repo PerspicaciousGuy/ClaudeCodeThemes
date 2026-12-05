@@ -1,0 +1,22 @@
+{
+  "name": "azulejo-harbor",
+  "version": "0.1.1",
+  "description": "A panel of blue-and-white ceramic tiles forming a sailing ship, a sun and rolling waves, with waves rolling across the tiles, a bobbing ship, passing gulls and a glint sweeping the glaze. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "azulejo",
+    "tiles",
+    "portugal",
+    "ship",
+    "harbor",
+    "ceramic",
+    "blue",
+    "light"
+  ]
+}
