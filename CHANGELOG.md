@@ -4,6 +4,15 @@ What changed in the library, by release. Releases follow the `theme-library` plu
 
 Update this file when you add themes or change the tools, and bump `theme-library`'s version in `theme-library/.claude-plugin/plugin.json` when its behavior changes.
 
+## 0.6.7: 2026-12-05 (107 themes)
+
+**Added**: five scene themes, each a single-theme plugin at 0.1.1 and each in `theme-library`.
+- `clockwork-orrery` (dark): a brass orrery with five orbiting planets, turning gears, a pendulum clock and a lamp with drifting dust.
+- `tulip-windmill` (light): tulip rows to the horizon, a windmill with turning sails, a canal with a gliding boat.
+- `onsen-snow` (dark): a snowy hot spring at night with steam, falling snow, lanterns and a blinking macaque.
+- `park-poster` (light): a flat-colour 1930s park poster with drifting clouds, a breathing sun and a shimmering lake.
+- `azulejo-harbor` (light): a blue-and-white tile panel with a bobbing ship and waves that roll across the tiles.
+
 ## 0.6.6: 2026-11-30 (102 themes)
 
 **Fixed in `theme-library`**: five scenes no longer pop when an animation loop restarts. Each of these single-theme plugins is now 0.1.2.
