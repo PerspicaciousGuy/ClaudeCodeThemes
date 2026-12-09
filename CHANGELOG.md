@@ -4,6 +4,15 @@ What changed in the library, by release. Releases follow the `theme-library` plu
 
 Update this file when you add themes or change the tools, and bump `theme-library`'s version in `theme-library/.claude-plugin/plugin.json` when its behavior changes.
 
+## 0.6.8: 2026-12-09 (112 themes)
+
+**Added**: five dark space scene themes, each a single-theme plugin at 0.1.1 and each in `theme-library`.
+- `black-hole`: a tilted accretion disc with bent light, jets and a star being pulled apart.
+- `spiral-galaxy`: a slowly turning spiral galaxy among gas clouds and far galaxies.
+- `nebula-pillars`: pillars of dust with newborn stars, drifting clouds and rising sparks.
+- `solar-eclipse`: a total eclipse with its corona over skywatchers and a lit town.
+- `comet-pass`: a comet crossing past a ringed planet, an asteroid belt and a passing ship.
+
 ## 0.6.7: 2026-12-05 (107 themes)
 
 **Added**: five scene themes, each a single-theme plugin at 0.1.1 and each in `theme-library`.
