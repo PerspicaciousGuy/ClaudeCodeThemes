@@ -27,6 +27,23 @@ Then type `/ccthemes` in a desktop app session. More ways to install are [below]
 
 *Previews show each backdrop alone, and they move. See them all in the [live gallery](https://perspicaciousguy.github.io/ClaudeCodeThemes/) or the [full list](#all-themes).*
 
+## Widgets and mascot
+
+Lay your usage over any theme with a scene: context window fill, 5-hour and 7-day limits, time until each resets and session cost. The widgets take a look that matches the theme, and a small mascot can sit beside them. Both are off by default.
+
+```
+/ccthemes widgets on
+/ccthemes mascot on
+```
+
+| | |
+| --- | --- |
+| <img src="docs/widgets/pirate-cove.png" alt="pirate-cove with usage widgets and mascot"><br>**pirate-cove** | <img src="docs/widgets/neon-rain.png" alt="neon-rain with usage widgets and mascot"><br>**neon-rain** |
+| <img src="docs/widgets/koi-pond.png" alt="koi-pond with usage widgets and mascot"><br>**koi-pond** | <img src="docs/widgets/haunted-manor.png" alt="haunted-manor with usage widgets and mascot"><br>**haunted-manor** |
+| <img src="docs/widgets/black-hole.png" alt="black-hole with usage widgets and mascot"><br>**black-hole** | <img src="docs/widgets/tulip-windmill.png" alt="tulip-windmill with usage widgets and mascot"><br>**tulip-windmill** |
+
+*Renders with sample numbers. All the options are in the [command table](#the-whole-library-theme-library).*
+
 ### In the app
 
 The same themes in the desktop app, with the `/ccthemes` picker open over them: the panels are frosted over the backdrop so text stays readable.
