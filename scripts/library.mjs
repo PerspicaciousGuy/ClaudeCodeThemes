@@ -21,6 +21,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const THEMES = join(ROOT, 'themes')
 const MAX_SCENE = 131072
+const SITE = 'https://perspicaciousguy.github.io/ClaudeCodeThemes/'
+// The themes shown at the top of the README; every theme is in the gallery.
+const FEATURED = ['black-hole', 'spiral-galaxy', 'beacon-cove', 'koi-pond', 'onsen-snow', 'ukiyo-e-wave', 'neon-rain', 'tulip-windmill', 'pixel-cafe', 'papercut-peaks', 'stained-glass', 'azulejo-harbor']
 
 const ids = () =>
   readdirSync(THEMES, { withFileTypes: true })
@@ -135,6 +138,8 @@ async function previews(only) {
 
 async function gallery() {
   let cards = ''
+  const total = ids().length
+  const blurb = `${total} animated themes and backgrounds for the Claude Code desktop app, free to install as plugins. Dark and light: space, nature, pixel art, cities and more.`
 
   for (const id of ids()) {
     const svg = await scene(id, new Date().getHours())
@@ -147,7 +152,8 @@ async function gallery() {
   }
 
   const page =
-    `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claude Code Themes: gallery</title><style>
+    `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claude Code Themes: ${total} animated themes for the desktop app</title><meta name="description" content="${blurb}"><link rel="canonical" href="${SITE}"><meta property="og:type" content="website"><meta property="og:title" content="Claude Code Themes"><meta property="og:description" content="${blurb}"><meta property="og:url" content="${SITE}"><meta property="og:image" content="${SITE}previews/spiral-galaxy.png"><meta name="twitter:card" content="summary_large_image"><style>
+figure[hidden]{display:none}input{width:100%;box-sizing:border-box;margin-top:16px;padding:10px 14px;border-radius:8px;border:1px solid #33334a;background:#15151d;color:inherit;font:inherit}
 body{margin:0;background:#0d0d12;color:#e8e8f0;font:16px/1.5 system-ui,sans-serif}
 header{padding:32px 24px 8px;max-width:1200px;margin:0 auto}h1{margin:0 0 4px;font-size:28px}p{margin:0;color:#a8a8bc}
 main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:24px;padding:24px;max-width:1200px;margin:0 auto}
@@ -155,7 +161,7 @@ figure{margin:0;background:#15151d;border-radius:12px;overflow:hidden}
 .art{aspect-ratio:16/9;overflow:hidden;background:#000}.scene{width:100%;height:100%;display:block}
 figcaption{padding:14px 16px 16px;display:grid;gap:6px}figcaption span{color:#b4b4c8;font-size:14px}
 code{font:12px ui-monospace,monospace;color:#9fb4ff;overflow-wrap:anywhere}a{color:#9fb4ff}
-</style></head><body><header><h1>Claude Code Themes</h1><p>Every backdrop in the library, animated. The app also tints its panels to match; this page shows the scenes only (themes with colors only show their palette). <a href="https://github.com/PerspicaciousGuy/ClaudeCodeThemes">Install and make your own</a>.</p></header><main>${cards}</main></body></html>`
+</style></head><body><header><h1>Claude Code Themes</h1><p>Every backdrop in the library, animated. The app also tints its panels to match; this page shows the scenes only (themes with colors only show their palette). <a href="https://github.com/PerspicaciousGuy/ClaudeCodeThemes">Install and make your own</a>.</p><input id="q" type="search" placeholder="Search ${total} themes: space, rain, pixel, light…" aria-label="Search themes"></header><main>${cards}</main><script>const q=document.getElementById('q'),all=[...document.querySelectorAll('figure')];q.addEventListener('input',()=>{const words=q.value.toLowerCase().split(' ').filter(Boolean);for(const f of all){const t=f.querySelector('figcaption').firstChild.textContent+' '+f.querySelector('span').textContent;f.hidden=!words.every(w=>t.toLowerCase().includes(w))}})</script></body></html>`
 
   writeFileSync(join(ROOT, 'docs', 'gallery.html'), page)
   writeFileSync(join(ROOT, 'docs', 'index.html'), page)
@@ -267,7 +273,7 @@ function index() {
   )
 
   const rows = list.map(({ id, m }) => `| [**${id}**](themes/${id}) | ${m.description} |`).join('\n')
-  const cells = list.map(({ id }) => `[<img src="docs/previews/${id}.${existsSync(join(ROOT, 'docs', 'previews', id + '.svg')) ? 'svg' : 'png'}" width="300" alt="${id}"><br>**${id}**](themes/${id})`)
+  const cells = FEATURED.map(id => `[<img src="docs/previews/${id}.${existsSync(join(ROOT, 'docs', 'previews', id + '.svg')) ? 'svg' : 'png'}" width="300" alt="${id}"><br>**${id}**](themes/${id})`)
   const grid = []
 
   for (let i = 0; i < cells.length; i += 3) {

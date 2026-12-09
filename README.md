@@ -1,54 +1,31 @@
 # Claude Code Themes
 
-Themes for the **Claude Code desktop app**: custom colors, and animated backdrops that play behind your conversation. Each theme is a small plugin you can install in one step, and this repository is also a kit for making your own.
+Over 100 animated themes for the **Claude Code desktop app**: custom colors, and animated backgrounds that play behind your conversation. Each theme is a small plugin you can install in one step, and this repository is also a kit for making your own.
 
-## Themes
+**[Browse and search every theme in the live gallery](https://perspicaciousguy.github.io/ClaudeCodeThemes/)**
+
+<img src="docs/screenshots/forest-trail.png" alt="Claude Code desktop app with the forest-trail animated theme">
+
+## Quick start
+
+```bash
+claude plugin install theme-library --marketplace PerspicaciousGuy/ClaudeCodeThemes
+```
+
+Then type `/ccthemes` in a desktop app session. More ways to install are [below](#install).
+
+## Featured themes
 
 <!-- previews:start -->
 |   |   |   |
 | --- | --- | --- |
-[<img src="docs/previews/abyss-lantern.svg" width="300" alt="abyss-lantern"><br>**abyss-lantern**](themes/abyss-lantern) | [<img src="docs/previews/arcade-hall.svg" width="300" alt="arcade-hall"><br>**arcade-hall**](themes/arcade-hall) | [<img src="docs/previews/art-deco.svg" width="300" alt="art-deco"><br>**art-deco**](themes/art-deco)
-[<img src="docs/previews/aurora-field.svg" width="300" alt="aurora-field"><br>**aurora-field**](themes/aurora-field) | [<img src="docs/previews/autumn-forest.svg" width="300" alt="autumn-forest"><br>**autumn-forest**](themes/autumn-forest) | [<img src="docs/previews/azulejo-harbor.svg" width="300" alt="azulejo-harbor"><br>**azulejo-harbor**](themes/azulejo-harbor)
-[<img src="docs/previews/bakery-window.svg" width="300" alt="bakery-window"><br>**bakery-window**](themes/bakery-window) | [<img src="docs/previews/bamboo-grove.svg" width="300" alt="bamboo-grove"><br>**bamboo-grove**](themes/bamboo-grove) | [<img src="docs/previews/beacon-cove.svg" width="300" alt="beacon-cove"><br>**beacon-cove**](themes/beacon-cove)
-[<img src="docs/previews/black-hole.svg" width="300" alt="black-hole"><br>**black-hole**](themes/black-hole) | [<img src="docs/previews/blueprint.svg" width="300" alt="blueprint"><br>**blueprint**](themes/blueprint) | [<img src="docs/previews/campfire.svg" width="300" alt="campfire"><br>**campfire**](themes/campfire)
-[<img src="docs/previews/cassette-futurism.svg" width="300" alt="cassette-futurism"><br>**cassette-futurism**](themes/cassette-futurism) | [<img src="docs/previews/chalk-observatory.svg" width="300" alt="chalk-observatory"><br>**chalk-observatory**](themes/chalk-observatory) | [<img src="docs/previews/circuit-board.svg" width="300" alt="circuit-board"><br>**circuit-board**](themes/circuit-board)
-[<img src="docs/previews/circuit-board-calm.svg" width="300" alt="circuit-board-calm"><br>**circuit-board-calm**](themes/circuit-board-calm) | [<img src="docs/previews/clockwork-orrery.svg" width="300" alt="clockwork-orrery"><br>**clockwork-orrery**](themes/clockwork-orrery) | [<img src="docs/previews/cloud-sea.svg" width="300" alt="cloud-sea"><br>**cloud-sea**](themes/cloud-sea)
-[<img src="docs/previews/code-rain.svg" width="300" alt="code-rain"><br>**code-rain**](themes/code-rain) | [<img src="docs/previews/code-rain-calm.svg" width="300" alt="code-rain-calm"><br>**code-rain-calm**](themes/code-rain-calm) | [<img src="docs/previews/colorblind-safe-dark.png" width="300" alt="colorblind-safe-dark"><br>**colorblind-safe-dark**](themes/colorblind-safe-dark)
-[<img src="docs/previews/colorblind-safe-light.png" width="300" alt="colorblind-safe-light"><br>**colorblind-safe-light**](themes/colorblind-safe-light) | [<img src="docs/previews/comet-pass.svg" width="300" alt="comet-pass"><br>**comet-pass**](themes/comet-pass) | [<img src="docs/previews/constellations.svg" width="300" alt="constellations"><br>**constellations**](themes/constellations)
-[<img src="docs/previews/contour-map.svg" width="300" alt="contour-map"><br>**contour-map**](themes/contour-map) | [<img src="docs/previews/contour-map-night.svg" width="300" alt="contour-map-night"><br>**contour-map-night**](themes/contour-map-night) | [<img src="docs/previews/coral-reef.svg" width="300" alt="coral-reef"><br>**coral-reef**](themes/coral-reef)
-[<img src="docs/previews/coral-reef-calm.svg" width="300" alt="coral-reef-calm"><br>**coral-reef-calm**](themes/coral-reef-calm) | [<img src="docs/previews/desert-night.svg" width="300" alt="desert-night"><br>**desert-night**](themes/desert-night) | [<img src="docs/previews/desert-noon.svg" width="300" alt="desert-noon"><br>**desert-noon**](themes/desert-noon)
-[<img src="docs/previews/fog-valley.svg" width="300" alt="fog-valley"><br>**fog-valley**](themes/fog-valley) | [<img src="docs/previews/fog-valley-night.svg" width="300" alt="fog-valley-night"><br>**fog-valley-night**](themes/fog-valley-night) | [<img src="docs/previews/forest-floor.png" width="300" alt="forest-floor"><br>**forest-floor**](themes/forest-floor)
-[<img src="docs/previews/forest-trail.svg" width="300" alt="forest-trail"><br>**forest-trail**](themes/forest-trail) | [<img src="docs/previews/forge-glow.svg" width="300" alt="forge-glow"><br>**forge-glow**](themes/forge-glow) | [<img src="docs/previews/glow-grove.svg" width="300" alt="glow-grove"><br>**glow-grove**](themes/glow-grove)
-[<img src="docs/previews/graphite.png" width="300" alt="graphite"><br>**graphite**](themes/graphite) | [<img src="docs/previews/greenhouse-rain.svg" width="300" alt="greenhouse-rain"><br>**greenhouse-rain**](themes/greenhouse-rain) | [<img src="docs/previews/halftone-harbor.svg" width="300" alt="halftone-harbor"><br>**halftone-harbor**](themes/halftone-harbor)
-[<img src="docs/previews/halftone-harbor-night.svg" width="300" alt="halftone-harbor-night"><br>**halftone-harbor-night**](themes/halftone-harbor-night) | [<img src="docs/previews/halloween-night.svg" width="300" alt="halloween-night"><br>**halloween-night**](themes/halloween-night) | [<img src="docs/previews/harvest-moon.svg" width="300" alt="harvest-moon"><br>**harvest-moon**](themes/harvest-moon)
-[<img src="docs/previews/haunted-manor.svg" width="300" alt="haunted-manor"><br>**haunted-manor**](themes/haunted-manor) | [<img src="docs/previews/hearth.svg" width="300" alt="hearth"><br>**hearth**](themes/hearth) | [<img src="docs/previews/high-contrast-dark.png" width="300" alt="high-contrast-dark"><br>**high-contrast-dark**](themes/high-contrast-dark)
-[<img src="docs/previews/high-contrast-light.png" width="300" alt="high-contrast-light"><br>**high-contrast-light**](themes/high-contrast-light) | [<img src="docs/previews/ink-wash.svg" width="300" alt="ink-wash"><br>**ink-wash**](themes/ink-wash) | [<img src="docs/previews/isometric-room.svg" width="300" alt="isometric-room"><br>**isometric-room**](themes/isometric-room)
-[<img src="docs/previews/koi-pond.svg" width="300" alt="koi-pond"><br>**koi-pond**](themes/koi-pond) | [<img src="docs/previews/lantern-festival.svg" width="300" alt="lantern-festival"><br>**lantern-festival**](themes/lantern-festival) | [<img src="docs/previews/low-orbit.svg" width="300" alt="low-orbit"><br>**low-orbit**](themes/low-orbit)
-[<img src="docs/previews/lowpoly-lake.svg" width="300" alt="lowpoly-lake"><br>**lowpoly-lake**](themes/lowpoly-lake) | [<img src="docs/previews/meadow-hours.svg" width="300" alt="meadow-hours"><br>**meadow-hours**](themes/meadow-hours) | [<img src="docs/previews/midnight-ink.png" width="300" alt="midnight-ink"><br>**midnight-ink**](themes/midnight-ink)
-[<img src="docs/previews/moonlit-shore.svg" width="300" alt="moonlit-shore"><br>**moonlit-shore**](themes/moonlit-shore) | [<img src="docs/previews/mosaic-shore.svg" width="300" alt="mosaic-shore"><br>**mosaic-shore**](themes/mosaic-shore) | [<img src="docs/previews/nebula-pillars.svg" width="300" alt="nebula-pillars"><br>**nebula-pillars**](themes/nebula-pillars)
-[<img src="docs/previews/neon-rain.svg" width="300" alt="neon-rain"><br>**neon-rain**](themes/neon-rain) | [<img src="docs/previews/neon-rain-calm.svg" width="300" alt="neon-rain-calm"><br>**neon-rain-calm**](themes/neon-rain-calm) | [<img src="docs/previews/new-year-fireworks.svg" width="300" alt="new-year-fireworks"><br>**new-year-fireworks**](themes/new-year-fireworks)
-[<img src="docs/previews/new-year-fireworks-calm.svg" width="300" alt="new-year-fireworks-calm"><br>**new-year-fireworks-calm**](themes/new-year-fireworks-calm) | [<img src="docs/previews/night-market.svg" width="300" alt="night-market"><br>**night-market**](themes/night-market) | [<img src="docs/previews/night-train.svg" width="300" alt="night-train"><br>**night-train**](themes/night-train)
-[<img src="docs/previews/onsen-snow.svg" width="300" alt="onsen-snow"><br>**onsen-snow**](themes/onsen-snow) | [<img src="docs/previews/origami-bay.svg" width="300" alt="origami-bay"><br>**origami-bay**](themes/origami-bay) | [<img src="docs/previews/oscilloscope.svg" width="300" alt="oscilloscope"><br>**oscilloscope**](themes/oscilloscope)
-[<img src="docs/previews/oscilloscope-calm.svg" width="300" alt="oscilloscope-calm"><br>**oscilloscope-calm**](themes/oscilloscope-calm) | [<img src="docs/previews/paperback.png" width="300" alt="paperback"><br>**paperback**](themes/paperback) | [<img src="docs/previews/papercut-peaks.svg" width="300" alt="papercut-peaks"><br>**papercut-peaks**](themes/papercut-peaks)
-[<img src="docs/previews/papercut-peaks-night.svg" width="300" alt="papercut-peaks-night"><br>**papercut-peaks-night**](themes/papercut-peaks-night) | [<img src="docs/previews/park-poster.svg" width="300" alt="park-poster"><br>**park-poster**](themes/park-poster) | [<img src="docs/previews/pirate-cove.svg" width="300" alt="pirate-cove"><br>**pirate-cove**](themes/pirate-cove)
-[<img src="docs/previews/pirate-cove-night.svg" width="300" alt="pirate-cove-night"><br>**pirate-cove-night**](themes/pirate-cove-night) | [<img src="docs/previews/pixel-cafe.svg" width="300" alt="pixel-cafe"><br>**pixel-cafe**](themes/pixel-cafe) | [<img src="docs/previews/rainy-window.svg" width="300" alt="rainy-window"><br>**rainy-window**](themes/rainy-window)
-[<img src="docs/previews/reading-room.svg" width="300" alt="reading-room"><br>**reading-room**](themes/reading-room) | [<img src="docs/previews/real-sky.svg" width="300" alt="real-sky"><br>**real-sky**](themes/real-sky) | [<img src="docs/previews/retro-grid.svg" width="300" alt="retro-grid"><br>**retro-grid**](themes/retro-grid)
-[<img src="docs/previews/rice-terraces.svg" width="300" alt="rice-terraces"><br>**rice-terraces**](themes/rice-terraces) | [<img src="docs/previews/risograph.svg" width="300" alt="risograph"><br>**risograph**](themes/risograph) | [<img src="docs/previews/rooftop-garden.svg" width="300" alt="rooftop-garden"><br>**rooftop-garden**](themes/rooftop-garden)
-[<img src="docs/previews/rooftop-garden-night.svg" width="300" alt="rooftop-garden-night"><br>**rooftop-garden-night**](themes/rooftop-garden-night) | [<img src="docs/previews/sakura-drift.svg" width="300" alt="sakura-drift"><br>**sakura-drift**](themes/sakura-drift) | [<img src="docs/previews/snow-cabin.svg" width="300" alt="snow-cabin"><br>**snow-cabin**](themes/snow-cabin)
-[<img src="docs/previews/snow-cabin-day.svg" width="300" alt="snow-cabin-day"><br>**snow-cabin-day**](themes/snow-cabin-day) | [<img src="docs/previews/snow-station.svg" width="300" alt="snow-station"><br>**snow-station**](themes/snow-station) | [<img src="docs/previews/solar-eclipse.svg" width="300" alt="solar-eclipse"><br>**solar-eclipse**](themes/solar-eclipse)
-[<img src="docs/previews/spiral-galaxy.svg" width="300" alt="spiral-galaxy"><br>**spiral-galaxy**](themes/spiral-galaxy) | [<img src="docs/previews/spooky-hollow.svg" width="300" alt="spooky-hollow"><br>**spooky-hollow**](themes/spooky-hollow) | [<img src="docs/previews/spring-rain.svg" width="300" alt="spring-rain"><br>**spring-rain**](themes/spring-rain)
-[<img src="docs/previews/stained-glass.svg" width="300" alt="stained-glass"><br>**stained-glass**](themes/stained-glass) | [<img src="docs/previews/station-window.svg" width="300" alt="station-window"><br>**station-window**](themes/station-window) | [<img src="docs/previews/stitch-cottage.svg" width="300" alt="stitch-cottage"><br>**stitch-cottage**](themes/stitch-cottage)
-[<img src="docs/previews/summer-fireflies.svg" width="300" alt="summer-fireflies"><br>**summer-fireflies**](themes/summer-fireflies) | [<img src="docs/previews/sunny-shore.svg" width="300" alt="sunny-shore"><br>**sunny-shore**](themes/sunny-shore) | [<img src="docs/previews/tide.svg" width="300" alt="tide"><br>**tide**](themes/tide)
-[<img src="docs/previews/tide-pool.svg" width="300" alt="tide-pool"><br>**tide-pool**](themes/tide-pool) | [<img src="docs/previews/torch-dungeon.svg" width="300" alt="torch-dungeon"><br>**torch-dungeon**](themes/torch-dungeon) | [<img src="docs/previews/tulip-windmill.svg" width="300" alt="tulip-windmill"><br>**tulip-windmill**](themes/tulip-windmill)
-[<img src="docs/previews/ukiyo-e-wave.svg" width="300" alt="ukiyo-e-wave"><br>**ukiyo-e-wave**](themes/ukiyo-e-wave) | [<img src="docs/previews/village-morning.svg" width="300" alt="village-morning"><br>**village-morning**](themes/village-morning) | [<img src="docs/previews/village-night.svg" width="300" alt="village-night"><br>**village-night**](themes/village-night)
-[<img src="docs/previews/watercolor-hills.svg" width="300" alt="watercolor-hills"><br>**watercolor-hills**](themes/watercolor-hills) | [<img src="docs/previews/waterfall-gorge.svg" width="300" alt="waterfall-gorge"><br>**waterfall-gorge**](themes/waterfall-gorge) | [<img src="docs/previews/weather-mood.svg" width="300" alt="weather-mood"><br>**weather-mood**](themes/weather-mood)
-[<img src="docs/previews/weekly-sky.svg" width="300" alt="weekly-sky"><br>**weekly-sky**](themes/weekly-sky) | [<img src="docs/previews/windfarm-dusk.svg" width="300" alt="windfarm-dusk"><br>**windfarm-dusk**](themes/windfarm-dusk) | [<img src="docs/previews/winter-lights.svg" width="300" alt="winter-lights"><br>**winter-lights**](themes/winter-lights)
-[<img src="docs/previews/woodcut-cabin.svg" width="300" alt="woodcut-cabin"><br>**woodcut-cabin**](themes/woodcut-cabin) | [<img src="docs/previews/woodcut-cabin-night.svg" width="300" alt="woodcut-cabin-night"><br>**woodcut-cabin-night**](themes/woodcut-cabin-night) | [<img src="docs/previews/woodcut-harbor.svg" width="300" alt="woodcut-harbor"><br>**woodcut-harbor**](themes/woodcut-harbor)
-[<img src="docs/previews/woodcut-rain-city.svg" width="300" alt="woodcut-rain-city"><br>**woodcut-rain-city**](themes/woodcut-rain-city) | |
+[<img src="docs/previews/black-hole.svg" width="300" alt="black-hole"><br>**black-hole**](themes/black-hole) | [<img src="docs/previews/spiral-galaxy.svg" width="300" alt="spiral-galaxy"><br>**spiral-galaxy**](themes/spiral-galaxy) | [<img src="docs/previews/beacon-cove.svg" width="300" alt="beacon-cove"><br>**beacon-cove**](themes/beacon-cove)
+[<img src="docs/previews/koi-pond.svg" width="300" alt="koi-pond"><br>**koi-pond**](themes/koi-pond) | [<img src="docs/previews/onsen-snow.svg" width="300" alt="onsen-snow"><br>**onsen-snow**](themes/onsen-snow) | [<img src="docs/previews/ukiyo-e-wave.svg" width="300" alt="ukiyo-e-wave"><br>**ukiyo-e-wave**](themes/ukiyo-e-wave)
+[<img src="docs/previews/neon-rain.svg" width="300" alt="neon-rain"><br>**neon-rain**](themes/neon-rain) | [<img src="docs/previews/tulip-windmill.svg" width="300" alt="tulip-windmill"><br>**tulip-windmill**](themes/tulip-windmill) | [<img src="docs/previews/pixel-cafe.svg" width="300" alt="pixel-cafe"><br>**pixel-cafe**](themes/pixel-cafe)
+[<img src="docs/previews/papercut-peaks.svg" width="300" alt="papercut-peaks"><br>**papercut-peaks**](themes/papercut-peaks) | [<img src="docs/previews/stained-glass.svg" width="300" alt="stained-glass"><br>**stained-glass**](themes/stained-glass) | [<img src="docs/previews/azulejo-harbor.svg" width="300" alt="azulejo-harbor"><br>**azulejo-harbor**](themes/azulejo-harbor)
 <!-- previews:end -->
 
-*Previews show each theme's backdrop alone (real screenshots are below), and they move (a theme with colors only shows its palette). The [live gallery](https://perspicaciousguy.github.io/ClaudeCodeThemes/) shows them as one page with the install line under each.*
-
+*Previews show each backdrop alone, and they move. See them all in the [live gallery](https://perspicaciousguy.github.io/ClaudeCodeThemes/) or the [full list](#all-themes).*
 
 ### In the app
 
@@ -58,6 +35,86 @@ The same themes in the desktop app, with the `/ccthemes` picker open over them: 
 | --- | --- | --- |
 | <img src="docs/screenshots/contour-map.webp" alt="contour-map in the desktop app"><br>**contour-map** | <img src="docs/screenshots/desert-noon.webp" alt="desert-noon in the desktop app"><br>**desert-noon** | <img src="docs/screenshots/fog-valley.webp" alt="fog-valley in the desktop app"><br>**fog-valley** |
 | <img src="docs/screenshots/forest-trail.png" alt="forest-trail in the desktop app"><br>**forest-trail** | <img src="docs/screenshots/papercut-peaks.png" alt="papercut-peaks in the desktop app"><br>**papercut-peaks** | <img src="docs/screenshots/hearth.webp" alt="hearth in the desktop app"><br>**hearth** |
+
+## Install
+
+You need the Claude Code desktop app. Themes draw there (and in the mobile app); the terminal and editor extensions don't draw themes.
+
+There are two ways to install: **the whole library as one plugin** (recommended), or **one theme at a time**.
+
+### The whole library: `theme-library`
+
+One plugin holds every theme and a switcher, so you install once and change themes whenever you like.
+
+In the desktop app: click **+** next to the prompt box, then **Plugins**, choose **Add marketplace** and enter `PerspicaciousGuy/ClaudeCodeThemes`, then **Add plugin** and pick `theme-library`.
+
+Or at the prompt of a terminal Claude Code session:
+
+```
+/plugin install theme-library --marketplace PerspicaciousGuy/ClaudeCodeThemes
+```
+
+Or from a shell:
+
+```bash
+claude plugin install theme-library --marketplace PerspicaciousGuy/ClaudeCodeThemes
+```
+
+Then, in a session:
+
+| Command | What it does |
+| --- | --- |
+| `/ccthemes` | Opens a card of themes you can filter (dark, light, pixel, vector, still, clock): Apply, Preview (20 seconds, not kept) and No theme |
+| `/ccthemes <name>` | Applies a theme, such as `/ccthemes neon-rain` (a unique start of the name works) |
+| `/ccthemes dark`, `light`, `pixel`, `vector`, `still`, `clock` | Opens the card with that filter on |
+| `/ccthemes find <words>` | Searches names, tags and descriptions, such as `find beach` |
+| `/ccthemes widgets [on or off]` | Lays four widgets over your theme: context window fill, 5-hour and 7-day limits used, the time until each limit resets and session cost, in a shape and look that match the theme (25 in all, from tombstones to scrolls, taped notes and brass portholes: paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge). Off by default; works over any theme with a scene |
+| `/ccthemes widgets left`, `right` or `both` | Moves the widgets to the left, the right (the default) or one column on each edge |
+| `/ccthemes widgets look neon` | Uses one look on every theme instead of matching each; `look auto` goes back. The looks are paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge |
+| `/ccthemes mascot [on, tile, walk or off]` | Adds a small orange critter, in the spirit of the Claude Code mascot. It rests, works at a laptop while Claude does, hops when a turn ends, looks worried when context is nearly full and naps when a limit is hit. `tile` puts it beside the widgets, `walk` lets it stroll along the bottom of the scene, `on` does both. It wears a hat that suits the theme (pirate, witch, shades, straw hat, beanie and more) |
+| `/ccthemes auto` | Day and night: themes with a twin switch between their light and dark halves by your clock |
+| `/ccthemes list` | Names every theme |
+| `/ccthemes random` / `next` / `prev` | Applies a random, the next or the previous theme, optionally within a filter |
+| `/ccthemes off` | Clears the theme |
+
+The theme you apply is kept for later sessions, in every project. In a new session no theme shows until you send a first message.
+
+### One theme at a time
+
+Install a single theme instead of the library:
+
+```
+/plugin install beacon-cove --marketplace PerspicaciousGuy/ClaudeCodeThemes
+```
+
+```bash
+claude plugin install beacon-cove --marketplace PerspicaciousGuy/ClaudeCodeThemes
+```
+
+Replace `beacon-cove` with any theme's name from the [full list](#all-themes). The first time, Claude Code asks `Add marketplace?`: answer `y`, then choose a scope (the user scope applies to every session). A theme installed from a terminal at the user scope also loads in your desktop app's local sessions. The theme applies at the start of a session: if it doesn't show, start a new session.
+
+A session has one theme, so if two single themes (or one and the library) are installed they overwrite each other. Use one route or the other, or switch with:
+
+```bash
+claude plugin disable hearth
+claude plugin enable beacon-cove
+```
+
+To remove a theme: `claude plugin uninstall <theme>`.
+
+## Good to know
+
+- **If the backdrop doesn't show.** The colors can apply while the scene stays hidden. On Windows, turn on Settings, Personalization, Colors, Transparency effects. Then start a new session and send a message.
+
+- **Light and dark.** Hearth follows your app's light or dark mode. Beacon Cove is a dark theme and keeps the app dark.
+- **Reduced motion.** Animated backdrops stop moving when your system asks for reduced motion.
+- **Permission prompts** always keep the app's own look.
+- **Beacon Cove and your clock.** It reads your computer's local time and redraws its sky every ten minutes.
+
+## All themes
+
+<details>
+<summary>Every theme and what it is</summary>
 
 <!-- themes:start -->
 | Theme | What it is |
@@ -176,80 +233,7 @@ The same themes in the desktop app, with the `/ccthemes` picker open over them: 
 | [**woodcut-rain-city**](themes/woodcut-rain-city) | A night city in the rain, cut in two inks on dark stock: black towers with cream windows, a hatched moon behind cloud, rain streaks and a wet street. Dark. |
 <!-- themes:end -->
 
-## Install
-
-You need the Claude Code desktop app. Themes draw there (and in the mobile app); the terminal and editor extensions don't draw themes.
-
-There are two ways to install: **the whole library as one plugin** (recommended), or **one theme at a time**.
-
-### The whole library: `theme-library`
-
-One plugin holds every theme and a switcher, so you install once and change themes whenever you like.
-
-In the desktop app: click **+** next to the prompt box, then **Plugins**, choose **Add marketplace** and enter `PerspicaciousGuy/ClaudeCodeThemes`, then **Add plugin** and pick `theme-library`.
-
-Or at the prompt of a terminal Claude Code session:
-
-```
-/plugin install theme-library --marketplace PerspicaciousGuy/ClaudeCodeThemes
-```
-
-Or from a shell:
-
-```bash
-claude plugin install theme-library --marketplace PerspicaciousGuy/ClaudeCodeThemes
-```
-
-Then, in a session:
-
-| Command | What it does |
-| --- | --- |
-| `/ccthemes` | Opens a card of themes you can filter (dark, light, pixel, vector, still, clock): Apply, Preview (20 seconds, not kept) and No theme |
-| `/ccthemes <name>` | Applies a theme, such as `/ccthemes neon-rain` (a unique start of the name works) |
-| `/ccthemes dark`, `light`, `pixel`, `vector`, `still`, `clock` | Opens the card with that filter on |
-| `/ccthemes find <words>` | Searches names, tags and descriptions, such as `find beach` |
-| `/ccthemes widgets [on or off]` | Lays four widgets over your theme: context window fill, 5-hour and 7-day limits used, the time until each limit resets and session cost, in a shape and look that match the theme (25 in all, from tombstones to scrolls, taped notes and brass portholes: paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge). Off by default; works over any theme with a scene |
-| `/ccthemes widgets left`, `right` or `both` | Moves the widgets to the left, the right (the default) or one column on each edge |
-| `/ccthemes widgets look neon` | Uses one look on every theme instead of matching each; `look auto` goes back. The looks are paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge |
-| `/ccthemes mascot [on, tile, walk or off]` | Adds a small orange critter, in the spirit of the Claude Code mascot. It rests, works at a laptop while Claude does, hops when a turn ends, looks worried when context is nearly full and naps when a limit is hit. `tile` puts it beside the widgets, `walk` lets it stroll along the bottom of the scene, `on` does both. It wears a hat that suits the theme (pirate, witch, shades, straw hat, beanie and more) |
-| `/ccthemes auto` | Day and night: themes with a twin switch between their light and dark halves by your clock |
-| `/ccthemes list` | Names every theme |
-| `/ccthemes random` / `next` / `prev` | Applies a random, the next or the previous theme, optionally within a filter |
-| `/ccthemes off` | Clears the theme |
-
-The theme you apply is kept for later sessions, in every project. In a new session no theme shows until you send a first message.
-
-### One theme at a time
-
-Install a single theme instead of the library:
-
-```
-/plugin install beacon-cove --marketplace PerspicaciousGuy/ClaudeCodeThemes
-```
-
-```bash
-claude plugin install beacon-cove --marketplace PerspicaciousGuy/ClaudeCodeThemes
-```
-
-Replace `beacon-cove` with any theme's name from the table above. The first time, Claude Code asks `Add marketplace?`: answer `y`, then choose a scope (the user scope applies to every session). A theme installed from a terminal at the user scope also loads in your desktop app's local sessions. The theme applies at the start of a session: if it doesn't show, start a new session.
-
-A session has one theme, so if two single themes (or one and the library) are installed they overwrite each other. Use one route or the other, or switch with:
-
-```bash
-claude plugin disable hearth
-claude plugin enable beacon-cove
-```
-
-To remove a theme: `claude plugin uninstall <theme>`.
-
-## Good to know
-
-- **If the backdrop doesn't show.** The colors can apply while the scene stays hidden. On Windows, turn on Settings, Personalization, Colors, Transparency effects. Then start a new session and send a message.
-
-- **Light and dark.** Hearth follows your app's light or dark mode. Beacon Cove is a dark theme and keeps the app dark.
-- **Reduced motion.** Animated backdrops stop moving when your system asks for reduced motion.
-- **Permission prompts** always keep the app's own look.
-- **Beacon Cove and your clock.** It reads your computer's local time and redraws its sky every ten minutes.
+</details>
 
 ## Make your own
 
