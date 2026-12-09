@@ -8,91 +8,96 @@ import * as s5 from './scenes/azulejo-harbor.js'
 import * as s6 from './scenes/bakery-window.js'
 import * as s7 from './scenes/bamboo-grove.js'
 import * as s8 from './scenes/beacon-cove.js'
-import * as s9 from './scenes/blueprint.js'
-import * as s10 from './scenes/cassette-futurism.js'
-import * as s11 from './scenes/chalk-observatory.js'
-import * as s12 from './scenes/circuit-board.js'
-import * as s13 from './scenes/circuit-board-calm.js'
-import * as s14 from './scenes/clockwork-orrery.js'
-import * as s15 from './scenes/cloud-sea.js'
-import * as s16 from './scenes/code-rain.js'
-import * as s17 from './scenes/code-rain-calm.js'
-import * as s20 from './scenes/constellations.js'
-import * as s21 from './scenes/contour-map.js'
-import * as s22 from './scenes/contour-map-night.js'
-import * as s23 from './scenes/coral-reef.js'
-import * as s24 from './scenes/coral-reef-calm.js'
-import * as s25 from './scenes/desert-night.js'
-import * as s26 from './scenes/desert-noon.js'
-import * as s27 from './scenes/fog-valley.js'
-import * as s28 from './scenes/fog-valley-night.js'
-import * as s30 from './scenes/forest-trail.js'
-import * as s31 from './scenes/forge-glow.js'
-import * as s32 from './scenes/glow-grove.js'
-import * as s34 from './scenes/greenhouse-rain.js'
-import * as s35 from './scenes/halftone-harbor.js'
-import * as s36 from './scenes/halftone-harbor-night.js'
-import * as s37 from './scenes/halloween-night.js'
-import * as s38 from './scenes/harvest-moon.js'
-import * as s39 from './scenes/haunted-manor.js'
-import * as s40 from './scenes/hearth.js'
-import * as s43 from './scenes/ink-wash.js'
-import * as s44 from './scenes/isometric-room.js'
-import * as s45 from './scenes/koi-pond.js'
-import * as s46 from './scenes/lantern-festival.js'
-import * as s47 from './scenes/low-orbit.js'
-import * as s48 from './scenes/lowpoly-lake.js'
-import * as s49 from './scenes/meadow-hours.js'
-import * as s51 from './scenes/moonlit-shore.js'
-import * as s52 from './scenes/mosaic-shore.js'
-import * as s53 from './scenes/neon-rain.js'
-import * as s54 from './scenes/neon-rain-calm.js'
-import * as s55 from './scenes/new-year-fireworks.js'
-import * as s56 from './scenes/new-year-fireworks-calm.js'
-import * as s57 from './scenes/night-market.js'
-import * as s58 from './scenes/night-train.js'
-import * as s59 from './scenes/onsen-snow.js'
-import * as s60 from './scenes/origami-bay.js'
-import * as s61 from './scenes/oscilloscope.js'
-import * as s62 from './scenes/oscilloscope-calm.js'
-import * as s64 from './scenes/papercut-peaks.js'
-import * as s65 from './scenes/papercut-peaks-night.js'
-import * as s66 from './scenes/park-poster.js'
-import * as s67 from './scenes/pirate-cove.js'
-import * as s68 from './scenes/pirate-cove-night.js'
-import * as s69 from './scenes/pixel-cafe.js'
-import * as s70 from './scenes/rainy-window.js'
-import * as s71 from './scenes/reading-room.js'
-import * as s72 from './scenes/retro-grid.js'
-import * as s73 from './scenes/rice-terraces.js'
-import * as s74 from './scenes/risograph.js'
-import * as s75 from './scenes/rooftop-garden.js'
-import * as s76 from './scenes/rooftop-garden-night.js'
-import * as s77 from './scenes/sakura-drift.js'
-import * as s78 from './scenes/snow-cabin.js'
-import * as s79 from './scenes/snow-cabin-day.js'
-import * as s80 from './scenes/snow-station.js'
-import * as s81 from './scenes/spooky-hollow.js'
-import * as s82 from './scenes/spring-rain.js'
-import * as s83 from './scenes/stained-glass.js'
-import * as s84 from './scenes/station-window.js'
-import * as s85 from './scenes/stitch-cottage.js'
-import * as s86 from './scenes/summer-fireflies.js'
-import * as s87 from './scenes/sunny-shore.js'
-import * as s88 from './scenes/tide-pool.js'
-import * as s89 from './scenes/torch-dungeon.js'
-import * as s90 from './scenes/tulip-windmill.js'
-import * as s91 from './scenes/ukiyo-e-wave.js'
-import * as s92 from './scenes/village-morning.js'
-import * as s93 from './scenes/village-night.js'
-import * as s94 from './scenes/watercolor-hills.js'
-import * as s95 from './scenes/waterfall-gorge.js'
-import * as s96 from './scenes/windfarm-dusk.js'
-import * as s97 from './scenes/winter-lights.js'
-import * as s98 from './scenes/woodcut-cabin.js'
-import * as s99 from './scenes/woodcut-cabin-night.js'
-import * as s100 from './scenes/woodcut-harbor.js'
-import * as s101 from './scenes/woodcut-rain-city.js'
+import * as s9 from './scenes/black-hole.js'
+import * as s10 from './scenes/blueprint.js'
+import * as s11 from './scenes/cassette-futurism.js'
+import * as s12 from './scenes/chalk-observatory.js'
+import * as s13 from './scenes/circuit-board.js'
+import * as s14 from './scenes/circuit-board-calm.js'
+import * as s15 from './scenes/clockwork-orrery.js'
+import * as s16 from './scenes/cloud-sea.js'
+import * as s17 from './scenes/code-rain.js'
+import * as s18 from './scenes/code-rain-calm.js'
+import * as s21 from './scenes/comet-pass.js'
+import * as s22 from './scenes/constellations.js'
+import * as s23 from './scenes/contour-map.js'
+import * as s24 from './scenes/contour-map-night.js'
+import * as s25 from './scenes/coral-reef.js'
+import * as s26 from './scenes/coral-reef-calm.js'
+import * as s27 from './scenes/desert-night.js'
+import * as s28 from './scenes/desert-noon.js'
+import * as s29 from './scenes/fog-valley.js'
+import * as s30 from './scenes/fog-valley-night.js'
+import * as s32 from './scenes/forest-trail.js'
+import * as s33 from './scenes/forge-glow.js'
+import * as s34 from './scenes/glow-grove.js'
+import * as s36 from './scenes/greenhouse-rain.js'
+import * as s37 from './scenes/halftone-harbor.js'
+import * as s38 from './scenes/halftone-harbor-night.js'
+import * as s39 from './scenes/halloween-night.js'
+import * as s40 from './scenes/harvest-moon.js'
+import * as s41 from './scenes/haunted-manor.js'
+import * as s42 from './scenes/hearth.js'
+import * as s45 from './scenes/ink-wash.js'
+import * as s46 from './scenes/isometric-room.js'
+import * as s47 from './scenes/koi-pond.js'
+import * as s48 from './scenes/lantern-festival.js'
+import * as s49 from './scenes/low-orbit.js'
+import * as s50 from './scenes/lowpoly-lake.js'
+import * as s51 from './scenes/meadow-hours.js'
+import * as s53 from './scenes/moonlit-shore.js'
+import * as s54 from './scenes/mosaic-shore.js'
+import * as s55 from './scenes/nebula-pillars.js'
+import * as s56 from './scenes/neon-rain.js'
+import * as s57 from './scenes/neon-rain-calm.js'
+import * as s58 from './scenes/new-year-fireworks.js'
+import * as s59 from './scenes/new-year-fireworks-calm.js'
+import * as s60 from './scenes/night-market.js'
+import * as s61 from './scenes/night-train.js'
+import * as s62 from './scenes/onsen-snow.js'
+import * as s63 from './scenes/origami-bay.js'
+import * as s64 from './scenes/oscilloscope.js'
+import * as s65 from './scenes/oscilloscope-calm.js'
+import * as s67 from './scenes/papercut-peaks.js'
+import * as s68 from './scenes/papercut-peaks-night.js'
+import * as s69 from './scenes/park-poster.js'
+import * as s70 from './scenes/pirate-cove.js'
+import * as s71 from './scenes/pirate-cove-night.js'
+import * as s72 from './scenes/pixel-cafe.js'
+import * as s73 from './scenes/rainy-window.js'
+import * as s74 from './scenes/reading-room.js'
+import * as s75 from './scenes/retro-grid.js'
+import * as s76 from './scenes/rice-terraces.js'
+import * as s77 from './scenes/risograph.js'
+import * as s78 from './scenes/rooftop-garden.js'
+import * as s79 from './scenes/rooftop-garden-night.js'
+import * as s80 from './scenes/sakura-drift.js'
+import * as s81 from './scenes/snow-cabin.js'
+import * as s82 from './scenes/snow-cabin-day.js'
+import * as s83 from './scenes/snow-station.js'
+import * as s84 from './scenes/solar-eclipse.js'
+import * as s85 from './scenes/spiral-galaxy.js'
+import * as s86 from './scenes/spooky-hollow.js'
+import * as s87 from './scenes/spring-rain.js'
+import * as s88 from './scenes/stained-glass.js'
+import * as s89 from './scenes/station-window.js'
+import * as s90 from './scenes/stitch-cottage.js'
+import * as s91 from './scenes/summer-fireflies.js'
+import * as s92 from './scenes/sunny-shore.js'
+import * as s93 from './scenes/tide-pool.js'
+import * as s94 from './scenes/torch-dungeon.js'
+import * as s95 from './scenes/tulip-windmill.js'
+import * as s96 from './scenes/ukiyo-e-wave.js'
+import * as s97 from './scenes/village-morning.js'
+import * as s98 from './scenes/village-night.js'
+import * as s99 from './scenes/watercolor-hills.js'
+import * as s100 from './scenes/waterfall-gorge.js'
+import * as s101 from './scenes/windfarm-dusk.js'
+import * as s102 from './scenes/winter-lights.js'
+import * as s103 from './scenes/woodcut-cabin.js'
+import * as s104 from './scenes/woodcut-cabin-night.js'
+import * as s105 from './scenes/woodcut-harbor.js'
+import * as s106 from './scenes/woodcut-rain-city.js'
 
 const data = [
   {
@@ -498,6 +503,50 @@ const data = [
             "text-primary": "#e8ecf8",
             "text-secondary": "#bcc4de",
             "text-muted": "#8e98ba"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "black-hole",
+    "title": "Black Hole",
+    "blurb": "A black hole with a glowing tilted accretion disc, light bent over its top and bottom, a hot spinning ring, drifting stars and a doomed star stretching toward it. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "black-hole",
+      "accretion",
+      "gravity",
+      "lensing",
+      "space",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0e0e1a"
+    },
+    "colors": {
+      "label": "Black Hole",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#07070f",
+            "surface-1": "#0e0e1a",
+            "surface-2": "#161625",
+            "surface-3": "#1b1b2d",
+            "text-primary": "#f3eee6",
+            "text-secondary": "#d6cfc3",
+            "text-muted": "#a9a398"
           }
         }
       }
@@ -997,6 +1046,50 @@ const data = [
       }
     },
     "twin": "colorblind-safe-dark"
+  },
+  {
+    "id": "comet-pass",
+    "title": "Comet Pass",
+    "blurb": "A comet with a long glowing tail sweeping past a ringed ice world, with dust and ion tails, a small moon and slow-moving stars. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "comet",
+      "ice",
+      "rings",
+      "planet",
+      "space",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0c1628"
+    },
+    "colors": {
+      "label": "Comet Pass",
+      "only": "dark",
+      "roles": {
+        "accent": "#7fd6ff",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#050b17",
+            "surface-1": "#0c1628",
+            "surface-2": "#142138",
+            "surface-3": "#192a46",
+            "text-primary": "#eef3fa",
+            "text-secondary": "#cdd8e8",
+            "text-muted": "#a2b2c9"
+          }
+        }
+      }
+    }
   },
   {
     "id": "constellations",
@@ -2480,6 +2573,50 @@ const data = [
     }
   },
   {
+    "id": "nebula-pillars",
+    "title": "Nebula Pillars",
+    "blurb": "Towering pillars of gas and dust in a glowing nebula: newborn stars flicker inside the tips, dust drifts and the clouds slowly shift colour. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "nebula",
+      "pillars",
+      "gas",
+      "stars",
+      "space",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#140d2a"
+    },
+    "colors": {
+      "label": "Nebula Pillars",
+      "only": "dark",
+      "roles": {
+        "accent": "#ff8fb1",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#0b0718",
+            "surface-1": "#140d2a",
+            "surface-2": "#1d1438",
+            "surface-3": "#241943",
+            "text-primary": "#f4eefa",
+            "text-secondary": "#d9cfe6",
+            "text-muted": "#aea1c4"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "neon-rain",
     "title": "Neon Rain",
     "blurb": "A pixel-art city at night in the rain: towers with lit windows, buzzing neon signs, a wet street and a passing car. Dark.",
@@ -3740,6 +3877,94 @@ const data = [
     }
   },
   {
+    "id": "solar-eclipse",
+    "title": "Solar Eclipse",
+    "blurb": "A total solar eclipse: the moon slides across the sun, the corona streams out and flickers, a diamond ring flashes and stars come out in a darkening sky above a quiet horizon. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "eclipse",
+      "sun",
+      "moon",
+      "corona",
+      "space",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0c0e16"
+    },
+    "colors": {
+      "label": "Solar Eclipse",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffc94d",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#05060a",
+            "surface-1": "#0c0e16",
+            "surface-2": "#141824",
+            "surface-3": "#181d2c",
+            "text-primary": "#f2f0ea",
+            "text-secondary": "#d0cdc4",
+            "text-muted": "#a4a198"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "spiral-galaxy",
+    "title": "Spiral Galaxy",
+    "blurb": "A spiral galaxy seen face-on: dusty arms turn slowly around a bright core among thousands of stars, with a faint companion galaxy and a shooting star now and then. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "galaxy",
+      "spiral",
+      "stars",
+      "milky-way",
+      "space",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.5,
+      "tint": "#0d1230"
+    },
+    "colors": {
+      "label": "Spiral Galaxy",
+      "only": "dark",
+      "roles": {
+        "accent": "#9fb4ff",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#060a1c",
+            "surface-1": "#0d1230",
+            "surface-2": "#151b40",
+            "surface-3": "#1a2148",
+            "text-primary": "#eef0fa",
+            "text-secondary": "#cfd4ea",
+            "text-muted": "#a3abcc"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "spooky-hollow",
     "title": "Spooky Hollow",
     "blurb": "A haunted graveyard under a full moon: a dead tree with a swinging green lantern and a blinking owl, tilted tombstones, drifting ghosts and wisps, bats crossing the sky, a crooked house with a flickering window and a glowing pumpkin. Dark.",
@@ -4702,6 +4927,6 @@ const data = [
     }
   }
 ]
-const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, null, null, s20, s21, s22, s23, s24, s25, s26, s27, s28, null, s30, s31, s32, null, s34, s35, s36, s37, s38, s39, s40, null, null, s43, s44, s45, s46, s47, s48, s49, null, s51, s52, s53, s54, s55, s56, s57, s58, s59, s60, s61, s62, null, s64, s65, s66, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96, s97, s98, s99, s100, s101]
+const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18, null, null, s21, s22, s23, s24, s25, s26, s27, s28, s29, s30, null, s32, s33, s34, null, s36, s37, s38, s39, s40, s41, s42, null, null, s45, s46, s47, s48, s49, s50, s51, null, s53, s54, s55, s56, s57, s58, s59, s60, s61, s62, s63, s64, s65, null, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96, s97, s98, s99, s100, s101, s102, s103, s104, s105, s106]
 
 export const THEMES = data.map((d, i) => ({ ...d, build: scenes[i] === null ? null : scenes[i].buildScene }))

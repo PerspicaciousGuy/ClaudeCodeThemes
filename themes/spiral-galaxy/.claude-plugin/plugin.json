@@ -1,0 +1,20 @@
+{
+  "name": "spiral-galaxy",
+  "version": "0.1.1",
+  "description": "A spiral galaxy seen face-on: dusty arms turn slowly around a bright core among thousands of stars, with a faint companion galaxy and a shooting star now and then. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "galaxy",
+    "spiral",
+    "stars",
+    "milky-way",
+    "space",
+    "dark"
+  ]
+}

@@ -58,6 +58,11 @@
       "description": "An animated pixel-art theme that follows your clock: a lighthouse cape and sea from night through dawn, day and dusk, with a moving sun and moon, drifting clouds, a small boat and fireflies."
     },
     {
+      "name": "black-hole",
+      "source": "./themes/black-hole",
+      "description": "A black hole with a glowing tilted accretion disc, light bent over its top and bottom, a hot spinning ring, drifting stars and a doomed star stretching toward it. Dark."
+    },
+    {
       "name": "blueprint",
       "source": "./themes/blueprint",
       "description": "An architect's blueprint: a fine grid on deep blue paper, with a gear, a house elevation, a beam section and a compass drawing that trace themselves in white line. Dark."
@@ -116,6 +121,11 @@
       "name": "colorblind-safe-light",
       "source": "./themes/colorblind-safe-light",
       "description": "A light theme whose colors stay apart for red-green and blue-yellow color blindness: blue and orange for added and removed, and a different lightness for each status. Colors only."
+    },
+    {
+      "name": "comet-pass",
+      "source": "./themes/comet-pass",
+      "description": "A comet with a long glowing tail sweeping past a ringed ice world, with dust and ion tails, a small moon and slow-moving stars. Dark."
     },
     {
       "name": "constellations",
@@ -283,6 +293,11 @@
       "description": "A Roman-style tile mosaic: a golden sun with rays over scalloped blue waves, two fish and a navy border, made of small tesserae with dark grout, a few tiles glinting. Light."
     },
     {
+      "name": "nebula-pillars",
+      "source": "./themes/nebula-pillars",
+      "description": "Towering pillars of gas and dust in a glowing nebula: newborn stars flicker inside the tips, dust drifts and the clouds slowly shift colour. Dark."
+    },
+    {
       "name": "neon-rain",
       "source": "./themes/neon-rain",
       "description": "A pixel-art city at night in the rain: towers with lit windows, buzzing neon signs, a wet street and a passing car. Dark."
@@ -426,6 +441,16 @@
       "name": "snow-station",
       "source": "./themes/snow-station",
       "description": "A pixel-art train station in a night snowfall: snow drifting past warm lamps, a slow night train on the far track, a glowing clock on the gable and a bench under the canopy. Dark."
+    },
+    {
+      "name": "solar-eclipse",
+      "source": "./themes/solar-eclipse",
+      "description": "A total solar eclipse: the moon slides across the sun, the corona streams out and flickers, a diamond ring flashes and stars come out in a darkening sky above a quiet horizon. Dark."
+    },
+    {
+      "name": "spiral-galaxy",
+      "source": "./themes/spiral-galaxy",
+      "description": "A spiral galaxy seen face-on: dusty arms turn slowly around a bright core among thousands of stars, with a faint companion galaxy and a shooting star now and then. Dark."
     },
     {
       "name": "spooky-hollow",

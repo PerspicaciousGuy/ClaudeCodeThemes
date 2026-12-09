@@ -164,10 +164,10 @@ async function quietly($: EngineInterface, step: () => Promise<void>): Promise<v
 
 // Which look the widgets take: a few families get their own, the rest follow the scene's style and mode.
 const LOOKS: Record<string, readonly string[]> = {
-  neon: ['neon-rain', 'neon-rain-calm', 'retro-grid', 'circuit-board', 'circuit-board-calm', 'arcade-hall', 'low-orbit'],
+  neon: ['neon-rain', 'neon-rain-calm', 'retro-grid', 'circuit-board', 'circuit-board-calm', 'arcade-hall', 'low-orbit', 'nebula-pillars'],
   terminal: ['code-rain', 'code-rain-calm', 'oscilloscope', 'oscilloscope-calm'],
-  amber: ['cassette-futurism', 'torch-dungeon'],
-  blueprint: ['blueprint', 'contour-map', 'contour-map-night', 'constellations'],
+  amber: ['cassette-futurism', 'torch-dungeon', 'black-hole'],
+  blueprint: ['blueprint', 'contour-map', 'contour-map-night', 'constellations', 'spiral-galaxy'],
   deco: ['art-deco', 'stained-glass', 'lantern-festival', 'night-market', 'harvest-moon'],
   spooky: ['halloween-night', 'haunted-manor', 'spooky-hollow'],
   wood: ['hearth', 'reading-room', 'snow-cabin', 'snow-cabin-day', 'pixel-cafe', 'rainy-window', 'isometric-room', 'forest-trail', 'forest-floor', 'pirate-cove', 'pirate-cove-night', 'bakery-window', 'clockwork-orrery'],
@@ -175,9 +175,9 @@ const LOOKS: Record<string, readonly string[]> = {
   riso: ['risograph', 'halftone-harbor', 'halftone-harbor-night', 'papercut-peaks', 'papercut-peaks-night', 'origami-bay'],
   reef: ['abyss-lantern', 'coral-reef', 'coral-reef-calm', 'tide-pool'],
   dune: ['desert-night', 'desert-noon'],
-  ice: ['aurora-field', 'fog-valley', 'fog-valley-night', 'winter-lights', 'snow-station', 'onsen-snow'],
+  ice: ['aurora-field', 'fog-valley', 'fog-valley-night', 'winter-lights', 'snow-station', 'onsen-snow', 'comet-pass'],
   festive: ['new-year-fireworks', 'new-year-fireworks-calm'],
-  porthole: ['beacon-cove', 'moonlit-shore', 'night-train', 'station-window'],
+  porthole: ['beacon-cove', 'moonlit-shore', 'night-train', 'station-window', 'solar-eclipse'],
   leaf: ['greenhouse-rain', 'autumn-forest', 'waterfall-gorge', 'glow-grove'],
   woodcut: ['woodcut-cabin', 'woodcut-cabin-night', 'woodcut-harbor', 'woodcut-rain-city', 'park-poster'],
   chalk: ['chalk-observatory'],

@@ -1,0 +1,20 @@
+{
+  "name": "comet-pass",
+  "version": "0.1.1",
+  "description": "A comet with a long glowing tail sweeping past a ringed ice world, with dust and ion tails, a small moon and slow-moving stars. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "comet",
+    "ice",
+    "rings",
+    "planet",
+    "space",
+    "dark"
+  ]
+}

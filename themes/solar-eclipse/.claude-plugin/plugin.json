@@ -1,0 +1,20 @@
+{
+  "name": "solar-eclipse",
+  "version": "0.1.1",
+  "description": "A total solar eclipse: the moon slides across the sun, the corona streams out and flickers, a diamond ring flashes and stars come out in a darkening sky above a quiet horizon. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "eclipse",
+    "sun",
+    "moon",
+    "corona",
+    "space",
+    "dark"
+  ]
+}

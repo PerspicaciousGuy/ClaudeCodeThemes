@@ -1,0 +1,20 @@
+{
+  "name": "black-hole",
+  "version": "0.1.1",
+  "description": "A black hole with a glowing tilted accretion disc, light bent over its top and bottom, a hot spinning ring, drifting stars and a doomed star stretching toward it. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "black-hole",
+    "accretion",
+    "gravity",
+    "lensing",
+    "space",
+    "dark"
+  ]
+}

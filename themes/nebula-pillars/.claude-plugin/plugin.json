@@ -1,0 +1,20 @@
+{
+  "name": "nebula-pillars",
+  "version": "0.1.1",
+  "description": "Towering pillars of gas and dust in a glowing nebula: newborn stars flicker inside the tips, dust drifts and the clouds slowly shift colour. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "nebula",
+    "pillars",
+    "gas",
+    "stars",
+    "space",
+    "dark"
+  ]
+}
