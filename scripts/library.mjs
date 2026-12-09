@@ -148,7 +148,7 @@ async function gallery() {
     // and would restyle each other. A theme with no scene shows its image of its colors.
     const art = `<img class="scene" src="previews/${id}.${svg ? 'svg' : 'png'}" alt="${id}" loading="lazy">`
 
-    cards += `<figure><div class="art">${art}</div><figcaption><strong>${id}</strong><span>${m.description.replace(/</g, '&lt;')}</span><code>/plugin install ${id} --marketplace PerspicaciousGuy/ClaudeCodeThemes</code></figcaption></figure>`
+    cards += `<figure data-tags="${(m.keywords ?? []).filter(k => !['claude-code', 'theme', 'animated'].includes(k)).join(' ')}"><div class="art">${art}</div><figcaption><strong>${id}</strong><span>${m.description.replace(/</g, '&lt;')}</span><code>/plugin install ${id} --marketplace PerspicaciousGuy/ClaudeCodeThemes</code></figcaption></figure>`
   }
 
   const page =
@@ -161,7 +161,7 @@ figure{margin:0;background:#15151d;border-radius:12px;overflow:hidden}
 .art{aspect-ratio:16/9;overflow:hidden;background:#000}.scene{width:100%;height:100%;display:block}
 figcaption{padding:14px 16px 16px;display:grid;gap:6px}figcaption span{color:#b4b4c8;font-size:14px}
 code{font:12px ui-monospace,monospace;color:#9fb4ff;overflow-wrap:anywhere}a{color:#9fb4ff}
-</style></head><body><header><h1>Claude Code Themes</h1><p>Every backdrop in the library, animated. The app also tints its panels to match; this page shows the scenes only (themes with colors only show their palette). <a href="https://github.com/PerspicaciousGuy/ClaudeCodeThemes">Install and make your own</a>.</p><input id="q" type="search" placeholder="Search ${total} themes: space, rain, pixel, light…" aria-label="Search themes"></header><main>${cards}</main><script>const q=document.getElementById('q'),all=[...document.querySelectorAll('figure')];q.addEventListener('input',()=>{const words=q.value.toLowerCase().split(' ').filter(Boolean);for(const f of all){const t=f.querySelector('figcaption').firstChild.textContent+' '+f.querySelector('span').textContent;f.hidden=!words.every(w=>t.toLowerCase().includes(w))}})</script></body></html>`
+</style></head><body><header><h1>Claude Code Themes</h1><p>Every backdrop in the library, animated. The app also tints its panels to match; this page shows the scenes only (themes with colors only show their palette). <a href="https://github.com/PerspicaciousGuy/ClaudeCodeThemes">Install and make your own</a>.</p><input id="q" type="search" placeholder="Search ${total} themes: space, rain, pixel, light…" aria-label="Search themes"></header><main>${cards}</main><script>const q=document.getElementById('q'),all=[...document.querySelectorAll('figure')];q.addEventListener('input',()=>{const words=q.value.toLowerCase().split(' ').filter(Boolean);for(const f of all){const t=f.querySelector('figcaption').firstChild.textContent+' '+f.querySelector('span').textContent+' '+f.dataset.tags;f.hidden=!words.every(w=>t.toLowerCase().includes(w))}})</script></body></html>`
 
   writeFileSync(join(ROOT, 'docs', 'gallery.html'), page)
   writeFileSync(join(ROOT, 'docs', 'index.html'), page)
