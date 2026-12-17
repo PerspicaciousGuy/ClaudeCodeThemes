@@ -1,0 +1,20 @@
+{
+  "name": "holiday-express",
+  "version": "0.1.1",
+  "description": "A holiday steam train loaded with presents crossing a lit bridge through snowy hills at dusk. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "train",
+    "steam",
+    "snow",
+    "dark"
+  ]
+}

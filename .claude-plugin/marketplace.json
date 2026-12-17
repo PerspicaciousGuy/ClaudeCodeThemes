@@ -83,6 +83,16 @@
       "description": "A night sky in chalk on a slate board: a hilltop observatory whose telescope sweeps the sky, a crescent moon, twinkling stars, a constellation that draws itself and a shooting star. Dark."
     },
     {
+      "name": "christmas-market",
+      "source": "./themes/christmas-market",
+      "description": "A village Christmas market at night: striped stalls, a tall lit tree, strings of lights, a turning wheel, a clock tower, shoppers and falling snow. Dark."
+    },
+    {
+      "name": "christmas-morning",
+      "source": "./themes/christmas-morning",
+      "description": "A bright Christmas morning outdoors: a snowy house with a wreath and lights, a decorated fir with presents, a waving snowman, children with a sled and falling snow. Light."
+    },
+    {
       "name": "circuit-board",
       "source": "./themes/circuit-board",
       "description": "A green circuit board: traces between pads and chips, bright pulses of light running along them and small LEDs blinking on their own beats. Dark."
@@ -188,6 +198,11 @@
       "description": "A blacksmith forge at night: a stone wall, a furnace breathing orange light, an anvil with a glowing bar, hanging tools, sparks bursting off the anvil and embers rising. Dark."
     },
     {
+      "name": "gingerbread-house",
+      "source": "./themes/gingerbread-house",
+      "description": "A candy land with a gingerbread house: icing and gumdrops, candy canes, swaying lollipop trees, hopping gingerbread people and sugar snow. Light."
+    },
+    {
       "name": "glow-grove",
       "source": "./themes/glow-grove",
       "description": "A forest at night: giant mushrooms glowing teal, violet and pink at the edges, small ones lighting the floor, spores and fireflies drifting up through slow fog. Dark."
@@ -241,6 +256,11 @@
       "name": "high-contrast-light",
       "source": "./themes/high-contrast-light",
       "description": "Black on white with deep, saturated colors: text well past the AA bar on every surface, and strong borders. Light, colors only."
+    },
+    {
+      "name": "holiday-express",
+      "source": "./themes/holiday-express",
+      "description": "A holiday steam train loaded with presents crossing a lit bridge through snowy hills at dusk. Dark."
     },
     {
       "name": "ink-wash",
@@ -383,6 +403,11 @@
       "description": "A pixel-art cafe on a rainy night: rain running down a big window over blurred city lights, warm pendant lamps, a steaming cup on the counter and a cat asleep on the sill. Dark."
     },
     {
+      "name": "polar-village",
+      "source": "./themes/polar-village",
+      "description": "A polar village under the aurora: glowing igloos, waddling penguins in bobble hats, a lit tree, drifting ice floes and snow. Dark."
+    },
+    {
       "name": "rainy-window",
       "source": "./themes/rainy-window",
       "description": "A night city seen through a rain-streaked window: soft bokeh lights, drops sliding down the glass, a warm lamp and a steaming mug. Dark."
@@ -428,6 +453,16 @@
       "description": "A spring dusk of pastel sky, misty hills and a blossoming tree, with petals drifting down. Light and dark."
     },
     {
+      "name": "skating-pond",
+      "source": "./themes/skating-pond",
+      "description": "A frozen pond at dusk: skaters gliding under strings of lights, lamp posts, a warm cabin, snowy woods and mountains. Dark."
+    },
+    {
+      "name": "sleigh-night",
+      "source": "./themes/sleigh-night",
+      "description": "Christmas Eve over the rooftops: a sleigh and four reindeer fly across a huge moon above snowy houses with lit windows and smoking chimneys. Dark."
+    },
+    {
       "name": "snow-cabin",
       "source": "./themes/snow-cabin",
       "description": "A winter night: a log cabin with a lit window, smoke curling from the chimney, snowy pines and snow falling in three layers. Dark."
@@ -436,6 +471,11 @@
       "name": "snow-cabin-day",
       "source": "./themes/snow-cabin-day",
       "description": "A winter noon: a pale blue sky and low sun, white hills, a log cabin with smoke from its chimney and snow falling in three layers. Light."
+    },
+    {
+      "name": "snow-globe",
+      "source": "./themes/snow-globe",
+      "description": "A giant snow globe on a table, a tiny village swirling with snow inside, with presents, a candle, cocoa and soft bokeh lights. Dark."
     },
     {
       "name": "snow-station",
@@ -501,6 +541,16 @@
       "name": "torch-dungeon",
       "source": "./themes/torch-dungeon",
       "description": "A pixel-art dungeon wall: two flickering torches, a dark doorway with watching eyes, bats, a hopping slime and a treasure chest. Dark."
+    },
+    {
+      "name": "toy-workshop",
+      "source": "./themes/toy-workshop",
+      "description": "The toy workshop: elves hammering, parcels riding a conveyor belt, turning gears, shelves of toys and snow past a round window. Dark."
+    },
+    {
+      "name": "tree-hearth",
+      "source": "./themes/tree-hearth",
+      "description": "A cosy Christmas Eve indoors: a crackling fire with stockings, a tall lit tree with presents, a sleeping cat, cocoa and snow beyond the window. Dark."
     },
     {
       "name": "tulip-windmill",

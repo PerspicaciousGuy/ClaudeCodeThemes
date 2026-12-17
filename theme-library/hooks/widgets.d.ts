@@ -30,7 +30,7 @@ export type WidgetState = {
 }
 
 /** The looks the widgets come in: paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge. */
-export type WidgetSkin = 'paper' | 'neon' | 'pixel' | 'blueprint' | 'deco' | 'frost' | 'wood' | 'ink' | 'riso' | 'terminal' | 'amber' | 'pastel' | 'spooky' | 'reef' | 'dune' | 'ice' | 'festive' | 'porthole' | 'leaf' | 'woodcut' | 'chalk' | 'facet' | 'stitch' | 'mosaic' | 'forge'
+export type WidgetSkin = 'paper' | 'neon' | 'pixel' | 'blueprint' | 'deco' | 'frost' | 'wood' | 'ink' | 'riso' | 'terminal' | 'amber' | 'pastel' | 'spooky' | 'reef' | 'dune' | 'ice' | 'festive' | 'porthole' | 'leaf' | 'woodcut' | 'chalk' | 'facet' | 'stitch' | 'mosaic' | 'forge' | 'bauble' | 'cookie' | 'present' | 'snowglobe'
 
 export const SKIN_NAMES: readonly WidgetSkin[]
 

@@ -1,0 +1,21 @@
+{
+  "name": "sleigh-night",
+  "version": "0.1.1",
+  "description": "Christmas Eve over the rooftops: a sleigh and four reindeer fly across a huge moon above snowy houses with lit windows and smoking chimneys. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "santa",
+    "sleigh",
+    "reindeer",
+    "moon",
+    "dark"
+  ]
+}

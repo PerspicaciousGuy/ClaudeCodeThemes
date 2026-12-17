@@ -1,0 +1,21 @@
+{
+  "name": "polar-village",
+  "version": "0.1.1",
+  "description": "A polar village under the aurora: glowing igloos, waddling penguins in bobble hats, a lit tree, drifting ice floes and snow. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "penguin",
+    "igloo",
+    "aurora",
+    "winter",
+    "dark"
+  ]
+}

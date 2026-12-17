@@ -1,0 +1,20 @@
+{
+  "name": "snow-globe",
+  "version": "0.1.1",
+  "description": "A giant snow globe on a table, a tiny village swirling with snow inside, with presents, a candle, cocoa and soft bokeh lights. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "snow-globe",
+    "village",
+    "cozy",
+    "dark"
+  ]
+}

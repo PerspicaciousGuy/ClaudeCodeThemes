@@ -1,0 +1,20 @@
+{
+  "name": "gingerbread-house",
+  "version": "0.1.1",
+  "description": "A candy land with a gingerbread house: icing and gumdrops, candy canes, swaying lollipop trees, hopping gingerbread people and sugar snow. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "gingerbread",
+    "candy",
+    "sweets",
+    "light"
+  ]
+}

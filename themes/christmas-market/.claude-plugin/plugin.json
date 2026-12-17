@@ -1,0 +1,21 @@
+{
+  "name": "christmas-market",
+  "version": "0.1.1",
+  "description": "A village Christmas market at night: striped stalls, a tall lit tree, strings of lights, a turning wheel, a clock tower, shoppers and falling snow. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "market",
+    "village",
+    "snow",
+    "winter",
+    "dark"
+  ]
+}

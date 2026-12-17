@@ -1,0 +1,20 @@
+{
+  "name": "christmas-morning",
+  "version": "0.1.1",
+  "description": "A bright Christmas morning outdoors: a snowy house with a wreath and lights, a decorated fir with presents, a waving snowman, children with a sled and falling snow. Light.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "snow",
+    "snowman",
+    "winter",
+    "light"
+  ]
+}

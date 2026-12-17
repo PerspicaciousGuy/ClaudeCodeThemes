@@ -40,6 +40,7 @@ const HATS = {
   witch: '<path d="M-26 -15 L-3 -54 Q0 -56 3 -52 L24 -15 Z" fill="#3a2260"/><rect x="-32" y="-19" width="60" height="6" rx="3" fill="#2a1848"/><rect x="-13" y="-25" width="20" height="5" fill="#ff8a1f"/>',
   shades: '<rect x="-16" y="-10" width="14" height="9" rx="2" fill="#0b0b12"/><rect x="2" y="-10" width="14" height="9" rx="2" fill="#0b0b12"/><rect x="-3" y="-8" width="6" height="2" fill="#0b0b12"/><path d="M-14 -8 l4 0 M4 -8 l4 0" stroke="#7fe8ff" stroke-width="1.6"/>',
   straw: '<path d="M-36 -14 L0 -42 L36 -14 Z" fill="#d9bf7a"/><path d="M-36 -14 Q0 -8 36 -14" fill="none" stroke="#a88a4a" stroke-width="2"/>',
+  santa: '<path d="M-23 -16 Q-20 -40 6 -38 Q28 -36 32 -16 Q18 -28 16 -16 Z" fill="#d93a3a"/><rect x="-26" y="-21" width="50" height="8" rx="4" fill="#fff"/><circle cx="33" cy="-15" r="6" fill="#fff"/>',
   beanie: '<path d="M-23 -16 Q-23 -35 0 -35 Q23 -35 23 -16 Z" fill="#c8402f"/><rect x="-25" y="-21" width="50" height="7" rx="3" fill="#f3e3c3"/><circle cx="0" cy="-38" r="5" fill="#f3e3c3"/>',
   hardhat: '<path d="M-24 -16 Q-24 -35 0 -35 Q24 -35 24 -16 Z" fill="#f2c230"/><rect x="-29" y="-20" width="58" height="6" rx="3" fill="#d9a81c"/><rect x="-3" y="-34" width="6" height="14" fill="#d9a81c"/>',
   tophat: '<rect x="-14" y="-46" width="28" height="31" fill="#17131e"/><rect x="-27" y="-18" width="54" height="6" rx="3" fill="#17131e"/><rect x="-14" y="-26" width="28" height="5" fill="#d9b45a"/>',

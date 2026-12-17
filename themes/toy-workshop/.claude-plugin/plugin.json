@@ -1,0 +1,20 @@
+{
+  "name": "toy-workshop",
+  "version": "0.1.1",
+  "description": "The toy workshop: elves hammering, parcels riding a conveyor belt, turning gears, shelves of toys and snow past a round window. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "workshop",
+    "elves",
+    "toys",
+    "dark"
+  ]
+}

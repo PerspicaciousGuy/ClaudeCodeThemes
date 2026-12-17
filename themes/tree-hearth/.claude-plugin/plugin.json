@@ -1,0 +1,21 @@
+{
+  "name": "tree-hearth",
+  "version": "0.1.1",
+  "description": "A cosy Christmas Eve indoors: a crackling fire with stockings, a tall lit tree with presents, a sleeping cat, cocoa and snow beyond the window. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "fireplace",
+    "tree",
+    "cat",
+    "cozy",
+    "dark"
+  ]
+}

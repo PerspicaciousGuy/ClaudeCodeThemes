@@ -16,6 +16,7 @@ const HAND = "'Segoe Print', 'Bradley Hand', 'Comic Sans MS', cursive"
  * pastel (soft candy tiles), reef (teal glass pebbles), dune (baked adobe), ice (cut crystals),
  * festive (starbursts), porthole (bolted brass), leaf (green leaves), woodcut (printing blocks),
  * chalk (slate), facet (cut gems), stitch (cross-stitch), mosaic (tiles), forge (riveted iron)
+ * bauble (tree ornaments), cookie (iced gingerbread), present (wrapped gifts), snowglobe (glass globes)
  * and spooky (pumpkin orange on purple).
  */
 const SKINS = {
@@ -61,6 +62,14 @@ const SKINS = {
   mosaic: { frame: 'tessera', fill: '#f4e7c6', fillOpacity: 0.97, stroke: '#2a2018', strokeWidth: 2.4, light: true, ink: '#172a4a', accent: '#7cbcd4', hot: '#c4562a', shadow: 0.25, font: SERIF, weight: 800, inset: 11 },
   // Riveted iron, still warm from the fire.
   forge: { frame: 'iron', fill: '#2a2220', fillOpacity: 0.94, stroke: '#7a665a', strokeWidth: 3.6, glow: '#ff6a1f', ink: '#ffdcb4', accent: '#ff8a2a', hot: '#ffd24a', shadow: 0.35, font: SERIF, weight: 700 },
+  // A glossy tree ornament hung by its gold cap.
+  bauble: { frame: 'bauble', fill: '#8e1830', fillOpacity: 0.95, stroke: '#ffd87a', strokeWidth: 2.6, glow: '#ffb347', ink: '#fff4dc', accent: '#e8b84a', hot: '#7fd6a0', shadow: 0.3, font: SERIF, weight: 700 },
+  // An iced gingerbread biscuit with gumdrops.
+  cookie: { frame: 'cookie', fill: '#9a5a2a', fillOpacity: 0.97, stroke: '#6e3a18', strokeWidth: 2.4, ink: '#fff8ee', accent: '#e8a050', hot: '#ff8ab0', shadow: 0.28, font: SANS, weight: 800 },
+  // A wrapped present with a bow on top.
+  present: { frame: 'present', fill: '#1f5a3c', fillOpacity: 0.96, stroke: '#ffd257', strokeWidth: 3, ink: '#fff6e0', accent: '#e8a838', hot: '#ff6a6a', shadow: 0.3, font: SANS, weight: 800 },
+  // A glass snow globe on a wooden base.
+  snowglobe: { frame: 'globe', fill: '#12305a', fillOpacity: 0.82, stroke: '#cfe8ff', strokeOpacity: 0.85, strokeWidth: 2.4, glow: '#8fd0ff', ink: '#f2f9ff', accent: '#6fc0f0', hot: '#ffb27a', shadow: 0, font: SERIF, weight: 700 },
   // Dusk purple with pumpkin orange.
   spooky: { frame: 'tomb', fill: '#1a0f24', fillOpacity: 0.9, stroke: '#ff8a1f', strokeWidth: 3, glow: '#ff8a1f', ink: '#ffd9a0', accent: '#ff8a1f', hot: '#b27cff', shadow: 0.3, font: SERIF, weight: 700 },
 }
@@ -179,6 +188,10 @@ function pathOf(frame, cx, cy, g) {
 
       return `M${x0 + c} ${y0} H${x1 - c} A${c} ${c} 0 0 0 ${x1} ${y0 + c} V${y1 - c} A${c} ${c} 0 0 0 ${x1 - c} ${y1} H${x0 + c} A${c} ${c} 0 0 0 ${x0} ${y1 - c} V${y0 + c} A${c} ${c} 0 0 0 ${x0 + c} ${y0} Z`
     }
+    case 'cookie':
+      return round(26 - g)
+    case 'present':
+      return round(6)
     case 'scallop': {
       const n = 14
       const r0 = 47 - g
@@ -306,6 +319,20 @@ function decor(skin, cx, cy) {
       }
 
       return out
+    }
+    case 'bauble':
+      return `<path d="M${cx} ${y0 - 10} q-7 -1 -6 -7 q2 -7 9 -3" fill="none" stroke="#ffd87a" stroke-width="2"/><rect x="${cx - 13}" y="${y0 - 9}" width="26" height="14" rx="3" fill="#d8a83a"/><path d="M${cx - 8} ${y0 - 9} v14 M${cx} ${y0 - 9} v14 M${cx + 8} ${y0 - 9} v14" stroke="#8a6418" stroke-width="1.4"/><path d="M${cx - 40} ${cy - 16} Q${cx - 34} ${cy - 38} ${cx - 12} ${cy - 44}" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/><path d="M${cx - 44} ${cy + 28} q11 8 22 0 t22 0 t22 0 t22 0" fill="none" stroke="#ffd87a" stroke-opacity=".75" stroke-width="2"/>`
+    case 'cookie': {
+      const gum = (x, c) => `<circle cx="${x}" cy="${y1 - 9}" r="4.2" fill="${c}"/>`
+
+      return `<rect x="${x0 + 7}" y="${y0 + 7}" width="${2 * R - 14}" height="${2 * R - 14}" rx="20" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="1 7"/>${gum(cx - 12, '#d93a4a')}${gum(cx, '#3f9a5a')}${gum(cx + 12, '#4a8ad8')}`
+    }
+    case 'present':
+      return `<path d="M${x0} ${y0 + 26} L${x0 + 26} ${y0} M${x1 - 26} ${y1} L${x1} ${y1 - 26}" stroke="#c83a3a" stroke-width="9"/><path d="M${cx} ${y0} c-30 -24 -34 6 0 0 c34 6 30 -24 0 0 M${cx} ${y0} l-12 12 M${cx} ${y0} l12 12" fill="none" stroke="#e04a4a" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${y0}" r="5" fill="#ff7a6a"/>`
+    case 'globe': {
+      const flakes = [[-34, -22], [-20, -40], [6, -46], [30, -30], [42, -8], [-44, 4], [-30, 30], [34, 28], [14, 42], [-8, 46]].map(([dx, dy], i) => `<circle cx="${cx + dx}" cy="${cy + dy}" r="${i % 3 === 0 ? 2.4 : 1.5}" fill="#fff" fill-opacity=".8"/>`).join('')
+
+      return `<path d="M${cx - 34} ${y1 - 8} H${cx + 34} L${cx + 42} ${y1 + 11} H${cx - 42} Z" fill="#7a4a28" stroke="#4a2a14" stroke-width="1.6" stroke-linejoin="round"/><path d="M${cx - 37} ${y1 + 1} H${cx + 37}" stroke="#e0b060" stroke-width="2"/><path d="M${cx - 40} ${cy - 14} Q${cx - 32} ${cy - 40} ${cx - 8} ${cy - 46}" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>${flakes}`
     }
     case 'iron': {
       const rivets = [[x0 + 17, y0 + 8], [x1 - 17, y0 + 8], [x0 + 17, y1 - 8], [x1 - 17, y1 - 8]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#8a766a"/><circle cx="${x - 0.9}" cy="${y - 0.9}" r="1.1" fill="#fff" fill-opacity=".45"/>`).join('')

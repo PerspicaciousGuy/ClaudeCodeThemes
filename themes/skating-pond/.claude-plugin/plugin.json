@@ -1,0 +1,20 @@
+{
+  "name": "skating-pond",
+  "version": "0.1.1",
+  "description": "A frozen pond at dusk: skaters gliding under strings of lights, lamp posts, a warm cabin, snowy woods and mountains. Dark.",
+  "author": {
+    "name": "Perspicacious Guy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "animated",
+    "christmas",
+    "holiday",
+    "skating",
+    "snow",
+    "winter",
+    "dark"
+  ]
+}

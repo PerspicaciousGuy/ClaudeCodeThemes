@@ -176,6 +176,10 @@ const LOOKS: Record<string, readonly string[]> = {
   reef: ['abyss-lantern', 'coral-reef', 'coral-reef-calm', 'tide-pool'],
   dune: ['desert-night', 'desert-noon'],
   ice: ['aurora-field', 'fog-valley', 'fog-valley-night', 'winter-lights', 'snow-station', 'onsen-snow', 'comet-pass'],
+  bauble: ['christmas-market', 'tree-hearth', 'holiday-express', 'snow-globe'],
+  cookie: ['gingerbread-house'],
+  present: ['christmas-morning', 'toy-workshop'],
+  snowglobe: ['sleigh-night', 'skating-pond', 'polar-village'],
   festive: ['new-year-fireworks', 'new-year-fireworks-calm'],
   porthole: ['beacon-cove', 'moonlit-shore', 'night-train', 'station-window', 'solar-eclipse'],
   leaf: ['greenhouse-rain', 'autumn-forest', 'waterfall-gorge', 'glow-grove'],
@@ -191,7 +195,8 @@ const LOOKS: Record<string, readonly string[]> = {
 // A hat for the critter on some themes; the rest follow the widget look.
 const HATS: Record<string, readonly string[]> = {
   pirate: ['pirate-cove', 'pirate-cove-night', 'beacon-cove', 'moonlit-shore', 'woodcut-harbor'],
-  beanie: ['snow-cabin', 'snow-cabin-day', 'snow-station', 'winter-lights', 'fog-valley', 'fog-valley-night', 'woodcut-cabin', 'woodcut-cabin-night', 'onsen-snow'],
+  beanie: ['snow-cabin', 'snow-cabin-day', 'snow-station', 'winter-lights', 'fog-valley', 'fog-valley-night', 'woodcut-cabin', 'woodcut-cabin-night', 'onsen-snow', 'skating-pond', 'polar-village'],
+  santa: ['christmas-morning', 'christmas-market', 'sleigh-night', 'gingerbread-house', 'tree-hearth', 'toy-workshop', 'holiday-express', 'snow-globe'],
   straw: ['ink-wash', 'ukiyo-e-wave', 'bamboo-grove', 'koi-pond', 'lantern-festival', 'village-morning', 'village-night', 'rice-terraces'],
   tophat: ['art-deco', 'stained-glass', 'night-market'],
 }

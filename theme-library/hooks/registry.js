@@ -12,92 +12,102 @@ import * as s9 from './scenes/black-hole.js'
 import * as s10 from './scenes/blueprint.js'
 import * as s11 from './scenes/cassette-futurism.js'
 import * as s12 from './scenes/chalk-observatory.js'
-import * as s13 from './scenes/circuit-board.js'
-import * as s14 from './scenes/circuit-board-calm.js'
-import * as s15 from './scenes/clockwork-orrery.js'
-import * as s16 from './scenes/cloud-sea.js'
-import * as s17 from './scenes/code-rain.js'
-import * as s18 from './scenes/code-rain-calm.js'
-import * as s21 from './scenes/comet-pass.js'
-import * as s22 from './scenes/constellations.js'
-import * as s23 from './scenes/contour-map.js'
-import * as s24 from './scenes/contour-map-night.js'
-import * as s25 from './scenes/coral-reef.js'
-import * as s26 from './scenes/coral-reef-calm.js'
-import * as s27 from './scenes/desert-night.js'
-import * as s28 from './scenes/desert-noon.js'
-import * as s29 from './scenes/fog-valley.js'
-import * as s30 from './scenes/fog-valley-night.js'
-import * as s32 from './scenes/forest-trail.js'
-import * as s33 from './scenes/forge-glow.js'
-import * as s34 from './scenes/glow-grove.js'
-import * as s36 from './scenes/greenhouse-rain.js'
-import * as s37 from './scenes/halftone-harbor.js'
-import * as s38 from './scenes/halftone-harbor-night.js'
-import * as s39 from './scenes/halloween-night.js'
-import * as s40 from './scenes/harvest-moon.js'
-import * as s41 from './scenes/haunted-manor.js'
-import * as s42 from './scenes/hearth.js'
-import * as s45 from './scenes/ink-wash.js'
-import * as s46 from './scenes/isometric-room.js'
-import * as s47 from './scenes/koi-pond.js'
-import * as s48 from './scenes/lantern-festival.js'
-import * as s49 from './scenes/low-orbit.js'
-import * as s50 from './scenes/lowpoly-lake.js'
-import * as s51 from './scenes/meadow-hours.js'
-import * as s53 from './scenes/moonlit-shore.js'
-import * as s54 from './scenes/mosaic-shore.js'
-import * as s55 from './scenes/nebula-pillars.js'
-import * as s56 from './scenes/neon-rain.js'
-import * as s57 from './scenes/neon-rain-calm.js'
-import * as s58 from './scenes/new-year-fireworks.js'
-import * as s59 from './scenes/new-year-fireworks-calm.js'
-import * as s60 from './scenes/night-market.js'
-import * as s61 from './scenes/night-train.js'
-import * as s62 from './scenes/onsen-snow.js'
-import * as s63 from './scenes/origami-bay.js'
-import * as s64 from './scenes/oscilloscope.js'
-import * as s65 from './scenes/oscilloscope-calm.js'
-import * as s67 from './scenes/papercut-peaks.js'
-import * as s68 from './scenes/papercut-peaks-night.js'
-import * as s69 from './scenes/park-poster.js'
-import * as s70 from './scenes/pirate-cove.js'
-import * as s71 from './scenes/pirate-cove-night.js'
-import * as s72 from './scenes/pixel-cafe.js'
-import * as s73 from './scenes/rainy-window.js'
-import * as s74 from './scenes/reading-room.js'
-import * as s75 from './scenes/retro-grid.js'
-import * as s76 from './scenes/rice-terraces.js'
-import * as s77 from './scenes/risograph.js'
-import * as s78 from './scenes/rooftop-garden.js'
-import * as s79 from './scenes/rooftop-garden-night.js'
-import * as s80 from './scenes/sakura-drift.js'
-import * as s81 from './scenes/snow-cabin.js'
-import * as s82 from './scenes/snow-cabin-day.js'
-import * as s83 from './scenes/snow-station.js'
-import * as s84 from './scenes/solar-eclipse.js'
-import * as s85 from './scenes/spiral-galaxy.js'
-import * as s86 from './scenes/spooky-hollow.js'
-import * as s87 from './scenes/spring-rain.js'
-import * as s88 from './scenes/stained-glass.js'
-import * as s89 from './scenes/station-window.js'
-import * as s90 from './scenes/stitch-cottage.js'
-import * as s91 from './scenes/summer-fireflies.js'
-import * as s92 from './scenes/sunny-shore.js'
-import * as s93 from './scenes/tide-pool.js'
-import * as s94 from './scenes/torch-dungeon.js'
-import * as s95 from './scenes/tulip-windmill.js'
-import * as s96 from './scenes/ukiyo-e-wave.js'
-import * as s97 from './scenes/village-morning.js'
-import * as s98 from './scenes/village-night.js'
-import * as s99 from './scenes/watercolor-hills.js'
-import * as s100 from './scenes/waterfall-gorge.js'
-import * as s101 from './scenes/windfarm-dusk.js'
-import * as s102 from './scenes/winter-lights.js'
-import * as s103 from './scenes/woodcut-cabin.js'
-import * as s104 from './scenes/woodcut-cabin-night.js'
-import * as s105 from './scenes/woodcut-harbor.js'
-import * as s106 from './scenes/woodcut-rain-city.js'
+import * as s13 from './scenes/christmas-market.js'
+import * as s14 from './scenes/christmas-morning.js'
+import * as s15 from './scenes/circuit-board.js'
+import * as s16 from './scenes/circuit-board-calm.js'
+import * as s17 from './scenes/clockwork-orrery.js'
+import * as s18 from './scenes/cloud-sea.js'
+import * as s19 from './scenes/code-rain.js'
+import * as s20 from './scenes/code-rain-calm.js'
+import * as s23 from './scenes/comet-pass.js'
+import * as s24 from './scenes/constellations.js'
+import * as s25 from './scenes/contour-map.js'
+import * as s26 from './scenes/contour-map-night.js'
+import * as s27 from './scenes/coral-reef.js'
+import * as s28 from './scenes/coral-reef-calm.js'
+import * as s29 from './scenes/desert-night.js'
+import * as s30 from './scenes/desert-noon.js'
+import * as s31 from './scenes/fog-valley.js'
+import * as s32 from './scenes/fog-valley-night.js'
+import * as s34 from './scenes/forest-trail.js'
+import * as s35 from './scenes/forge-glow.js'
+import * as s36 from './scenes/gingerbread-house.js'
+import * as s37 from './scenes/glow-grove.js'
+import * as s39 from './scenes/greenhouse-rain.js'
+import * as s40 from './scenes/halftone-harbor.js'
+import * as s41 from './scenes/halftone-harbor-night.js'
+import * as s42 from './scenes/halloween-night.js'
+import * as s43 from './scenes/harvest-moon.js'
+import * as s44 from './scenes/haunted-manor.js'
+import * as s45 from './scenes/hearth.js'
+import * as s48 from './scenes/holiday-express.js'
+import * as s49 from './scenes/ink-wash.js'
+import * as s50 from './scenes/isometric-room.js'
+import * as s51 from './scenes/koi-pond.js'
+import * as s52 from './scenes/lantern-festival.js'
+import * as s53 from './scenes/low-orbit.js'
+import * as s54 from './scenes/lowpoly-lake.js'
+import * as s55 from './scenes/meadow-hours.js'
+import * as s57 from './scenes/moonlit-shore.js'
+import * as s58 from './scenes/mosaic-shore.js'
+import * as s59 from './scenes/nebula-pillars.js'
+import * as s60 from './scenes/neon-rain.js'
+import * as s61 from './scenes/neon-rain-calm.js'
+import * as s62 from './scenes/new-year-fireworks.js'
+import * as s63 from './scenes/new-year-fireworks-calm.js'
+import * as s64 from './scenes/night-market.js'
+import * as s65 from './scenes/night-train.js'
+import * as s66 from './scenes/onsen-snow.js'
+import * as s67 from './scenes/origami-bay.js'
+import * as s68 from './scenes/oscilloscope.js'
+import * as s69 from './scenes/oscilloscope-calm.js'
+import * as s71 from './scenes/papercut-peaks.js'
+import * as s72 from './scenes/papercut-peaks-night.js'
+import * as s73 from './scenes/park-poster.js'
+import * as s74 from './scenes/pirate-cove.js'
+import * as s75 from './scenes/pirate-cove-night.js'
+import * as s76 from './scenes/pixel-cafe.js'
+import * as s77 from './scenes/polar-village.js'
+import * as s78 from './scenes/rainy-window.js'
+import * as s79 from './scenes/reading-room.js'
+import * as s80 from './scenes/retro-grid.js'
+import * as s81 from './scenes/rice-terraces.js'
+import * as s82 from './scenes/risograph.js'
+import * as s83 from './scenes/rooftop-garden.js'
+import * as s84 from './scenes/rooftop-garden-night.js'
+import * as s85 from './scenes/sakura-drift.js'
+import * as s86 from './scenes/skating-pond.js'
+import * as s87 from './scenes/sleigh-night.js'
+import * as s88 from './scenes/snow-cabin.js'
+import * as s89 from './scenes/snow-cabin-day.js'
+import * as s90 from './scenes/snow-globe.js'
+import * as s91 from './scenes/snow-station.js'
+import * as s92 from './scenes/solar-eclipse.js'
+import * as s93 from './scenes/spiral-galaxy.js'
+import * as s94 from './scenes/spooky-hollow.js'
+import * as s95 from './scenes/spring-rain.js'
+import * as s96 from './scenes/stained-glass.js'
+import * as s97 from './scenes/station-window.js'
+import * as s98 from './scenes/stitch-cottage.js'
+import * as s99 from './scenes/summer-fireflies.js'
+import * as s100 from './scenes/sunny-shore.js'
+import * as s101 from './scenes/tide-pool.js'
+import * as s102 from './scenes/torch-dungeon.js'
+import * as s103 from './scenes/toy-workshop.js'
+import * as s104 from './scenes/tree-hearth.js'
+import * as s105 from './scenes/tulip-windmill.js'
+import * as s106 from './scenes/ukiyo-e-wave.js'
+import * as s107 from './scenes/village-morning.js'
+import * as s108 from './scenes/village-night.js'
+import * as s109 from './scenes/watercolor-hills.js'
+import * as s110 from './scenes/waterfall-gorge.js'
+import * as s111 from './scenes/windfarm-dusk.js'
+import * as s112 from './scenes/winter-lights.js'
+import * as s113 from './scenes/woodcut-cabin.js'
+import * as s114 from './scenes/woodcut-cabin-night.js'
+import * as s115 from './scenes/woodcut-harbor.js'
+import * as s116 from './scenes/woodcut-rain-city.js'
 
 const data = [
   {
@@ -679,6 +689,103 @@ const data = [
             "text-secondary": "#cfcdbd",
             "text-muted": "#a8a696"
           }
+        }
+      }
+    }
+  },
+  {
+    "id": "christmas-market",
+    "title": "Christmas Market",
+    "blurb": "A village Christmas market at night: striped stalls, a tall lit tree, strings of lights, a turning wheel, a clock tower, shoppers and falling snow. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "market",
+      "village",
+      "snow",
+      "winter",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#141734"
+    },
+    "colors": {
+      "label": "Christmas Market",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#0c0e22",
+            "surface-1": "#141734",
+            "surface-2": "#1d2142",
+            "surface-3": "#242950",
+            "text-primary": "#f5eee2",
+            "text-secondary": "#d9d0c2",
+            "text-muted": "#aca596"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "christmas-morning",
+    "title": "Christmas Morning",
+    "blurb": "A bright Christmas morning outdoors: a snowy house with a wreath and lights, a decorated fir with presents, a waving snowman, children with a sled and falling snow. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "snow",
+      "snowman",
+      "winter",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.6,
+      "tint": "#ecf3fc"
+    },
+    "colors": {
+      "label": "Christmas Morning",
+      "only": "light",
+      "roles": {
+        "accent": "#b3243a",
+        "danger": "#a32f2c",
+        "success": "#276a3c",
+        "warning": "#7d590a",
+        "pro": "#5e4c96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#dce8f6",
+            "surface-1": "#ecf3fc",
+            "surface-2": "#f8fbff",
+            "text-primary": "#1c2638",
+            "text-secondary": "#333f54",
+            "text-muted": "#4c586e"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
         }
       }
     }
@@ -1632,6 +1739,58 @@ const data = [
     }
   },
   {
+    "id": "gingerbread-house",
+    "title": "Gingerbread House",
+    "blurb": "A candy land with a gingerbread house: icing and gumdrops, candy canes, swaying lollipop trees, hopping gingerbread people and sugar snow. Light.",
+    "mode": "light",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "gingerbread",
+      "candy",
+      "sweets",
+      "light"
+    ],
+    "glass": {
+      "blur": 8,
+      "opacity": 0.62,
+      "tint": "#fbeef0"
+    },
+    "colors": {
+      "label": "Gingerbread House",
+      "only": "light",
+      "roles": {
+        "accent": "#b3243a",
+        "danger": "#a32f2c",
+        "success": "#276a3c",
+        "warning": "#7d590a",
+        "pro": "#5e4c96"
+      },
+      "light": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#f6e2e6",
+            "surface-1": "#fbeef0",
+            "surface-2": "#fff8f8",
+            "text-primary": "#3a1f24",
+            "text-secondary": "#523338",
+            "text-muted": "#6c4a50"
+          }
+        },
+        "git": {
+          "added": "#1c6430",
+          "removed": "#a22e28",
+          "modified": "#664a06",
+          "merged": "#5e4290",
+          "closed": "#4a505a",
+          "conflicting": "#7e3c08",
+          "draft": "#4a505a"
+        }
+      }
+    }
+  },
+  {
     "id": "glow-grove",
     "title": "Glow Grove",
     "blurb": "A forest at night: giant mushrooms glowing teal, violet and pink at the edges, small ones lighting the floor, spores and fireflies drifting up through slow fog. Dark.",
@@ -2140,6 +2299,50 @@ const data = [
       }
     },
     "twin": "high-contrast-dark"
+  },
+  {
+    "id": "holiday-express",
+    "title": "Holiday Express",
+    "blurb": "A holiday steam train loaded with presents crossing a lit bridge through snowy hills at dusk. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "train",
+      "steam",
+      "snow",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#1b2046"
+    },
+    "colors": {
+      "label": "Holiday Express",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#121636",
+            "surface-1": "#1b2046",
+            "surface-2": "#252b58",
+            "surface-3": "#2d3466",
+            "text-primary": "#f3f0fa",
+            "text-secondary": "#d6d3e6",
+            "text-muted": "#aaa7c0"
+          }
+        }
+      }
+    }
   },
   {
     "id": "ink-wash",
@@ -3397,6 +3600,51 @@ const data = [
     }
   },
   {
+    "id": "polar-village",
+    "title": "Polar Village",
+    "blurb": "A polar village under the aurora: glowing igloos, waddling penguins in bobble hats, a lit tree, drifting ice floes and snow. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "penguin",
+      "igloo",
+      "aurora",
+      "winter",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#0f1632"
+    },
+    "colors": {
+      "label": "Polar Village",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#080d22",
+            "surface-1": "#0f1632",
+            "surface-2": "#172043",
+            "surface-3": "#1d2752",
+            "text-primary": "#eef1fb",
+            "text-secondary": "#ced4e8",
+            "text-muted": "#a0a8c2"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "rainy-window",
     "title": "Rainy Window",
     "blurb": "A night city seen through a rain-streaked window: soft bokeh lights, drops sliding down the glass, a warm lamp and a steaming mug. Dark.",
@@ -3750,6 +3998,95 @@ const data = [
     }
   },
   {
+    "id": "skating-pond",
+    "title": "Skating Pond",
+    "blurb": "A frozen pond at dusk: skaters gliding under strings of lights, lamp posts, a warm cabin, snowy woods and mountains. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "skating",
+      "snow",
+      "winter",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#1e2344"
+    },
+    "colors": {
+      "label": "Skating Pond",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#141834",
+            "surface-1": "#1e2344",
+            "surface-2": "#282e56",
+            "surface-3": "#303764",
+            "text-primary": "#f4f1fa",
+            "text-secondary": "#d8d5e6",
+            "text-muted": "#aca9c0"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "sleigh-night",
+    "title": "Sleigh Night",
+    "blurb": "Christmas Eve over the rooftops: a sleigh and four reindeer fly across a huge moon above snowy houses with lit windows and smoking chimneys. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "santa",
+      "sleigh",
+      "reindeer",
+      "moon",
+      "dark"
+    ],
+    "glass": {
+      "blur": 10,
+      "opacity": 0.55,
+      "tint": "#0f1632"
+    },
+    "colors": {
+      "label": "Sleigh Night",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#080d22",
+            "surface-1": "#0f1632",
+            "surface-2": "#172043",
+            "surface-3": "#1d2752",
+            "text-primary": "#eef1fb",
+            "text-secondary": "#ced4e8",
+            "text-muted": "#a0a8c2"
+          }
+        }
+      }
+    }
+  },
+  {
     "id": "snow-cabin",
     "title": "Snow Cabin",
     "blurb": "A winter night: a log cabin with a lit window, smoke curling from the chimney, snowy pines and snow falling in three layers. Dark.",
@@ -3831,6 +4168,50 @@ const data = [
       }
     },
     "twin": "snow-cabin"
+  },
+  {
+    "id": "snow-globe",
+    "title": "Snow Globe",
+    "blurb": "A giant snow globe on a table, a tiny village swirling with snow inside, with presents, a candle, cocoa and soft bokeh lights. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "snow-globe",
+      "village",
+      "cozy",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#201834"
+    },
+    "colors": {
+      "label": "Snow Globe",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#140f28",
+            "surface-1": "#201834",
+            "surface-2": "#2b2142",
+            "surface-3": "#34284e",
+            "text-primary": "#f6eefa",
+            "text-secondary": "#dbd0e4",
+            "text-muted": "#afa3bc"
+          }
+        }
+      }
+    }
   },
   {
     "id": "snow-station",
@@ -4353,6 +4734,95 @@ const data = [
             "text-primary": "#ece9f5",
             "text-secondary": "#c4c0d6",
             "text-muted": "#938fa8"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "toy-workshop",
+    "title": "Toy Workshop",
+    "blurb": "The toy workshop: elves hammering, parcels riding a conveyor belt, turning gears, shelves of toys and snow past a round window. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "workshop",
+      "elves",
+      "toys",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#271812"
+    },
+    "colors": {
+      "label": "Toy Workshop",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#1a100c",
+            "surface-1": "#271812",
+            "surface-2": "#342118",
+            "surface-3": "#3f291d",
+            "text-primary": "#f8ede0",
+            "text-secondary": "#ded0c0",
+            "text-muted": "#b4a492"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "tree-hearth",
+    "title": "Tree and Hearth",
+    "blurb": "A cosy Christmas Eve indoors: a crackling fire with stockings, a tall lit tree with presents, a sleeping cat, cocoa and snow beyond the window. Dark.",
+    "mode": "dark",
+    "style": "vector",
+    "tags": [
+      "christmas",
+      "holiday",
+      "fireplace",
+      "tree",
+      "cat",
+      "cozy",
+      "dark"
+    ],
+    "glass": {
+      "blur": 12,
+      "opacity": 0.55,
+      "tint": "#1f121c"
+    },
+    "colors": {
+      "label": "Tree and Hearth",
+      "only": "dark",
+      "roles": {
+        "accent": "#ffb347",
+        "danger": "#ef706a",
+        "success": "#6fd0a0",
+        "warning": "#e8c65a",
+        "pro": "#b8a0f0"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#140c14",
+            "surface-1": "#1f121c",
+            "surface-2": "#2a1925",
+            "surface-3": "#331f2e",
+            "text-primary": "#f7ede2",
+            "text-secondary": "#ddcfc2",
+            "text-muted": "#b0a196"
           }
         }
       }
@@ -4927,6 +5397,6 @@ const data = [
     }
   }
 ]
-const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18, null, null, s21, s22, s23, s24, s25, s26, s27, s28, s29, s30, null, s32, s33, s34, null, s36, s37, s38, s39, s40, s41, s42, null, null, s45, s46, s47, s48, s49, s50, s51, null, s53, s54, s55, s56, s57, s58, s59, s60, s61, s62, s63, s64, s65, null, s67, s68, s69, s70, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96, s97, s98, s99, s100, s101, s102, s103, s104, s105, s106]
+const scenes = [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20, null, null, s23, s24, s25, s26, s27, s28, s29, s30, s31, s32, null, s34, s35, s36, s37, null, s39, s40, s41, s42, s43, s44, s45, null, null, s48, s49, s50, s51, s52, s53, s54, s55, null, s57, s58, s59, s60, s61, s62, s63, s64, s65, s66, s67, s68, s69, null, s71, s72, s73, s74, s75, s76, s77, s78, s79, s80, s81, s82, s83, s84, s85, s86, s87, s88, s89, s90, s91, s92, s93, s94, s95, s96, s97, s98, s99, s100, s101, s102, s103, s104, s105, s106, s107, s108, s109, s110, s111, s112, s113, s114, s115, s116]
 
 export const THEMES = data.map((d, i) => ({ ...d, build: scenes[i] === null ? null : scenes[i].buildScene }))

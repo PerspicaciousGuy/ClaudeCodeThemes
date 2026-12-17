@@ -85,9 +85,9 @@ Then, in a session:
 | `/ccthemes <name>` | Applies a theme, such as `/ccthemes neon-rain` (a unique start of the name works) |
 | `/ccthemes dark`, `light`, `pixel`, `vector`, `still`, `clock` | Opens the card with that filter on |
 | `/ccthemes find <words>` | Searches names, tags and descriptions, such as `find beach` |
-| `/ccthemes widgets [on or off]` | Lays four widgets over your theme: context window fill, 5-hour and 7-day limits used, the time until each limit resets and session cost, in a shape and look that match the theme (25 in all, from tombstones to scrolls, taped notes and brass portholes: paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge). Off by default; works over any theme with a scene |
+| `/ccthemes widgets [on or off]` | Lays four widgets over your theme: context window fill, 5-hour and 7-day limits used, the time until each limit resets and session cost, in a shape and look that match the theme (29 in all, from tombstones to scrolls, taped notes and brass portholes: paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic, forge, bauble, cookie, present and snowglobe). Off by default; works over any theme with a scene |
 | `/ccthemes widgets left`, `right` or `both` | Moves the widgets to the left, the right (the default) or one column on each edge |
-| `/ccthemes widgets look neon` | Uses one look on every theme instead of matching each; `look auto` goes back. The looks are paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic and forge |
+| `/ccthemes widgets look neon` | Uses one look on every theme instead of matching each; `look auto` goes back. The looks are paper, neon, pixel, blueprint, deco, frost, wood, ink, riso, terminal, amber, pastel, spooky, reef, dune, ice, festive, porthole, leaf, woodcut, chalk, facet, stitch, mosaic, forge, bauble, cookie, present and snowglobe |
 | `/ccthemes mascot [on, tile, walk or off]` | Adds a small orange critter, in the spirit of the Claude Code mascot. It rests, works at a laptop while Claude does, hops when a turn ends, looks worried when context is nearly full and naps when a limit is hit. `tile` puts it beside the widgets, `walk` lets it stroll along the bottom of the scene, `on` does both. It wears a hat that suits the theme (pirate, witch, shades, straw hat, beanie and more) |
 | `/ccthemes auto` | Day and night: themes with a twin switch between their light and dark halves by your clock |
 | `/ccthemes list` | Names every theme |
@@ -150,6 +150,8 @@ To remove a theme: `claude plugin uninstall <theme>`.
 | [**campfire**](themes/campfire) | A night camp whose fire follows your 5-hour usage window and whose woodpile follows your context window: a roaring fire when plenty is left, embers when you are near the limit. A live theme. Dark. |
 | [**cassette-futurism**](themes/cassette-futurism) | A 1980s vision of the future: an amber monochrome console with a sweeping radar, a spectrum, scrolling data, turning cassette reels, blinking lights and scanlines. Dark. |
 | [**chalk-observatory**](themes/chalk-observatory) | A night sky in chalk on a slate board: a hilltop observatory whose telescope sweeps the sky, a crescent moon, twinkling stars, a constellation that draws itself and a shooting star. Dark. |
+| [**christmas-market**](themes/christmas-market) | A village Christmas market at night: striped stalls, a tall lit tree, strings of lights, a turning wheel, a clock tower, shoppers and falling snow. Dark. |
+| [**christmas-morning**](themes/christmas-morning) | A bright Christmas morning outdoors: a snowy house with a wreath and lights, a decorated fir with presents, a waving snowman, children with a sled and falling snow. Light. |
 | [**circuit-board**](themes/circuit-board) | A green circuit board: traces between pads and chips, bright pulses of light running along them and small LEDs blinking on their own beats. Dark. |
 | [**circuit-board-calm**](themes/circuit-board-calm) | A calm version of circuit-board: the same scene slowed to about 40% speed and softened under a veil, with heavier frosted panels, for when motion is distracting. Dark |
 | [**clockwork-orrery**](themes/clockwork-orrery) | A brass orrery in a night study: five planets ride their arms around a glowing sun beside a turning gear train, a swinging pendulum clock, a moonlit window and a lamp with drifting dust. Dark. |
@@ -171,6 +173,7 @@ To remove a theme: `claude plugin uninstall <theme>`.
 | [**forest-floor**](themes/forest-floor) | Moss, bark and fern: a green-brown dark theme and a pale lichen light one, with a fern-green accent. Colors only. |
 | [**forest-trail**](themes/forest-trail) | A pixel-art forest trail on a bright morning: sunbeams through layered trees, a winding dirt path, drifting mist, butterflies and falling leaves. Light. |
 | [**forge-glow**](themes/forge-glow) | A blacksmith forge at night: a stone wall, a furnace breathing orange light, an anvil with a glowing bar, hanging tools, sparks bursting off the anvil and embers rising. Dark. |
+| [**gingerbread-house**](themes/gingerbread-house) | A candy land with a gingerbread house: icing and gumdrops, candy canes, swaying lollipop trees, hopping gingerbread people and sugar snow. Light. |
 | [**glow-grove**](themes/glow-grove) | A forest at night: giant mushrooms glowing teal, violet and pink at the edges, small ones lighting the floor, spores and fireflies drifting up through slow fog. Dark. |
 | [**graphite**](themes/graphite) | Neutral graphite grays with one steel-blue accent. Quiet and tool-like, light and dark, colors only. |
 | [**greenhouse-rain**](themes/greenhouse-rain) | A glass greenhouse at dusk in the rain: streaks and drops running down the panes, big leaves and ferns swaying inside, warm hanging lamps and a drifting mist. Dark. |
@@ -182,6 +185,7 @@ To remove a theme: `claude plugin uninstall <theme>`.
 | [**hearth**](themes/hearth) | A warm theme: espresso and cream surfaces, terracotta accents, and a slow dusk backdrop with embers drifting up. |
 | [**high-contrast-dark**](themes/high-contrast-dark) | Pure black and white with bright, saturated colors: text well past the AA bar on every surface, and strong borders. Dark, colors only. |
 | [**high-contrast-light**](themes/high-contrast-light) | Black on white with deep, saturated colors: text well past the AA bar on every surface, and strong borders. Light, colors only. |
+| [**holiday-express**](themes/holiday-express) | A holiday steam train loaded with presents crossing a lit bridge through snowy hills at dusk. Dark. |
 | [**ink-wash**](themes/ink-wash) | A sumi-e painting on rice paper: mountains in grey washes fading into mist, a pine branch, a lone boat, birds crossing and a red seal. Light. |
 | [**isometric-room**](themes/isometric-room) | A small isometric room at night: a desk with a glowing monitor and lamp, a plant, a bookshelf, a window onto a moonlit sky and a cat asleep on the rug. Dark. |
 | [**koi-pond**](themes/koi-pond) | A koi pond seen from above at dusk: orange and white koi gliding in slow loops, lily pads with pink flowers, ripples spreading and petals drifting on dark water. Dark. |
@@ -210,6 +214,7 @@ To remove a theme: `claude plugin uninstall <theme>`.
 | [**pirate-cove**](themes/pirate-cove) | A pirate galleon in a sunny cove: a skull flag waving, gulls overhead, a far sail on the horizon and a treasure chest on a palm beach. Light. |
 | [**pirate-cove-night**](themes/pirate-cove-night) | A pirate galleon under a full moon: a skull flag waving, lantern light at the stern, a far ship on the horizon and a treasure chest glowing on a palm islet. Dark. |
 | [**pixel-cafe**](themes/pixel-cafe) | A pixel-art cafe on a rainy night: rain running down a big window over blurred city lights, warm pendant lamps, a steaming cup on the counter and a cat asleep on the sill. Dark. |
+| [**polar-village**](themes/polar-village) | A polar village under the aurora: glowing igloos, waddling penguins in bobble hats, a lit tree, drifting ice floes and snow. Dark. |
 | [**rainy-window**](themes/rainy-window) | A night city seen through a rain-streaked window: soft bokeh lights, drops sliding down the glass, a warm lamp and a steaming mug. Dark. |
 | [**reading-room**](themes/reading-room) | A cozy library at night: tall shelves of books, a floor lamp with dust turning in its light, a candle, a cup of tea and a sleeping cat. Dark. |
 | [**real-sky**](themes/real-sky) | A lakeside view under the sky outside right now: the sun crosses from sunrise to sunset by your clock, and at night the moon crosses in its real phase for today, with stars and its reflection in the lake. A live theme. Dark. |
@@ -219,8 +224,11 @@ To remove a theme: `claude plugin uninstall <theme>`.
 | [**rooftop-garden**](themes/rooftop-garden) | A pixel-art rooftop at golden hour: a pastel skyline, planters of sunflowers and tomatoes, string lights, birds on a wire and a kite. Light. |
 | [**rooftop-garden-night**](themes/rooftop-garden-night) | A pixel-art rooftop after dark: a moon and stars over a skyline of lit windows, glowing string lights, fireflies and a lantern. Dark. |
 | [**sakura-drift**](themes/sakura-drift) | A spring dusk of pastel sky, misty hills and a blossoming tree, with petals drifting down. Light and dark. |
+| [**skating-pond**](themes/skating-pond) | A frozen pond at dusk: skaters gliding under strings of lights, lamp posts, a warm cabin, snowy woods and mountains. Dark. |
+| [**sleigh-night**](themes/sleigh-night) | Christmas Eve over the rooftops: a sleigh and four reindeer fly across a huge moon above snowy houses with lit windows and smoking chimneys. Dark. |
 | [**snow-cabin**](themes/snow-cabin) | A winter night: a log cabin with a lit window, smoke curling from the chimney, snowy pines and snow falling in three layers. Dark. |
 | [**snow-cabin-day**](themes/snow-cabin-day) | A winter noon: a pale blue sky and low sun, white hills, a log cabin with smoke from its chimney and snow falling in three layers. Light. |
+| [**snow-globe**](themes/snow-globe) | A giant snow globe on a table, a tiny village swirling with snow inside, with presents, a candle, cocoa and soft bokeh lights. Dark. |
 | [**snow-station**](themes/snow-station) | A pixel-art train station in a night snowfall: snow drifting past warm lamps, a slow night train on the far track, a glowing clock on the gable and a bench under the canopy. Dark. |
 | [**solar-eclipse**](themes/solar-eclipse) | A total solar eclipse: the moon slides across the sun, the corona streams out and flickers, a diamond ring flashes and stars come out in a darkening sky above a quiet horizon. Dark. |
 | [**spiral-galaxy**](themes/spiral-galaxy) | A spiral galaxy seen face-on: dusty arms turn slowly around a bright core among thousands of stars, with a faint companion galaxy and a shooting star now and then. Dark. |
@@ -234,6 +242,8 @@ To remove a theme: `claude plugin uninstall <theme>`.
 | [**tide**](themes/tide) | A beach at dusk whose tide follows your 5-hour usage window: high water while plenty is left, then the sea draws back and leaves wet sand, rocks, tide pools and a stranded boat. A live theme. Dark. |
 | [**tide-pool**](themes/tide-pool) | Looking straight down into a rock pool: breathing anemones, starfish, rippling light, drops making rings and small fish. Dark. |
 | [**torch-dungeon**](themes/torch-dungeon) | A pixel-art dungeon wall: two flickering torches, a dark doorway with watching eyes, bats, a hopping slime and a treasure chest. Dark. |
+| [**toy-workshop**](themes/toy-workshop) | The toy workshop: elves hammering, parcels riding a conveyor belt, turning gears, shelves of toys and snow past a round window. Dark. |
+| [**tree-hearth**](themes/tree-hearth) | A cosy Christmas Eve indoors: a crackling fire with stockings, a tall lit tree with presents, a sleeping cat, cocoa and snow beyond the window. Dark. |
 | [**tulip-windmill**](themes/tulip-windmill) | Dutch tulip rows run to the horizon past a windmill with turning sails, a canal with a gliding boat, drifting clouds and passing birds. Light. |
 | [**ukiyo-e-wave**](themes/ukiyo-e-wave) | A Japanese woodblock print: a great wave curling over scale-pattern swells, boats riding the water, a red sun and a snow-capped mountain on cream paper. Light. |
 | [**village-morning**](themes/village-morning) | A Japanese village in the morning: tiled roofs under a snow-capped mountain, a red bridge over a koi stream, a persimmon tree, chimney smoke and swallows. Light. |
