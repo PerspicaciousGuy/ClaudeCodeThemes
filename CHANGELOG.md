@@ -4,6 +4,22 @@ What changed in the library, by release. Releases follow the `theme-library` plu
 
 Update this file when you add themes or change the tools, and bump `theme-library`'s version in `theme-library/.claude-plugin/plugin.json` when its behavior changes.
 
+## 0.7.0: 2026-12-17 (122 themes)
+
+**Added**: ten holiday scene themes, each a single-theme plugin at 0.1.1 and each in `theme-library`.
+- `christmas-morning` (light): a snowy house, a decorated fir, a waving snowman and children with a sled.
+- `christmas-market` (dark): striped stalls, a tall tree, a turning wheel and a clock tower.
+- `sleigh-night` (dark): a sleigh and reindeer flying past the moon over snowy rooftops.
+- `gingerbread-house` (light): a candy land with candy canes and hopping gingerbread people.
+- `tree-hearth` (dark): a fire with stockings, a lit tree, a sleeping cat and snow past the window.
+- `skating-pond` (dark): skaters on a frozen pond under strings of lights.
+- `toy-workshop` (dark): elves at work while parcels ride a conveyor belt.
+- `polar-village` (dark): penguins and igloos under the aurora.
+- `holiday-express` (dark): a steam train full of presents crossing a lit bridge.
+- `snow-globe` (dark): a tiny village inside a snow globe on a table.
+
+**Added to `theme-library`**: four widget looks (`bauble`, `cookie`, `present` and `snowglobe`), matched to the holiday themes and usable on any theme, and a Santa hat for the mascot.
+
 ## 0.6.8: 2026-12-09 (112 themes)
 
 **Added**: five dark space scene themes, each a single-theme plugin at 0.1.1 and each in `theme-library`.
